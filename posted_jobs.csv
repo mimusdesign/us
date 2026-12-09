@@ -1,4 +1,59 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Scalable Firmware Update Systems Intern,Full-time,"Required Qualifications
+Currently pursuing a PhD in Computer Science, Computer Engineering, Electrical Engineering, or a closely related field, with research focused on systems, compilers, program analysis, or formal methods.
+Strong proficiency in C/C++ and experience developing, analyzing, or transforming low-level systems software.
+Demonstrated research expertise in one or more of the following areas:
+Static or dynamic program analysis, binary analysis, or program transformation.
+Compiler techniques, program optimization, or LLVM-based analysis.
+Formal verification, symbolic execution, constraint solving, or program equivalence.
+Strong foundation in algorithms, data structures, and software systems.
+Experience developing nontrivial research prototypes and conducting rigorous experimental evaluations.
+Demonstrated ability to independently formulate research problems, develop novel technical approaches, and communicate scientific results.
+Desired Qualifications
+Experience with executable formats, linking, control-flow analysis, binary rewriting, or machine-code instrumentation.
+Familiarity with embedded architectures such as ARM, RISC-V, or Infineon TriCore, including memory and execution constraints.
+Research experience in software patching, dependency analysis, software product lines, or configuration management.
+Experience with graph algorithms, SAT/SMT solvers, model checking, or automated software verification.
+Knowledge of secure firmware updates, secure boot, software integrity, or fault-tolerant embedded systems.
+Publications at leading security, systems, programming languages, or software engineering conferences, such as IEEE S&P, USENIX Security, ACM CCS, NDSS, PLDI, ASPLOS, ICSE, FSE, or ASE.",Internship,"Pittsburgh, PA, United States",Research,2026-12-09,,"Job Description
+We are seeking a highly motivated PhD research intern to develop novel algorithms and techniques for scalable, efficient, and reliable firmware updates in resource-constrained embedded systems.
+Modern embedded devices must support software evolution across hundreds of firmware variants and divergent update histories, including devices that skip multiple releases. Determining which application software changes can be supported through incremental updates, managing code dependencies, and maintaining release consistency under strict memory and computational constraints present fundamental challenges in program analysis, software evolution, and systems design.
+This internship will investigate novel approaches to firmware patchability analysis, version management, patch composition, and update optimization. The research will combine algorithm development, low-level systems implementation, and rigorous experimental evaluation, with the goal of producing original contributions for publication at leading research conferences.
+Research Responsibilities
+Patchability and update coverage:
+Develop methods to systematically determine which application software changes can be supported through function-level patching, considering program structure, code dependencies, interface compatibility, and resource constraints.
+Scalable firmware evolution:
+Research novel algorithms for managing firmware variants, divergent update histories, and complex software dependencies.
+Patch composition and optimization:
+Investigate techniques for constructing compatible firmware configurations and optimizing update paths, memory utilization, and patch accumulation across multiple releases.
+Update reliability and correctness:
+Develop methods to establish release consistency, dependency correctness, and reliable update transitions under embedded system constraints.
+Research prototyping and evaluation:
+Implement research prototypes and evaluate patchability, update coverage, and scalability using representative embedded applications, historical firmware releases, and appropriate baselines.
+Scientific contributions:
+Collaborate with Bosch researchers to advance state-of-the-art techniques, publish research at leading conferences, and contribute to potential intellectual property.
+
+Required Qualifications
+Currently pursuing a PhD in Computer Science, Computer Engineering, Electrical Engineering, or a closely related field, with research focused on systems, compilers, program analysis, or formal methods.
+Strong proficiency in C/C++ and experience developing, analyzing, or transforming low-level systems software.
+Demonstrated research expertise in one or more of the following areas:
+Static or dynamic program analysis, binary analysis, or program transformation.
+Compiler techniques, program optimization, or LLVM-based analysis.
+Formal verification, symbolic execution, constraint solving, or program equivalence.
+Strong foundation in algorithms, data structures, and software systems.
+Experience developing nontrivial research prototypes and conducting rigorous experimental evaluations.
+Demonstrated ability to independently formulate research problems, develop novel technical approaches, and communicate scientific results.
+Desired Qualifications
+Experience with executable formats, linking, control-flow analysis, binary rewriting, or machine-code instrumentation.
+Familiarity with embedded architectures such as ARM, RISC-V, or Infineon TriCore, including memory and execution constraints.
+Research experience in software patching, dependency analysis, software product lines, or configuration management.
+Experience with graph algorithms, SAT/SMT solvers, model checking, or automated software verification.
+Knowledge of secure firmware updates, secure boot, software integrity, or fault-tolerant embedded systems.
+Publications at leading security, systems, programming languages, or software engineering conferences, such as IEEE S&P, USENIX Security, ACM CCS, NDSS, PLDI, ASPLOS, ICSE, FSE, or ASE.
+
+Equal Opportunity Employer, including disability / veterans.
+*Bosch adheres to Federal, State, and Local laws regarding drug-testing. Employment is contingent upon the successful completion of a drug screen and background check. Candidates who have been offered the position must pass both screenings before their start date.",https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true,,Bosch Group,,Research,,,,,"The Bosch Research and Technology Center North America with offices in Sunnyvale, California, Pittsburgh, Pennsylvania and Cambridge, Massachusetts is a part of the global Bosch Group, a company with over 90 billion euro revenue, 400,000 employees worldwide, a very diverse product portfolio, and a history spanning over 125 years. The Research and Technology Center North America provides technologies and system solutions for various Bosch business fields, primarily in the field of artificial intelligence (for example, human-assisted AI, natural language processing, robotics, 3D perception, and AI platform), energy technologies, internet technologies, circuit design, semiconductors and wireless, as well as advanced MEMS design.
+The Bosch Research and Technology Center in Pittsburgh, PA is focused on the research and development of cutting-edge AI and sensing technologies that will shape the future of the company's products. This position is part of an ambitious effort to design and develop intelligent multi-modal sensing at the intersection of deep learning and signal processing, with diverse application domains ranging from physical security to intelligent and connected vehicles.",https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern,,
 Service Material Handler Receiving,Full-time,"Required Qualifications
 High school diploma or equivalent from an accredited institution.
 Ability and willingness to learn to operate material-handling equipment, such as forklifts, pallet jacks, hoists, and cranes.
