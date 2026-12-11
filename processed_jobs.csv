@@ -38170,3 +38170,158 @@ In addition to your base salary, Bosch offers a comprehensive benefits package t
 https://www.bosch.us/careers/why-bosch/culture-and-benefits/
 https://www.myboschbenefits.com/public/
 Pay ranges included in the postings generally reflect base salary; certain positions may include bonus, commission, or additional benefits.",employer_application_page,,"WHAT YOU WILL DO: As a Electrical Engineer with Bosch, you will be responsible for developing suitable product designs to meet project specifications for the Automotive Aftermarket industry. This is an exciting and…"
+6c3a62bed0a5f234,posted,2026-12-11T07:47:08.901868,20611,https://usa.mimusjobs.com/job/agentic-software-engineer-2dabcfc72081e3bb/,Agentic Software Engineer,Full Time,"Required Experience
+5+ years of professional software engineering experience.
+Strong hands-on experience delivering changes in complex brownfield enterprise applications.
+Experience with C, .NET Framework/.NET Core, ASP.NET, REST APIs, SQL Server, Azure services, and integration technologies.
+Experience with Git, pull requests, CI/CD pipelines, automated testing, and production release practices.
+Ability to work with incomplete documentation and reverse engineer behavior from code, tests, logs, databases, and business feedback.
+Agentic Engineering Skills
+Effective use of GitHub Copilot, Microsoft Copilot, coding agents, test generation tools, and documentation assistants.
+Prompting and agent instruction design for engineering tasks.
+Use of AI for impact analysis, code comprehension, refactoring, test creation, documentation, and troubleshooting.
+Ability to validate, challenge, and improve AI-generated output.
+Understanding of AI usage risks including hallucination, insecure code, missing edge cases, weak tests, stale context, and hidden integration dependencies.
+Core Competencies
+Strong engineering discipline and quality ownership.
+Practical problem solving in legacy and integration-heavy environments.
+Human + AI collaboration mindset.
+Attention to traceability, testability, security, and maintainability.
+Ability to communicate implementation risks and tradeoffs clearly.
+Continuous learning and willingness to improve agent workflows over time.
+Indefinite U.S. work authorized individuals only. Future sponsorship for work authorization not available.",Mid-Senior Level,"Plymouth, MI, United States",Information Technology,2026-12-10,,"Position Purpose
+Deliver business outcomes on existing MA/BDO3 platforms by combining strong software engineering discipline with effective orchestration of AI agents. The role focuses on practical delivery in brownfield environments where engineers must understand existing code, integrations, business rules, data flows, operational constraints, and architecture guardrails before making safe changes.
+Key Responsibilities
+Feature Delivery & Defect Resolution
+Deliver new features, enhancements, defect fixes, integrations, and operational improvements across brownfield enterprise applications.
+Translate Jira stories, BDD scenarios, business rules, architecture guidance, and test cases into working software.
+Use AI agents to accelerate implementation while validating every generated output against business intent and technical standards.
+Own end-to-end delivery from analysis through code, tests, pull request, release readiness, and production validation.
+Agentic Engineering Execution
+Direct AI agents to perform codebase discovery, dependency analysis, impact analysis, refactoring, code generation, test generation, documentation, and troubleshooting.
+Create and improve reusable prompts, agent instructions, workflow templates, and context packages for recurring engineering tasks.
+Review, correct, and integrate AI-generated code and artifacts using engineering judgment and established review practices.
+Contribute improved system knowledge back into shared repositories so future agents and engineers become more effective.
+Brownfield System Understanding
+Analyze existing application behavior, integration dependencies, data models, legacy business rules, configuration, logs, and operational constraints before making changes.
+Preserve compatibility with existing business processes and upstream/downstream systems.
+Identify technical debt, risky dependencies, test gaps, and modernization opportunities during normal delivery work.
+Support incremental modernization such as framework upgrades, API enablement, cloud migration, component refactoring, and test automation.
+Quality, Security & Release Readiness
+Ensure delivered changes meet architecture standards, secure coding practices, performance expectations, and operational readiness requirements.
+Create or update automated unit, integration, regression, API, security, and BDD-based tests where appropriate.
+Validate AI-generated tests for meaningful coverage rather than accepting superficial test output.
+Participate in code reviews, pull request reviews, deployment preparation, CI/CD execution, and production support.
+DevOps & Operational Contribution
+Use Azure DevOps, Git, CI/CD pipelines, observability tools, and deployment automation to deliver reliable software.
+Use AI-assisted log analysis and root cause investigation to speed incident response and operational support.
+Improve documentation, runbooks, monitoring queries, and support knowledge based on delivery and production learning.
+
+Required Experience
+5+ years of professional software engineering experience.
+Strong hands-on experience delivering changes in complex brownfield enterprise applications.
+Experience with C, .NET Framework/.NET Core, ASP.NET, REST APIs, SQL Server, Azure services, and integration technologies.
+Experience with Git, pull requests, CI/CD pipelines, automated testing, and production release practices.
+Ability to work with incomplete documentation and reverse engineer behavior from code, tests, logs, databases, and business feedback.
+Agentic Engineering Skills
+Effective use of GitHub Copilot, Microsoft Copilot, coding agents, test generation tools, and documentation assistants.
+Prompting and agent instruction design for engineering tasks.
+Use of AI for impact analysis, code comprehension, refactoring, test creation, documentation, and troubleshooting.
+Ability to validate, challenge, and improve AI-generated output.
+Understanding of AI usage risks including hallucination, insecure code, missing edge cases, weak tests, stale context, and hidden integration dependencies.
+Core Competencies
+Strong engineering discipline and quality ownership.
+Practical problem solving in legacy and integration-heavy environments.
+Human + AI collaboration mindset.
+Attention to traceability, testability, security, and maintainability.
+Ability to communicate implementation risks and tradeoffs clearly.
+Continuous learning and willingness to improve agent workflows over time.
+Indefinite U.S. work authorized individuals only. Future sponsorship for work authorization not available.
+
+Core Team works on Tuesday, Wednesday and Thursday in Plymouth
+5%-10% Travel
+Passport required
+All your information will be kept confidential according to EEO guidelines.
+Equal Opportunity Employer, including disability / veterans.
+Comprehensive Benefit Offering – All benefits are effective DAY 1!
+Medical, Dental & Vision
+Life and Supplement Life
+Long and Short Term Disability
+Paid Time Off & Holidays
+401K – with generous company match
+In addition to 401K, additional retirement benefit 100% company paid
+Annual bonuses
+Tuition Assistance
+Paid Volunteer Time
+Associate Discounts on Bosch products like home appliances, power-tools, thermal products like tank-less water heaters and more
+The Bosch Group is a leading global supplier of technology and services. It employs roughly 402,600 associates worldwide (as of December 31, 2021). The company generated sales of 78.7 billion euros in 2021. Its operations are divided into four business sectors: Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. As a leading IoT provider, Bosch offers innovative solutions for smart homes, Industry 4.0, and connected mobility. Bosch is pursuing a vision of mobility that is sustainable, safe, and exciting. It uses its expertise in sensor technology, software, and services, as well as its own IoT cloud, to offer its customers connected, cross-domain solutions from a single source. The Bosch Group’s strategic objective is to facilitate connected living with products and solutions that either contain artificial intelligence (AI) or have been developed or manufactured with its help. Bosch improves quality of life worldwide with products and services that are innovative and spark enthusiasm. In short, Bosch creates technology that is “Invented for life.”
+https://www.bosch.us/careers/why-bosch/culture-and-benefits/
+https://www.myboschbenefits.com/public/",https://jobs.smartrecruiters.com/BoschGroup/744000166530769-agentic-software-engineer?oga=true,,Bosch Group,,Information Technology And Services,,,,,"Bosch provides the aftermarket and workshops worldwide with a complete range of diagnostic and repair shop equipment and a wide range of spare parts for passenger cars and commercial vehicles. Its product portfolio includes products made as Bosch original equipment, as well as aftermarket products and services developed and manufactured in-house. In its “Automotive Service Solutions” operations, Bosch supplies testing and repair-shop technology, diagnostic software, service training, and information services. In it's Automotive Aftermarket division, Bosch employs more than 17,000 associates in 150 countries.
+Do you want beneficial technologies being shaped by your ideas? Whether in the areas of mobility solutions, consumer goods, industrial technology or energy and building technology - with us, you will have the chance to improve quality of life all across the globe. Welcome to Bosch.",https://jobs.smartrecruiters.com/BoschGroup/744000166530769-agentic-software-engineer,,,Agentic Software Engineer,"Position Purpose
+Deliver business outcomes on existing MA/BDO3 platforms by combining strong software engineering discipline with effective orchestration of AI agents. The role focuses on practical delivery in brownfield environments where engineers must understand existing code, integrations, business rules, data flows, operational constraints, and architecture guardrails before making safe changes.
+Key Responsibilities
+Feature Delivery & Defect Resolution
+Deliver new features, enhancements, defect fixes, integrations, and operational improvements across brownfield enterprise applications.
+Translate Jira stories, BDD scenarios, business rules, architecture guidance, and test cases into working software.
+Use AI agents to accelerate implementation while validating every generated output against business intent and technical standards.
+Own end-to-end delivery from analysis through code, tests, pull request, release readiness, and production validation.
+Agentic Engineering Execution
+Direct AI agents to perform codebase discovery, dependency analysis, impact analysis, refactoring, code generation, test generation, documentation, and troubleshooting.
+Create and improve reusable prompts, agent instructions, workflow templates, and context packages for recurring engineering tasks.
+Review, correct, and integrate AI-generated code and artifacts using engineering judgment and established review practices.
+Contribute improved system knowledge back into shared repositories so future agents and engineers become more effective.
+Brownfield System Understanding
+Analyze existing application behavior, integration dependencies, data models, legacy business rules, configuration, logs, and operational constraints before making changes.
+Preserve compatibility with existing business processes and upstream/downstream systems.
+Identify technical debt, risky dependencies, test gaps, and modernization opportunities during normal delivery work.
+Support incremental modernization such as framework upgrades, API enablement, cloud migration, component refactoring, and test automation.
+Quality, Security & Release Readiness
+Ensure delivered changes meet architecture standards, secure coding practices, performance expectations, and operational readiness requirements.
+Create or update automated unit, integration, regression, API, security, and BDD-based tests where appropriate.
+Validate AI-generated tests for meaningful coverage rather than accepting superficial test output.
+Participate in code reviews, pull request reviews, deployment preparation, CI/CD execution, and production support.
+DevOps & Operational Contribution
+Use Azure DevOps, Git, CI/CD pipelines, observability tools, and deployment automation to deliver reliable software.
+Use AI-assisted log analysis and root cause investigation to speed incident response and operational support.
+Improve documentation, runbooks, monitoring queries, and support knowledge based on delivery and production learning.
+
+Required Experience
+5+ years of professional software engineering experience.
+Strong hands-on experience delivering changes in complex brownfield enterprise applications.
+Experience with C, .NET Framework/.NET Core, ASP.NET, REST APIs, SQL Server, Azure services, and integration technologies.
+Experience with Git, pull requests, CI/CD pipelines, automated testing, and production release practices.
+Ability to work with incomplete documentation and reverse engineer behavior from code, tests, logs, databases, and business feedback.
+Agentic Engineering Skills
+Effective use of GitHub Copilot, Microsoft Copilot, coding agents, test generation tools, and documentation assistants.
+Prompting and agent instruction design for engineering tasks.
+Use of AI for impact analysis, code comprehension, refactoring, test creation, documentation, and troubleshooting.
+Ability to validate, challenge, and improve AI-generated output.
+Understanding of AI usage risks including hallucination, insecure code, missing edge cases, weak tests, stale context, and hidden integration dependencies.
+Core Competencies
+Strong engineering discipline and quality ownership.
+Practical problem solving in legacy and integration-heavy environments.
+Human + AI collaboration mindset.
+Attention to traceability, testability, security, and maintainability.
+Ability to communicate implementation risks and tradeoffs clearly.
+Continuous learning and willingness to improve agent workflows over time.
+Indefinite U.S. work authorized individuals only. Future sponsorship for work authorization not available.
+
+Core Team works on Tuesday, Wednesday and Thursday in Plymouth
+5%-10% Travel
+Passport required
+All your information will be kept confidential according to EEO guidelines.
+Equal Opportunity Employer, including disability / veterans.
+Comprehensive Benefit Offering – All benefits are effective DAY 1!
+Medical, Dental & Vision
+Life and Supplement Life
+Long and Short Term Disability
+Paid Time Off & Holidays
+401K – with generous company match
+In addition to 401K, additional retirement benefit 100% company paid
+Annual bonuses
+Tuition Assistance
+Paid Volunteer Time
+Associate Discounts on Bosch products like home appliances, power-tools, thermal products like tank-less water heaters and more
+The Bosch Group is a leading global supplier of technology and services. It employs roughly 402,600 associates worldwide (as of December 31, 2021). The company generated sales of 78.7 billion euros in 2021. Its operations are divided into four business sectors: Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. As a leading IoT provider, Bosch offers innovative solutions for smart homes, Industry 4.0, and connected mobility. Bosch is pursuing a vision of mobility that is sustainable, safe, and exciting. It uses its expertise in sensor technology, software, and services, as well as its own IoT cloud, to offer its customers connected, cross-domain solutions from a single source. The Bosch Group’s strategic objective is to facilitate connected living with products and solutions that either contain artificial intelligence (AI) or have been developed or manufactured with its help. Bosch improves quality of life worldwide with products and services that are innovative and spark enthusiasm. In short, Bosch creates technology that is “Invented for life.”
+https://www.bosch.us/careers/why-bosch/culture-and-benefits/
+https://www.myboschbenefits.com/public/",employer_application_page,,Position Purpose Deliver business outcomes on existing MA/BDO3 platforms by combining strong software engineering discipline with effective orchestration of AI agents. The role focuses on practical delivery in…
