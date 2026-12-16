@@ -378,3 +378,61 @@ Our state-of-the-art facility is built on efficiency, continuous improvement, an
 At Bosch Power Tools, we bring passion, accountability, and energy to the floor every day. We believe work should be engaging, challenging, and rewarding. If you’re ready to grow your skills in an environment that values innovation and teamwork, come experience the
 LikeABosch
 mindset with us.",https://jobs.smartrecruiters.com/BoschGroup/744000167527619-warehouse-team-lead-1st-shift-,,
+System Engineer- Vehicle Cockpit Unit,Full-time,"Required Qualifications
+Bachelor’s degree (or higher) in Electrical Engineering, Computer Science, Automotive Engineering, Systems Engineering, or a related technical discipline
+1-3 years of hands-on experience in automotive or industrial test automation (HIL/Bench testing preferred)
+Proficiency in Python (specifically for data manipulation, scripting, or automated framework control) and C/C++
+Experience working with Vector tools (CANoe, CANalyzer) or equivalent industrial automation/instrumentation toolchains
+High capability to work independently in a fast-paced lab environment
+Ability to act as a bridge between the Hardware Developers, Software developers, and external/internal industrialization teams
+Preferred Qualifications
+Academic or practical exposure to machine learning concepts (e.g., using Python libraries like NumPy, Scikit-Learn, or TensorFlow for predictive analytics or signal processing)
+Strong understanding of automotive communication protocols: CAN/CAN FD, LIN, and Automotive Ethernet
+Experience utilizing AI-powered developer assistants (e.g., GitHub Copilot, ChatGPT, or Cursor) to optimize development cycles and software generation
+Experience tracing requirements from DOORS/ALM to test plans, creating robust traceability matrices",Mid-Senior Level,"Plymouth, MI, United States",Engineering,2026-12-16,,"We are looking for a highly motivated, forward-thinking Systems & Test Automation Engineer to join our Industrialization team.
+In this role, you will bridge the gap between hardware/software development and manufacturing validation. Your primary objective will be to design, develop, and implement end-to-end automated test environments (HIL/Bench) and leverage modern AI and machine learning techniques to optimize test coverage, analyze telemetry, and accelerate our time-to-market.
+Key Responsibilities
+System & Requirement Analysis: Analyze system-level requirements (functional, electrical, and hardware-to-software interfaces) to derive comprehensive test specifications and validation strategies
+Bench Automation & HIL Setup: Design, build, and continuously improve automated test benches (Hardware-in-the-Loop - HIL) for ECU testing
+Scripting & Framework Development: Develop reusable, modular automated test scripts and framework layers using Python, C++, or CAPL to streamline continuous testing loops
+AI & Data Loop Optimization: Design and integrate AI-assisted testing frameworks or machine learning models to analyze vast streams of raw telemetry data, identify edge-case anomalies, and enable predictive test maintenance
+Problem Triage & Root Cause Analysis: Investigate test failures, analyze bus logs (CAN, CAN-FD, Ethernet), and collaborate closely with SW/HW project leaders to resolve system defects
+
+Required Qualifications
+Bachelor’s degree (or higher) in Electrical Engineering, Computer Science, Automotive Engineering, Systems Engineering, or a related technical discipline
+1-3 years of hands-on experience in automotive or industrial test automation (HIL/Bench testing preferred)
+Proficiency in Python (specifically for data manipulation, scripting, or automated framework control) and C/C++
+Experience working with Vector tools (CANoe, CANalyzer) or equivalent industrial automation/instrumentation toolchains
+High capability to work independently in a fast-paced lab environment
+Ability to act as a bridge between the Hardware Developers, Software developers, and external/internal industrialization teams
+Preferred Qualifications
+Academic or practical exposure to machine learning concepts (e.g., using Python libraries like NumPy, Scikit-Learn, or TensorFlow for predictive analytics or signal processing)
+Strong understanding of automotive communication protocols: CAN/CAN FD, LIN, and Automotive Ethernet
+Experience utilizing AI-powered developer assistants (e.g., GitHub Copilot, ChatGPT, or Cursor) to optimize development cycles and software generation
+Experience tracing requirements from DOORS/ALM to test plans, creating robust traceability matrices
+
+Indefinite U.S. work authorized individuals only. Future sponsorship for work authorization unavailable.
+EEO/OFCCP:
+Bosch is an equal opportunity employer and makes all employment decisions on the basis of merit. Bosch is fully committed to compliance with all applicable laws providing equal employment opportunities and to providing equal employment opportunity to all associates and applicants for employment without regard to race, gender, sex, pregnancy, childbirth (or related medical conditions, including but not limited to, lactation), national origin or ancestry, religion, gender identity, sexual orientation, age, disability, veteran status, genetic information or any other characteristic protected by law.
+This equal employment opportunity policy applies to all terms and conditions and aspects of employment including, but not limited to, recruitment, hiring, retention, training, placement, promotion, advancement, transfers, job assignments, layoffs, leaves of absence, termination, and compensation. Our management team is dedicated to this policy with respect to all aspects of employment.
+Bosch is dedicated to maintaining compliance with all federal, state, and local law, including but not limited to, affirmative action plan requirements, EEO-1 and VETS-4212 reporting, and I9 / work authorization guidance.
+Please note that employment is contingent upon the successful completion of a drug screen and background check. Candidates who have been offered the position must pass both screenings before their start date.
+LI-JM1",https://jobs.smartrecruiters.com/BoschGroup/744000167508509-system-engineer-vehicle-cockpit-unit-?oga=true,,Bosch Group,,Automotive,,,,,"We Are Bosch.
+At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. Their creativity is the key to innovation through connected living, mobility, or industry.
+Let’s grow together, enjoy more, and inspire each other.
+Work
+LikeABosch
+Reinvent yourself:
+At Bosch, you will evolve.
+Discover new directions:
+At Bosch, you will find your place.
+Balance your life:
+At Bosch, your job matches your lifestyle.
+Celebrate success:
+At Bosch, we celebrate you.
+Be yourself:
+At Bosch, we value values.
+Shape tomorrow:
+At Bosch, you change lives.
+Do you want to contribute ideas that will shape the future of mobility? As one of the world’s largest automotive suppliers, Bosch is driving change in the mobility sector. Join us and you can help innovate, create, and form the future of mobility.
+The Cross-domain Computing Solutions (XC) division develops state of the art solutions as well as advanced features leading to the future of cockpit electronics and Assisted and Automated Driving. Our dynamic team focuses on innovating and developing user-centric solutions for in-vehicle infotainment, digital instrument clusters, telematics units, vehicle-to-anything (V2X) modules, multi-modal human machine interface (HMI) solutions, Drivers Assistance features and systems enabling Autonomous Driving.",https://jobs.smartrecruiters.com/BoschGroup/744000167508509-system-engineer-vehicle-cockpit-unit-,,
