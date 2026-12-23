@@ -1,964 +1,134 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-Environmental Laboratory Technician,Contract,As the ideal candidate you would use your scientific knowledge from your BA/BS and your strong work ethic from your Service and Retail positions in order to help serve our environmental clients in Alaska. You would be expected to work overtime when workload requires.,Entry Level,"Anchorage, AK, United States",Production,2026-12-22,,"FT 40+ hrs seasonal position
-in
-ANCHORAGE, AK
-! This position is an hourly opportunity, and it is eligible for
-overtime pay.
-Looking for an opportunity in the last frontier?
-SGS Alaska Division has been the leading full-service environmental laboratory in Alaska for over 50 years. You will be a part of a team that understands the importance of employing qualified, enthusiastic, resourceful people. SGS Anchorage is a full service, ISO accredited laboratory analyzing a variety of matrices for environmental pollutants. You will help provide local service to Alaskan clients that report to government regulatory agencies and private individuals.
-You will have the opportunities to advance your knowledge by working in the only full-service environmental lab in Alaska. You will be trained in one or several departments throughout the laboratory. This position will build on your science education, and through hard work, will advance your skill set by gaining non-academic laboratory experience.
-After your extensive onboarding training you will be placed in one or several of the following departments. In the Waters Department, you will work on bench chemistry methods, including
-colorimetric
-,
-gravimetric
-and
-potentiometric
-techniques. In the Metals digestions department, you will work with strong acids using
-HotBlock
-and
-AutoBlock
-techniques. In the Organic Extractions department, you will work with
-Solid Phase
-,
-Liq/Liq
-and
-Horn Sonication
-techniques. Finally, in the Sample Control department, you will receive samples and log them into our
-LIMS
-following the
-CoC
-. You will prepare sample kits and transfer samples throughout the whole laboratory. Beyond these departments there are potential roles in VOA prep, TCLP and WeighRoom.
-
-As the ideal candidate you would use your scientific knowledge from your BA/BS and your strong work ethic from your Service and Retail positions in order to help serve our environmental clients in Alaska. You would be expected to work overtime when workload requires.
-
-SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
-To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
-This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
-If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a call back. Please note, this phone number is not for general employment information, but is only for individuals who are experiencing difficulty applying for a position due to a disability.",https://jobs.smartrecruiters.com/SGS/744000168628949-environmental-laboratory-technician?oga=true,,SGS,,Environmental Services,,,,,"SGS is the world's leading Testing, Inspection and Certification company. We operate a network of over 2,700 laboratories and business facilities across 119 countries, supported by a team of 99,250 dedicated professionals. With over 145 years of service excellence, we combine the precision and accuracy that define Swiss companies to help organizations achieve the highest standards of quality, safety and compliance.
-Our brand promise,
-when you need to be sure
-, underscores our commitment to reliability, integrity and trust — enabling businesses to thrive with confidence. We proudly deliver our expert services through the SGS name and trusted specialized brands, including Brightsight, Bluesign, Maine Pointe and Nutrasource.
-SGS is publicly traded on the SIX Swiss Exchange under the ticker symbol SGSN (ISIN CH0002497458, Reuters SGSN.S, Bloomberg SGSN:SW).",https://jobs.smartrecruiters.com/SGS/744000168628949-environmental-laboratory-technician,,
-Senior Software Architect - ADAS Compute Platform,Full-time,"Required Qualifications:
-Bachelor's degree in Computer Engineering, Electrical Engineering, Computer Science, Software Engineering, or a related technical field.
-8+ years of experience in embedded or automotive software development, including significant experience defining or leading software architecture.
-Strong proficiency in modern C++ and experience with production embedded software.
-Strong understanding of embedded Linux/POSIX, QNX, or comparable real-time operating systems.
-Experience designing software for ARM64 or comparable high-performance embedded computing platforms.
-Experience defining component architectures, interfaces, data flows, deployment views, and software partitioning concepts.
-Solid understanding of multithreading, inter-process communication, networking, memory management, synchronization, and system-level debugging.
-Ability to analyze complex problems spanning software components, operating systems, vendor SDKs, and hardware/software interfaces.
-Experience conducting architecture trade-off studies involving performance, scalability, safety, security, resource consumption, and maintainability.
-Demonstrated ability to lead technical discussions, communicate architecture decisions clearly, and influence multidisciplinary teams.
-Strong written and verbal communication skills.
-Preferred Qualifications:
-Experience with automotive middleware, diagnostics, communication stacks, sensor interfaces, or platform services.
-Experience with cross-compilation, build systems, dependency management, software deployment, and debugging on target hardware.
-Experience with software modeling and architecture tools such as UML, SysML, Enterprise Architect, or comparable tools.
-Familiarity with software verification methods, continuous integration, automated testing, SIL, and HIL environments.
-Working knowledge of Automotive SPICE, ISO 26262, and ISO/SAE 21434.",Mid-Senior Level,"Plymouth, MI, United States",Engineering,2026-12-22,,"We are looking for a Senior Software Architect to shape the software foundation for next-generation automotive high-performance compute platforms powering Advanced Driver Assistance Systems (ADAS). You will own end-to-end architectural decisions—from partitioning and data pipelines to safety and cybersecurity compliance—working directly with semiconductor vendors, internal engineering teams, and automotive OEMs to take complex systems into production.
-Develop, model (using UML, SysML, or Enterprise Architect), and maintain the overall software architecture for automotive high-performance compute platforms, covering operating systems (Embedded Linux/POSIX, QNX/RTOS), middleware, platform services, communication stacks, diagnostics, sensor interfaces, and application partitions.
-Convert system-level, vehicle-level, customer, safety, cybersecurity, and performance requirements into detailed software architecture requirements, component responsibilities, APIs, and deployment views.
-Determine the allocation of software components across processors, operating systems, virtual machines, containers, and safety/non-safety partitions.
-Design APIs, service interfaces, inter-process communication (IPC) mechanisms, and data pipelines connecting cameras, radar, perception, sensor-fusion, diagnostics, vehicle networks, and other ADAS components.
-Evaluate architectural alternatives and conduct trade-off studies covering performance, memory, latency, bandwidth, power consumption, safety, cybersecurity, cost, scalability, reuse, and maintainability. Perform hands-on design/code reviews (modern C++) and prototyping when validating critical architectural concepts.
-Guide cross-compilation, build system architecture, dependency management, and software integration/deployment on high-performance ARM64-based automotive platforms (e.g., NVIDIA DRIVE, Qualcomm Snapdragon Ride).
-Define strategies for CPU/GPU utilization, multithreading, task scheduling, memory management, synchronization, zero-copy communication, data transfer, startup performance, throughput, and end-to-end latency.
-Align architectural designs with software verification strategies, continuous integration (CI), automated testing, and Software-in-the-Loop (SIL) / Hardware-in-the-Loop (HIL) environments.
-Lead root-cause analysis spanning applications, middleware, operating systems, hypervisors, vendor SDKs, and hardware/software boundaries on target hardware.
-Embed Automotive SPICE (ASPICE), ISO 26262 functional safety, and ISO/SAE 21434 cybersecurity requirements into the architecture and development lifecycle.
-Partner with customers, suppliers, semiconductor vendors, software partners, and multidisciplinary engineering teams to align technical assumptions, interfaces, dependencies, and delivery milestones.
-
-Required Qualifications:
-Bachelor's degree in Computer Engineering, Electrical Engineering, Computer Science, Software Engineering, or a related technical field.
-8+ years of experience in embedded or automotive software development, including significant experience defining or leading software architecture.
-Strong proficiency in modern C++ and experience with production embedded software.
-Strong understanding of embedded Linux/POSIX, QNX, or comparable real-time operating systems.
-Experience designing software for ARM64 or comparable high-performance embedded computing platforms.
-Experience defining component architectures, interfaces, data flows, deployment views, and software partitioning concepts.
-Solid understanding of multithreading, inter-process communication, networking, memory management, synchronization, and system-level debugging.
-Ability to analyze complex problems spanning software components, operating systems, vendor SDKs, and hardware/software interfaces.
-Experience conducting architecture trade-off studies involving performance, scalability, safety, security, resource consumption, and maintainability.
-Demonstrated ability to lead technical discussions, communicate architecture decisions clearly, and influence multidisciplinary teams.
-Strong written and verbal communication skills.
-Preferred Qualifications:
-Experience with automotive middleware, diagnostics, communication stacks, sensor interfaces, or platform services.
-Experience with cross-compilation, build systems, dependency management, software deployment, and debugging on target hardware.
-Experience with software modeling and architecture tools such as UML, SysML, Enterprise Architect, or comparable tools.
-Familiarity with software verification methods, continuous integration, automated testing, SIL, and HIL environments.
-Working knowledge of Automotive SPICE, ISO 26262, and ISO/SAE 21434.
-
-By choice, we are committed to a diverse workforce - EOE/Protected Veteran/Disabled.
-BOSCH is a proud supporter of STEM (Science, Technology, Engineering & Mathematics) Initiatives
-· FIRST Robotics (For Inspiration and Recognition of Science and Technology)
-· AWIM (A World In Motion)
-All your information will be kept confidential according to EEO guidelines.",https://jobs.smartrecruiters.com/BoschGroup/744000168633770-senior-software-architect-adas-compute-platform?oga=true,,Bosch Group,,Automotive,,,,,"We Are Bosch.
-At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. Their creativity is the key to innovation through connected living, mobility, or industry.
-Let’s grow together, enjoy more, and inspire each other. Work LikeABosch
-Reinvent yourself
-: At Bosch, you will evolve.
-Discover new directions
-: At Bosch, you will find your place.
-Balance your life
-: At Bosch, your job matches your lifestyle.
-Celebrate success
-: At Bosch, we celebrate you.
-Be yourself
-: At Bosch, we value values.
-Shape tomorrow
-: At Bosch, you change lives.",https://jobs.smartrecruiters.com/BoschGroup/744000168633770-senior-software-architect-adas-compute-platform,,
-Senior Software Engineer – Enterprise Agentic AI Platform,Full-time,"Basic Qualifications
-Bachelor's in Computer Science, Software Engineering, Electrical Engineering, or a related technical discipline, or equivalent practical experience (preferred Master's degree).
-5+ years of professional software engineering experience, including hands-on development of distributed systems, cloud-native applications, or scalable backend services.
-Strong programming proficiency in Python and at least one additional language, such as Go, Java, C++, or Rust.
-Experience developing and deploying production-grade software services using cloud platforms such as Microsoft Azure, AWS, or Google Cloud.
-Practical knowledge of containerization, Kubernetes, microservices, REST APIs, API security (such as OAuth, OIDC, and RBAC), and asynchronous or event-driven architectures.
-Hands-on experience with modern AI/LLM technologies, including agentic AI frameworks, tool calling, retrieval-augmented generation, workflow orchestration, LLM evaluation frameworks, and token-cost or latency optimization.
-Understanding of data persistence and transactional or vector databases (such as PostgreSQL, Redis, or vector stores), state management, distributed communication, and enterprise integration patterns.
-Experience with modern software development practices, including Git, CI/CD, automated testing, tracing, and observability tools, as well as execution isolation or sandboxing concepts (such as containers, microVMs, or policy engines).
-Strong analytical, problem-solving, and collaboration skills, with the ability to independently design, implement, and troubleshoot complex software components, conduct code reviews, mentor peers, and partner with product managers and staff engineers.
-Preferred Qualifications
-Proven experience developing and deploying production-grade agentic AI applications or platform services, including agent orchestration, execution, human-in-the-loop approval workflows, and lifecycle management.
-Advanced knowledge of agentic AI frameworks and protocols, such as LangGraph, Semantic Kernel, MCP, or agent-to-agent communication.
-Hands-on experience with distributed execution and workflow orchestration, including technologies such as Temporal, Kubernetes, or equivalent frameworks.
-Experience implementing enterprise-grade security, governance, audit logging, and observability for distributed AI systems.
-Experience with infrastructure as code and DevSecOps tooling, such as Terraform, Pulumi, or equivalent platforms.
-Demonstrated ability to take end-to-end technical ownership of complex software components, from design through production operation.
-Experience developing software platforms or automation solutions in complex enterprise environments, particularly automotive, robotics, industrial automation, or large-scale engineering organizations.",Associate,"Sunnyvale, CA, United States",Engineering,2026-12-22,,"As a
-Senior Software Engineer – Enterprise Agentic AI Platform
-, you will design, develop, and operate core components of the technology stack that enables the deployment and execution of autonomous AI agents across Bosch's business functions. Your mission is to build scalable, secure, and reliable platform services supporting both temporary, task-specific agents and persistent, continuously operating agents. These services will enable agents to interact with enterprise systems, access relevant knowledge, execute complex workflows, and collaborate effectively with humans and other agents.
-Working closely with staff engineers, product managers, and other developers, you will translate architectural concepts and platform requirements into production-ready software solutions. You will contribute to the implementation of agent execution environments, orchestration services, context and memory management, enterprise integrations, and platform observability.
-You will take ownership of key platform components throughout their entire lifecycle, from technical design and implementation to deployment, monitoring, and continuous improvement. Your work will directly enable engineering and business teams across Bosch to develop, deploy, and operate agentic AI solutions efficiently, accelerating innovation and improving productivity across the enterprise.
-Responsibilities:
-Design, implement, and maintain core services of an enterprise-wide agentic AI platform, providing reusable capabilities for agent development, deployment, execution, and management.
-Develop scalable execution environments supporting temporary and persistent agents, including task scheduling, workflow orchestration, state management, and agent lifecycle automation.
-Build secure APIs, connectors, and integration services enabling agents to interact with enterprise applications, data sources, knowledge systems, and business workflows.
-Implement mechanisms for agent authentication, authorization, execution isolation, audit logging, and human-in-the-loop controls.
-Develop monitoring, tracing, logging, and evaluation capabilities to ensure reliable, measurable, and cost-efficient agent operations.
-Evaluate and prototype emerging agentic AI frameworks, tools, and technologies, contributing to technical decisions and continuous platform evolution.
-Work closely with staff engineers, product managers, and development teams to translate platform requirements into robust technical solutions.
-Apply modern software engineering practices, including cloud-native development, automated testing, CI/CD, infrastructure as code, and DevSecOps, while contributing to code reviews and technical mentoring.
-
-Basic Qualifications
-Bachelor's in Computer Science, Software Engineering, Electrical Engineering, or a related technical discipline, or equivalent practical experience (preferred Master's degree).
-5+ years of professional software engineering experience, including hands-on development of distributed systems, cloud-native applications, or scalable backend services.
-Strong programming proficiency in Python and at least one additional language, such as Go, Java, C++, or Rust.
-Experience developing and deploying production-grade software services using cloud platforms such as Microsoft Azure, AWS, or Google Cloud.
-Practical knowledge of containerization, Kubernetes, microservices, REST APIs, API security (such as OAuth, OIDC, and RBAC), and asynchronous or event-driven architectures.
-Hands-on experience with modern AI/LLM technologies, including agentic AI frameworks, tool calling, retrieval-augmented generation, workflow orchestration, LLM evaluation frameworks, and token-cost or latency optimization.
-Understanding of data persistence and transactional or vector databases (such as PostgreSQL, Redis, or vector stores), state management, distributed communication, and enterprise integration patterns.
-Experience with modern software development practices, including Git, CI/CD, automated testing, tracing, and observability tools, as well as execution isolation or sandboxing concepts (such as containers, microVMs, or policy engines).
-Strong analytical, problem-solving, and collaboration skills, with the ability to independently design, implement, and troubleshoot complex software components, conduct code reviews, mentor peers, and partner with product managers and staff engineers.
-Preferred Qualifications
-Proven experience developing and deploying production-grade agentic AI applications or platform services, including agent orchestration, execution, human-in-the-loop approval workflows, and lifecycle management.
-Advanced knowledge of agentic AI frameworks and protocols, such as LangGraph, Semantic Kernel, MCP, or agent-to-agent communication.
-Hands-on experience with distributed execution and workflow orchestration, including technologies such as Temporal, Kubernetes, or equivalent frameworks.
-Experience implementing enterprise-grade security, governance, audit logging, and observability for distributed AI systems.
-Experience with infrastructure as code and DevSecOps tooling, such as Terraform, Pulumi, or equivalent platforms.
-Demonstrated ability to take end-to-end technical ownership of complex software components, from design through production operation.
-Experience developing software platforms or automation solutions in complex enterprise environments, particularly automotive, robotics, industrial automation, or large-scale engineering organizations.
-
-We offer a competitive base salary for this position with a range in US-California of $175,000- $195,000 along with an annual corporate bonus, and a long-term incentive bonus designed to reward sustained impact and contribution over time. Within the salary range, the individual pay is determined based on several factors, including, but not limited to, work experience and job knowledge, complexity of the role, job location, etc.
-Your well-being matters at Bosch! We offer a a benefits package designed to empower you in every area of your life. This includes premium health coverage, a 401(k) with generous matching, resources for financial planning and goal setting, ample paid time off, parental leave, and comprehensive life and disability protection. Your Recruiter can share more details for this position during the interview process.
-Learn more about our full benefits offerings by visiting:
-https://www.myboschbenefits.com/public/welcome
-.
-Equal Opportunity Employer, including disability / veterans.
-*Bosch adheres to Federal, State, and Local laws regarding drug-testing. Employment is contingent upon the successful completion of a drug screen and background check. Candidates who have been offered the position must pass both screenings before their start date.",https://jobs.smartrecruiters.com/BoschGroup/744000168616323-senior-software-engineer-enterprise-agentic-ai-platform?oga=true,,Bosch Group,,Research,,,,,"We Are Bosch.
-At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our areas of activity are every bit as diverse as our outstanding Bosch teams around the world. Their creativity is the key to innovation through connected living, mobility, or industry.
-Let’s grow together, enjoy more, and inspire each other.
-Work LikeABosch
-Reinvent yourself:
-At Bosch, you will evolve.
-Discover new directions:
-At Bosch, you will find your place.
-Balance your life:
-At Bosch, your job matches your lifestyle.
-Celebrate success
-: At Bosch, we celebrate you.
-Be yourself
-: At Bosch, we value values.
-Shape tomorrow:
-At Bosch, you change lives.
-“Invented for Life”
-drives us at Bosch and shapes our vision of the future. From autonomous mobility to AI-powered engineering and business operations, we are transforming how complex technologies are developed, deployed, and operated. Agentic AI represents a fundamental shift in how organizations work, enabling intelligent systems to autonomously execute tasks, collaborate with humans, and continuously improve business processes.
-We are building the technological foundation to bring this transformation to life on an enterprise scale. To help shape this journey, we are looking for an experienced and hands-on senior software engineer who combines deep technical expertise with a passion for building next-generation AI platforms.",https://jobs.smartrecruiters.com/BoschGroup/744000168616323-senior-software-engineer-enterprise-agentic-ai-platform,,
-Senior Financial Business Partner,Full-time,"Basic Minimum Education Qualifications
-:
-Bachelor’s degree in Finance, Accounting, or related business field
-Basic Minimum Work Requirements
-:
-Minimum five (5) years of relevant work experience in Corporate Finance or Accounting. Experience in a client services or laboratory environment is a plus.
-Technical Skills
-:
-Proficiency with MS Office including advanced Microsoft Excel skills.
-Experience working with Accounting, ERP and Business Intelligence systems, such as Power BI/Qlik/Tableau.
-A solid understanding of GAAP and three-statement financial modeling.
-Authorization to work in the United States indefinitely without restriction or sponsorship.
-The Ideal Candidate Possesses the Following:
-Communications
-: The ideal candidate should possess strong verbal and written communication skills as well as raw intellectual aptitude to apply to business and analytical challenges.
-Analytical & Problem-Solving
-: Strong quantitative and analytical skills; can translate data into actionable recommendations. Entrepreneurial problem solver who finds a way to get things done.
-Team Player
-: Collaborative mindset with the ability to work cross-functionally and build strong relationships at all levels of the organization.
-Independence & Accountability:
-Ability to work independently, take ownership of assigned responsibilities, and proactively identify and resolve issues with minimal supervision.",Mid-Senior Level,"Lancaster, PA, United States",Finance,2026-12-23,,"The Senior Financial Business Partner will play a key role in providing financial planning, analysis, and business partnering support for the BioPharma business at Eurofins Lancaster Laboratories. This position will have responsibility for the financial performance, budgeting, forecasting, and reporting of assigned business units and legal entities.
-A successful candidate will work closely with operational and executive leadership to evaluate financial performance, identify risks and opportunities, and support strategic business decisions. This role requires strong financial acumen, independent problem-solving abilities, and the ability to translate complex financial information into actionable business recommendations.
-Senior Financial Business Partner Duties Include but are not Limited to the Following:
-Review and analyze monthly, quarterly, and annual financial statements (P&L, balance sheet, cash flow) for accuracy and insights. Collaborate with Accounting and business leadership during month-end close to review financial results, validate material accruals and revenue recognition assumptions, investigate reporting discrepancies, and ensure accurate financial reporting.
-Analyze revenue performance and profitability across business units, customers, and service offerings, including the impact of pricing, sales volume, business mix, and other commercial drivers. Partner with business leadership to identify growth opportunities and support pricing and commercial decisions.
-Monitor financial performance against budgets, forecasts, and business objectives; identify underlying performance drivers and partner with business leadership to develop, implement, and monitor corrective actions and performance improvement initiatives.
-Partner with operational leadership to analyze key business performance drivers, including labor productivity, resource utilization, staffing levels, capacity, and operational efficiency. Identify opportunities to improve financial performance through operational improvements and resource optimization.
-Lead the annual budgeting process, working with department heads to develop realistic, data-driven budgets and ensure alignment with strategic goals.
-Build and maintain rolling forecasts to project cash flow, revenue, and profitability; monitor performance against these models. Perform scenario and sensitivity analyses to evaluate potential financial outcomes and support management decisions.
-Perform in-depth profitability and cost analyses to identify cost savings, process improvements, and investment opportunities. Support investment evaluations, including preparation and review of business cases, financial return analyses, and capital authorization requests.
-Present findings and recommendations to executive leadership, contributing to long-term strategic planning.
-Collaborate across business segments and functions to provide financial guidance on key business decisions and initiatives.
-Build relationships across centralized functions and group accounting to ensure proper reporting and financial management
-Monitor and analyze Net Working Capital (NWC) and Days Sales Outstanding (DSO) metrics; works with management to implement NWC controls and improvements, including assisting with initiatives to reduce Net Unbilled Revenues (Work in Progress)
-Partner with business leadership to ensure compliance with Eurofins Group standards and delegations of authority polices. Track capital spending and assist businesses with capital authority requests as needed.
-Ensure compliance with relevant accounting standards and company policies; recommend and implement internal controls where needed.
-
-Basic Minimum Education Qualifications
-:
-Bachelor’s degree in Finance, Accounting, or related business field
-Basic Minimum Work Requirements
-:
-Minimum five (5) years of relevant work experience in Corporate Finance or Accounting. Experience in a client services or laboratory environment is a plus.
-Technical Skills
-:
-Proficiency with MS Office including advanced Microsoft Excel skills.
-Experience working with Accounting, ERP and Business Intelligence systems, such as Power BI/Qlik/Tableau.
-A solid understanding of GAAP and three-statement financial modeling.
-Authorization to work in the United States indefinitely without restriction or sponsorship.
-The Ideal Candidate Possesses the Following:
-Communications
-: The ideal candidate should possess strong verbal and written communication skills as well as raw intellectual aptitude to apply to business and analytical challenges.
-Analytical & Problem-Solving
-: Strong quantitative and analytical skills; can translate data into actionable recommendations. Entrepreneurial problem solver who finds a way to get things done.
-Team Player
-: Collaborative mindset with the ability to work cross-functionally and build strong relationships at all levels of the organization.
-Independence & Accountability:
-Ability to work independently, take ownership of assigned responsibilities, and proactively identify and resolve issues with minimal supervision.
-
-This is a full-time position, working Monday–Friday, 8:00 a.m.–5:00 p.m., with additional hour as needed as workload demands. Candidates currently
-living within commuting distance of Lancaster, PA
-are encouraged to apply.
-Excellent full-time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA Medical Devices is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168637091-senior-financial-business-partner?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 30 years, Eurofins has grown from one laboratory in Nantes, France to 58,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 54 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.",https://jobs.smartrecruiters.com/Eurofins/744000168637091-senior-financial-business-partner,,
-"Senior Account Manager - Drug Discovery, San Francisco Bay Area",Full-time,"The ideal candidate:
-Bachelor’s degree in life sciences or technical background in drug discovery related disciplines or master’s degree.
-Proven sales experience in the life science market, preferably within the CRO space.
-Technical depth sufficient for sales development in drug discovery
-Sales skills to manage and develop accounts – negotiation skills, customer management, price leveraging, etc.
-Knowledge of CRM software and MS Office
-Ability to manage time for highest return to the business.
-Understanding sales performance metrics and how to analyze data for reporting purposes and business planning
-Excellent communication and negotiation skills
-An ability to deliver projects and answer inquiries on time
-Business acumen with a problem-solving attitude.
-5+ years in technical life science sales or account management. CRO sales experience preferred.
-Strong communication and presentation skills
-Analytical capabilities using standard data management tools – BI, excel, etc.
-Drug discovery knowledge/ experience
-Valid Driver’s license
-Ability to travel in the assigned customer territories as designated by manager
-Ability to schedule and complete effective in-person meetings with customers
-Ability to utilize remote communication tools effectively such as Zoom and Microsoft teams.
-Must be able to work in the U.S.
-indefinitely
-without sponsorship",Mid-Senior Level,"San Francisco, CA, United States",Sales,2026-12-22,,"At Eurofins, client relationships are our top priority. We’re looking for a motivated and customer-oriented account manager to maintain and grow existing client accounts through the direct sales channel. The goal of this role is to present our full Eurofins Discovery capabilities and provide solutions to our clients through a close partnership and understanding of our customers’ work and potential needs while providing excellent interactions that provide value to the customer.
-Here's what you'll do:
-Work independently to sell Eurofins Discovery full portfolio of both products and services within assigned PNW territory by maintaining current business, expanding to new therapeutic areas and gaining new revenue from other portfolio offerings.
-Proficient understanding of the drug discovery process and selling the portfolio to existing and new customers.
-Build client relationships through use of strategic selling skills and various collaborative approaches with frequent client visits and a standard cadence of business reviews.
-Determine and implement optimum marketing and sales outreach strategies on an account-by-account basis to ensure customers are aware of offerings of interest pertinent to their specific needs.
-Understand pricing throughout the portfolio, leverage pricing as a strategic advantage to provide options to the customer.
-Develop long-term relationships with the customer to address their needs as they arise. Act as the single point of contact to handle customers’ individual needs.
-Provide recommendations and feedback for operational strategy needed to meet client requirements.
-Works closely with internal technical teams and client services to present our offering and close business, facilitating CDA and MSA processes as appropriate
-Travel for this territory will primarily be for training and internal meetings up to 20%
-Develop business plans to grow accounts within the territory on an account-by-account basis and monitor the goals of the plan on a quarterly basis. This includes developing KPIs for the territory to demonstrate success in growing the territory business. Pivoting the plan based on changes in customer needs as pertinent.
-Keep CRM up to date by monitoring accuracy and utilizing it appropriately for account management and business forecasting.
-Track the change in the organization as the customer’s staff changes or acquisition occurs for each account. Follow the moves and work within the to pursue new business if pertinent.
-Develop quarterly and annual sales forecasts based on the account business plan.
-Monitor sales metrics (e.g. quarterly sales results and annual forecasts)
-Suggest actions to improve sales performance and identify opportunities for growth.
-Work to push transactional sales to eCom through customer education and monitoring.
-
-The ideal candidate:
-Bachelor’s degree in life sciences or technical background in drug discovery related disciplines or master’s degree.
-Proven sales experience in the life science market, preferably within the CRO space.
-Technical depth sufficient for sales development in drug discovery
-Sales skills to manage and develop accounts – negotiation skills, customer management, price leveraging, etc.
-Knowledge of CRM software and MS Office
-Ability to manage time for highest return to the business.
-Understanding sales performance metrics and how to analyze data for reporting purposes and business planning
-Excellent communication and negotiation skills
-An ability to deliver projects and answer inquiries on time
-Business acumen with a problem-solving attitude.
-5+ years in technical life science sales or account management. CRO sales experience preferred.
-Strong communication and presentation skills
-Analytical capabilities using standard data management tools – BI, excel, etc.
-Drug discovery knowledge/ experience
-Valid Driver’s license
-Ability to travel in the assigned customer territories as designated by manager
-Ability to schedule and complete effective in-person meetings with customers
-Ability to utilize remote communication tools effectively such as Zoom and Microsoft teams.
-Must be able to work in the U.S.
-indefinitely
-without sponsorship
-
-Salary Range: $120,000 - $155,000/yr.
-What we offer:
-Excellent full time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA Discovery Services is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168632959-senior-account-manager-drug-discovery-san-francisco-bay-area-?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organization services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organizations. It also has a rapidly developing presence in highly specialized and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 30 years, Eurofins has grown from one laboratory in Nantes, France to 58,000 staff across a decentralized and entrepreneurial network of 900 laboratories in over 54 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
-In 2024, Eurofins generated total revenues of EUR € 6,515 billion, and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000168632959-senior-account-manager-drug-discovery-san-francisco-bay-area-,,
-Microbiology Laboratory Supervisor,Full-time,"Minimum Qualifications:
-HS diploma plus 5+years’ laboratory experience
-2+ years' supervisory experience in related field.
-Additional Preferences:
-BS Degree plus 2+ years’ laboratory experience
-Experience in laboratory procedures, data analysis, computer operations, mathematics, and technical/business writing.",Mid-Senior Level,"Battle Creek, MI, United States",Science,2026-12-22,,"The Laboratory Supervisor receives sufficient authority from, and is accountable to, the Business Unit Manager or appointed designate for the successful completion of assigned duties and responsibilities and has the authority to take action necessary to carry out the duties and responsibilities of this position and to identify the occurrence of departures from the quality system or from the procedures for performing tests and/or calibrations, so long as such action does not deviate from established company guidelines, is consistent with sound technical and business judgment, and follows the practices of the laboratory
-Acts as back up to Laboratory/Quality Manager in their absence
+"Assistant Project Manager - Eurofins Drinking Water and Wastewater Central, LLC",Full-time,"Associates degree (four years client-relationship/client service experience may substitute for degree)
+Experience:
+1-3 years business experience required
+Prefer bench chemist experience
+Proficient computer skills (word, excel)
+Excellent written and oral communication skills.
+Authorization to work in the United States indefinitely without restriction or sponsorship
+Professional working proficiency in English is a requirement, including the ability to read, write and speak in English.",Entry Level,"South Bend, IN, United States",Project Management,2026-12-23,,"The Assistant Project Manager supports the Project Management staff in servicing clients to meet the Client Service Organization mission
 Essential Duties and Responsibilities:
-Demonstrates and promotes the company vision
-Regular attendance and punctuality
-Assist the Business Unit Manager in managing daily operations of the microbiology department including scheduling, supervising, instructing, monitoring, and assisting in the performance of manual and instrumental analyses
-Perform timely and accurate analysis of samples to meet customer commitments. This includes, but is not limited to, sample preparation for analysis, sample analyses, data review and reduction, and providing data interpretation and opinions
-Has authority to execute a work stoppage in the event of a quality issue that would require the lab to stop operations until investigation gives assurance that work can begin
-Work with direct supervisor or director to commence work as a result of a work stoppage
-Use appropriate quality measures, which meet or exceed the standards, set by, government regulations, and company requirements, when performing assigned tasks.
-Promote the company image through the exercising sound and ethical business practices as related to the public and our customers
-Understand and follow Quality System documents relevant to responsibilities, e.g., Quality Manual, Standard Operation Procedures (SOPs), and Test Methods
-Perform microbiological testing on client samples using appropriate instruments and techniques as workload requires
-Troubleshoot equipment/instruments utilized and performs minor repairs
-Coordinate major instrument repairs with repair person(s) and local quality representative
-Establish and implement procedures to ensure that assigned equipment is properly cleaned, calibrated/standardized, and adequate for the testing performed and is maintained in good working order. This includes maintaining equipment operating instructions, manuals, and required logbooks
-Ensures all regulatory procedures pertaining to sample testing are followed correctly, if they are in normal course of work
-Maintain a neat and accurate record system; keeps accurate records of work performed on a daily basis and as needed for quality control results
-Assist laboratory staff in making sure that analytical work done under quality system requirements
-Review and evaluate test data generated within assigned area of responsibility for technical accuracy, as well as SOP and test method compliance. Perform and provide basic evaluation of statistical tests to determine the quality accuracy of data and report values
-Investigate to determine the cause of non-conformances that are identified, determine and implement corrective action; and follow-up to ensure that the corrective action resolved the problem
-Review and validate technical data to ensure ready to report
-Review applications, conduct interviews, and make hiring decisions for the position reporting to this position
-Train and document the training of assigned technical staff on test methods, formal SOPs, regulations, and laboratory policies/procedures applicable to area of responsibility
-Review annually the performance of personnel that report directly to this position and provide written reviews to the Business Unit Manager for approval
-Remain current on technical, industry, and business advancements and trends as suggested by the Business Unit Manager
-Maintain a perpetual state of readiness and willingness to respond to the queries and needs of clients, staff, and coworkers; assures that clients are kept informed and their needs are met
-Adhere to all pertinent company health, safety, and environmental regulations
-Perform other duties as assigned
-Conducts all activities in a safe and efficient manner
+Project set-up
+Creates bottle orders
+Schedules courier or field sampler, if needed
+Confirms non-Eurofins Environment Testing America subcontract labs are on the approved list and set up as vendors for existing work
+Generates accounting software requisition when sending subcontract samples
+Sample Receipt
+Reviews log-in
+Generates subcontract paperwork
+Sends client sample receipt confirmation
+Reviews draft invoice
+Confirms that any client needed information (purchase order, project number, etc.) is recorded in LIMS for invoicing
+Reporting
+Creates and issues final report by client due date
+Issues final data package
+State reporting forms and submission
+Data upload
+Compiles case narrative
+Invoicing
+Reviews final invoice before issuing to client
+Generates credit/debit memos as needed
+Submits credit/debit memos for approval
+Submits approved credit/debit memos to client, if needed
+Submits revised invoices
 
-Minimum Qualifications:
-HS diploma plus 5+years’ laboratory experience
-2+ years' supervisory experience in related field.
-Additional Preferences:
-BS Degree plus 2+ years’ laboratory experience
-Experience in laboratory procedures, data analysis, computer operations, mathematics, and technical/business writing.
-
-Shift: Tuesday-Saturday, 9:00am-6:00pm
-Candidates currently living within a commutable distance to Battle Creek., MI are encouraged to apply.
-What we offer:
-Excellent full time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA Food Testing is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168629999-microbiology-laboratory-supervisor?oga=true,,Eurofins,,Research,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 30 years, Eurofins has grown from one laboratory in Nantes, France to 58,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 54 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
-In 2021, Eurofins generated total revenues of EUR 6.72 billion, and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000168629999-microbiology-laboratory-supervisor,,
-Laboratory Technician I,Full-time,"Basic Minimum Qualifications (BMQ)
-Plating
-Plate reading
-Sample preparation
-Education/Experience (BMQ)
-HS Diploma required
-Additional Preferences
-AS or BS Degree in Microbiology, Food Sciences, Chemistry, Biology, Biochemistry or a related field
-Ability and/or Skills (BMQ)
-Excellent interpersonal and organizational skills
-Excellent communication skills
-Responsive problem solver and action oriented
-Other Factors
-Willing to work overtime, weekends and holidays
-Authorization to work in the United States indefinitely without restriction or sponsorship",Entry Level,"Battle Creek, MI, United States",Production,2026-12-22,,"Position Summary
-The Laboratory Technician I receives sufficient authority from, and is accountable to the Laboratory Supervisor or appointed designate for the successful completion of assigned duties and responsibilities and has the authority to take action necessary to carry out the duties and responsibilities of this position and to identify the occurrence of departures from the quality system or from the procedures for performing tests and/or calibrations, so long as such action does not deviate from established company guidelines, is consistent with sound technical and business judgment, and follows the practices of the laboratory.
-Essential Duties and Responsibilities
-Demonstrates and promotes the company vision
-Regular attendance and punctuality
-Reads, understands and follows management system requirements as relevant to responsibilities, including but not limited to requirements found in the Quality Manual, SOPs, Local Work Instructions and Methods which in turn ensures compliance with ISO/IEC 17025/AOAC ALACC requirements and relevant government regulatory.
-Adhere to all health, safety, and environmental regulations relative to assigned analytical work; maintain and assist others in maintaining a clean, safe work environment.
-Registration of incoming samples (as needed), maintaining a neat and accurate record system of work performed on a daily basis and as needed for quality control tests or regulatory purposes.
-Enter the sample data into Eurofins eLIMS system in a timely and accurate manner.
-Complete laboratory testing on all incoming samples in an accurate, efficient and timely manner; ensure sample turnaround time goals are met or exceeded.
-Verify results and submit results to the appropriate personnel for transmission, in a timely manner.
-Identify process difficulties and report these together with proposed solutions to supervisor.
-Maintain a perpetual state of readiness and willingness to respond to the queries and needs of clients, staff, and co-workers.
-Maintain cooperative working relationships with all company employees. Communicate orally and in writing to co-workers. This includes “intra” and “inter” departmental employees.
-Promote the company image through the exercising of sound and ethical business practices as related to the public and our customers.
-Continually strive to improve the quality of work we provide to our clients through existing and new technologies
-Identify non-conformances and out-of-specifications
-Conducts all activities in a safe and efficient manner
-Performs other duties as assigned
-
-Basic Minimum Qualifications (BMQ)
-Plating
-Plate reading
-Sample preparation
-Education/Experience (BMQ)
-HS Diploma required
-Additional Preferences
-AS or BS Degree in Microbiology, Food Sciences, Chemistry, Biology, Biochemistry or a related field
-Ability and/or Skills (BMQ)
-Excellent interpersonal and organizational skills
-Excellent communication skills
-Responsive problem solver and action oriented
-Other Factors
-Willing to work overtime, weekends and holidays
+Associates degree (four years client-relationship/client service experience may substitute for degree)
+Experience:
+1-3 years business experience required
+Prefer bench chemist experience
+Proficient computer skills (word, excel)
+Excellent written and oral communication skills.
 Authorization to work in the United States indefinitely without restriction or sponsorship
+Professional working proficiency in English is a requirement, including the ability to read, write and speak in English.
 
-What we offer:
-Excellent full time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA Food Testing is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168629889-laboratory-technician-i?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins works with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-Eurofins is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. Eurofins is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. The Group also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over just 30 years, Eurofins has grown from one laboratory in Nantes, France to 55,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 50 countries. Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.",https://jobs.smartrecruiters.com/Eurofins/744000168629889-laboratory-technician-i,,
-GMP Quality Assurance Associate,Full-time,"A minimum of a Bachelor’s Degree in a Pharmacy, Chemistry or biology related discipline
-Postgraduate degree (MSC or equivalent) in science or management related discipline, preferable
-5+ years QA/GMP experience in the pharmaceutical or related industry
-In depth knowledge of Good Manufacturing Practice Regulations
-Experience of industry quality systems/standards, e.g. ICHQ10, ISO 9000
-Excellent interpersonal/ organizational skills, e.g. communication, decision making, negotiating, problem solving
-Experienced GMP Auditor
-Experience in process improvement
-Customer serviced orientated, i.e. ability to interact effectively with clients and regulatory authorities
-Ability to work unsupervised
-Computer literate
-Ability to learn new tasks
-Ability to think critically and solve problems quickly and efficiently",Mid-Senior Level,"Madison, WI, United States",Quality Assurance,2026-12-22,,"The GMP QA Associate is responsible for supporting the local implementation and operation of the GMP Quality Management System. The role aims to ensure the site remains in a state of GMP compliance providing expert advice relating to GMP and by actively participating in investigations, audits, data reviews, validation projects, and the delivery of GMP related training, etc.
-Demonstrates and promotes the company vision
-Regular attendance and punctuality
-Applies GMP/GLP in all areas of responsibility, as appropriate
-Supports the implementation of the global GMP quality management system, helping to ensure that site specific requirements are addressed locally
-Monitors and reports on appropriate site metrics and data trends related to the performance of the site quality management system for input into the Management Review Process
-Reviews and approves site quality documents (SOP’s, Policies, etc.) to ensure compliance with GMP, Eurofins document management procedures and other applicable quality standards
-Supports the supplier qualification program by participating in assessments and leading third party audits
-Provides regulatory approval of study related documentation (i.e. batch records, protocols, reports, certificates of analysis, etc) prior to release to the Client
-Supports the GMP QA internal audit program by scheduling, planning leading, reporting, and following up of system, process and facility audits
-Participates in projects to ensure facilities, utilities, equipment and computer systems are appropriately validated/ qualified; approval of key validation deliverables
-Leads and approves investigations deviations, OOS, customer complaints, etc.) into the cause and resolution of quality defects
-Participates to the development and delivery of GMP training
-Provide advice and guidance and independent review to the site on aspects of quality and GMP compliance
-Deputizes for the GMP QA Manager in Leading the Management Review Process and in hosting client and Regulatory Authority inspections, coordinating the response to observations and follow-up of corrective actions
-Represents Eurofins GMP QA at conferences and seminars
-Batch review and release/ rejection of Active Pharmaceutical Ingredient (API)
-Batch review and release/rejection/recall of US-based Investigational Medicinal Product (IMP)
-Manages the global supplier qualification program
-Supports the GMP QMS, helping to ensure the site-specific requirements are addressed.
-Provides review and quality approval of study-related documentation (e.g., protocols, reports, certificates of analysis, methods) prior to release to the client.
-Assists in support of the GMP internal audit program by scheduling and conducting internal audits.
-Reviews and approves quality events, including deviations, OOS investigations, change controls, and CAPA.
-Conducts all activities in a safe and efficient manner
-Performs other duties as assigned
+Position is Full-time position Monday to Friday 8 am to 5 pm with possible overtime.
+Compensation: $19.00 - $24.00 / hr (DOE).
+Role can be remote.
+Eurofins Environment Testing (USA) provides a compensation range for informational purposes, the actual base compensation may vary based upon, but not limited to, relevant experience and skill set, base compensation of internal peers, business sector, and geographic location.
+As a Eurofins employee, you will become part of a company that has received national recognition as a great place to work. We offer excellent full-time benefits including comprehensive medical coverage, life and disability insurance, 401(k) with company match, paid holidays, paid time off, and dental and vision options.
+We support your development!
+Do you feel you don’t match 100% of the requirements? Don’t hesitate to apply anyway! Eurofins companies are committed to supporting your career development.
+We embrace diversity!
+Eurofins network of companies believe in strength and innovation through diversity, being an Equal Opportunity Employer. We prohibit discrimination against employees or applications based on gender identity and/or expression, race, nationality, age, religion, sexual orientation, disability, and everything else that makes employees of Eurofins companies unique.
+Sustainability matters to us!
+At Eurofins, we believe sustainability is at the heart of everything we do. Guided by our vision to be the Global Leader in “Testing for Life,” our mission to contribute to a healthier and safer world, and our core values, we are building a strong foundation for Environmental, Social, and Governance (ESG) initiatives. Eurofins’ commitment to sustainability begins within our own companies through a shared responsibility to people and the planet. With climate change posing an imminent threat, Eurofins and its many companies recognize their duty to proactively reduce or offset the environmental impact of essential operations while also helping our clients do the same—serving as a true ESG Enabler.
+Find out more in our career page: https://careers.eurofins.com/
+Company description
+: Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
+The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in discovery pharmacology, forensics, advanced material sciences and agroscience contract research services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
+In over 35 years, Eurofins has grown from one laboratory in Nantes, France to 61,000 staff across a decentralised and entrepreneurial network of ca. 900 laboratories in 61 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
+In 2025, Eurofins generated total revenues of EUR 7.296 billion, and has been among the best performing stocks in Europe over the past 20 years.
+Eurofins USA Environment Testing is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168662972-assistant-project-manager-eurofins-drinking-water-and-wastewater-central-llc?oga=true,,Eurofins,,Environmental Services,,,,,"Eurofins Scientific is a network of independent companies providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work to ensure the products they supply are safe, their ingredients are authentic, and labelling is accurate.
+Eurofins is dedicated to delivering testing services that contribute to the health and safety of society and the planet, and to its corporate responsibility to protect the environment and ensure diversity, equity, and inclusion across the entire network of Eurofins companies.
+With over 50 laboratories and more than 40 service centers nationwide, Eurofins Environment Testing provides full-service environmental analysis across all 50 states. Our network supports public and private clients—including DoD, DOE, and municipalities—through robust logistics and continuous investment in people, technology, and infrastructure. We offer comprehensive testing for air, water, soil, sediment, tissue, and waste, covering a wide range of analytes including PFAS, metals, VOCs/SVOCs, dioxins/furans, radiochemicals, and more.",https://jobs.smartrecruiters.com/Eurofins/744000168662972-assistant-project-manager-eurofins-drinking-water-and-wastewater-central-llc,,
+Fairmont Gold & Executive Lounge Manager,Full-time,"What You Bring
+Previous leadership experience in Rooms and Food & Beverage at a five-star or luxury hotel
+A strong background in customer service
+Strong interpersonal, problem-solving and conflict-resolution skills
+Ability to plan and organize the work of others and stay calm under pressure in a fast-paced environment
+A professional presentation and the ability to work well with all kinds of people
+Computer literacy
+Fluent spoken and written English; a second language is a plus
+ServSafe and TIPS certifications are a plus
+Physical Requirements
+Stand and walk for most of a 9-hour shift
+Lift up to 50 lbs, and bend, kneel, push and pull
+Occasionally use ladders, stairs and ramps
+Salary:
+$90,000 – $95,000 per year
+Why Join Us
+Benefits: medical, dental, vision, 401(k), etc.
+Complimentary employee meals
+Discounted room rates at Accor hotels worldwide
+Opportunities to grow your career within Fairmont and Accor",Associate,"Los Angeles, CA, United States",Customer Service,2026-12-23,,"About the Role
+Fairmont Gold is our exclusive hotel within a hotel. It has its own private lounge, reception and personalized service. As Fairmont Gold Manager, you'll run the whole operation, from the moment a guest books until after they leave. You'll lead the Fairmont Gold team and work with every department in the hotel to give our most loyal guests a stay they'll want to repeat.
+The Fairmont Gold Manager is responsible for ensuring the entire operation is running smoothly for both our guests and our heartists, by creating a sense of enhanced service and perfect overall experience, in lounge and during the entirety of the stay for our guests. The Fairmont Gold Manager will be proactive in ensuring the inventory, lounge, pantry and both rooms and food and beverage are as should be at all times. The Fairmont Gold Manager will not only be an ambassador to Fairmont Gold, but also an ambassador of the hotel and assist guests with providing an overview of the property and amenities.
+What You'll Do
+Lead daily Fairmont Gold operations: monitor arrivals and departures, track room status and inventory, and make sure rooms, amenities and the lounge meet Fairmont Gold standards
+Act as the Fairmont Gold Manager on Duty, resolving guest concerns quickly and working closely with the hotel Manager on Duty
+Lead pre-shift meetings, build schedules within productivity guidelines, and manage meal and break periods
+Recruit, train and develop team members and supervisors, and handle coaching and corrective action with People & Culture
+Work with Culinary on the daily lounge menu, occupancy updates, dietary needs and special requests
+Partner with Housekeeping, Engineering, Food & Beverage and the Guest Experience Manager to deliver smooth service and VIP arrangements
+Oversee the lounge's food and beverage service, cleanliness, sanitation and ambiance, including music, lighting and TVs
+Manage honor bar inventory and create food and beverage promotions that improve the guest experience and drive sales
+Document and escalate guest issues using our guest recovery tools
+Build strong guest relationships that grow Fairmont Gold loyalty
+Make sure team members follow Fairmont Gold standard operating procedures, hotel policies and safety rules
 
-A minimum of a Bachelor’s Degree in a Pharmacy, Chemistry or biology related discipline
-Postgraduate degree (MSC or equivalent) in science or management related discipline, preferable
-5+ years QA/GMP experience in the pharmaceutical or related industry
-In depth knowledge of Good Manufacturing Practice Regulations
-Experience of industry quality systems/standards, e.g. ICHQ10, ISO 9000
-Excellent interpersonal/ organizational skills, e.g. communication, decision making, negotiating, problem solving
-Experienced GMP Auditor
-Experience in process improvement
-Customer serviced orientated, i.e. ability to interact effectively with clients and regulatory authorities
-Ability to work unsupervised
-Computer literate
-Ability to learn new tasks
-Ability to think critically and solve problems quickly and efficiently
+What You Bring
+Previous leadership experience in Rooms and Food & Beverage at a five-star or luxury hotel
+A strong background in customer service
+Strong interpersonal, problem-solving and conflict-resolution skills
+Ability to plan and organize the work of others and stay calm under pressure in a fast-paced environment
+A professional presentation and the ability to work well with all kinds of people
+Computer literacy
+Fluent spoken and written English; a second language is a plus
+ServSafe and TIPS certifications are a plus
+Physical Requirements
+Stand and walk for most of a 9-hour shift
+Lift up to 50 lbs, and bend, kneel, push and pull
+Occasionally use ladders, stairs and ramps
+Salary:
+$90,000 – $95,000 per year
+Why Join Us
+Benefits: medical, dental, vision, 401(k), etc.
+Complimentary employee meals
+Discounted room rates at Accor hotels worldwide
+Opportunities to grow your career within Fairmont and Accor
 
-Your data:
-As part of any recruitment process, the company collects and processes personal data relating to job applicants. The company is committed to being transparent about how it collects and uses that data and to meeting its data protection obligations.
-Eurofins is a M/F, Disabled, and Veteran Equal Employment Opportunity and Affirmative Action employer.
-Eurofins USA Food Testing is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168627149-gmp-quality-assurance-associate?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins works with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-Eurofins is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. Eurofins is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. The Group also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over just 30 years, Eurofins has grown from one laboratory in Nantes, France to 55,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 50 countries. Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
-In 2020, Eurofins generated total revenues of EUR € 5.4 billion, and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000168627149-gmp-quality-assurance-associate,,
-Sample Management Technician,Full-time,"Minimum Qualifications:
-Associate degree with 2+ years of relevant experience, or Bachelor’s degree in a life science-related field.
-Demonstrated experience in sample receipt, storage, shipment, distribution, or analytical support in a regulated environment.
-Strong organizational and time management skills with the ability to manage multiple priorities.
-Effective interpersonal and communication skills for working across departments.
-Proficiency in Microsoft Office and the ability to quickly learn new electronic systems (e.g. DLIMS, or equivalent).
-Authorization to work in the United States indefinitely without restriction or sponsorship.
-Must be able to lift a minimum of 50 lbs.
-Preferred Qualifications:
-Familiarity with antibody-drug conjugates (ADCs), biologics, and other hazardous sample types, with willingness to work with them as needed.
-Experience handling reference standards, GMP/GLP samples, or materials in controlled environments.
-Previous experience supporting audits, inspections, or regulatory compliance.
-Ability to adapt to changing business needs and work both independently and as part of a team.
-Willingness to provide flexible shift or weekend coverage as required
-Key Attributes
-Self-motivated, proactive, and adaptable to a dynamic work environment.
-High attention to detail and accuracy in documentation.
-Strong problem-solving skills with the ability to escalate issues appropriately.
-Commitment to compliance, safety, and continuous improvement.",Entry Level,"Gaithersburg, MD, United States",Science,2026-12-22,,"We are seeking a highly organized and detail-oriented Sample Management Technician to join our team. This role is critical in ensuring the compliant receipt, storage, management, shipment, and distribution of samples, reference standards, and critical reagents to support analytical testing. The successful candidate will play a key role in maintaining accurate inventory, ensuring proper chain of custody, and supporting cross-functional stakeholders in a regulated environment.
-Key Responsibilities
-Receive, log, store, and distribute samples, reference standards, and critical reagents in compliance with GxP requirements and site-specific SOPs.
-Handle and process incoming and outgoing sample shipments, ensuring compliance with shipping regulations, temperature control requirements, and proper documentation.
-Ensure proper chain of custody for all samples, maintaining accurate and traceable records in systems such as DLIMS (Development Laboratory Information System) or equivalent platforms.
-Prepare and verify sample aliquots, ensuring accuracy of volumes, labeling, and traceability.
-Maintain controlled temperature storage units (e.g., refrigerators, freezers, environmental chambers) and ensure materials remain within defined conditions.
-Perform routine inventory reconciliation and promptly address discrepancies.
-Support internal and external audits by providing accurate documentation and records of sample management activities.
-Review and verify incoming documentation for completeness, accuracy, and compliance.
-Identify and escalate deviations or nonconformities in a timely manner, ensuring proper documentation and communication.
-Collaborate with cross-functional teams (Analytical Sciences, Manufacturing, Formulation, Research and Development, etc.) to ensure business needs are met.
-Work with hazardous materials, including but not limited to antibody-drug conjugates (ADCs), biologics, and other complex sample types as determined by business requirements.
-Complete all assigned activities following established GxP, safety protocols, and company policies.
-Contribute to a culture of continuous improvement by identifying and implementing process enhancements.
-
-Minimum Qualifications:
-Associate degree with 2+ years of relevant experience, or Bachelor’s degree in a life science-related field.
-Demonstrated experience in sample receipt, storage, shipment, distribution, or analytical support in a regulated environment.
-Strong organizational and time management skills with the ability to manage multiple priorities.
-Effective interpersonal and communication skills for working across departments.
-Proficiency in Microsoft Office and the ability to quickly learn new electronic systems (e.g. DLIMS, or equivalent).
-Authorization to work in the United States indefinitely without restriction or sponsorship.
-Must be able to lift a minimum of 50 lbs.
-Preferred Qualifications:
-Familiarity with antibody-drug conjugates (ADCs), biologics, and other hazardous sample types, with willingness to work with them as needed.
-Experience handling reference standards, GMP/GLP samples, or materials in controlled environments.
-Previous experience supporting audits, inspections, or regulatory compliance.
-Ability to adapt to changing business needs and work both independently and as part of a team.
-Willingness to provide flexible shift or weekend coverage as required
-Key Attributes
-Self-motivated, proactive, and adaptable to a dynamic work environment.
-High attention to detail and accuracy in documentation.
-Strong problem-solving skills with the ability to escalate issues appropriately.
-Commitment to compliance, safety, and continuous improvement.
-
-The position is onsite, full-time, Monday through Friday, from 8 am to 5 pm, with overtime as needed.
-Candidates living within a commutable distance of
-Gaithersburg, MD
-, and the surrounding areas are encouraged to apply. The compensation range is between
-$24-29/hr based on experience level
-Excellent full-time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA PSS Insourcing Solutions is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168622659-sample-management-technician?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 30 years, Eurofins has grown from one laboratory in Nantes, France to 58,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 54 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.
-In 2021, Eurofins generated total revenues of EUR 6.72 billion, and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000168622659-sample-management-technician,,
-Quality Control Scientist,Full-time,"The Ideal Candidate will Have:
-Ability to work independently in a high-paced team environment, meet deadlines, and prioritize work from multiple projects.
-Escalate to management any potential concern
-Technical writing skills
-Problem-solving ability
-Minimum Qualificaitons:
-Bachelor’s degree, preferably in a life science discipline, with 1-2 years of experience
-Hands-on experience with various analytical techniques including bioassays, flow cytometry, sequencing, PCR etc.
-Experience working in a fast-paced GMP Environment
-Scientific knowledge and direct experience with analytical method transfer requirements and processes
-Authorization to work in the United States indefinitely without restriction or sponsorship",Associate,"Cambridge, MA, United States",Science,2026-12-22,,"We are seeking a detail-oriented and collaborative individual to join our team as a QC Analyst, supporting routine testing, data analysis, and laboratory operations within a GMP environment:
-Primary Responsibilities:
-Work with client team on routine testing and if needed for method transfer or qualification
-Make and Review entries in DELTAV, CMMS, validation software, LIMS and system SOPs for the QC laboratory
-Maintain and operate analytical instrumentation for a variety of analytical methods
-Analyze data; interpretation of data within given parameters
-Write QEs and Investigate out of specification or unexpected results and study outcomes
-Escalate and assist in the resolution of complex issues
-Independently develop, author, and execute protocols, reports and other related documents
-Communicate effectively with peers, and demonstrate collaboration within the team for knowledge transfer
-Support the implementation and execution of training programs and processes for less experienced QC Analysts
-Draft and review technical documents
-Maintain/Assist in sample inventory and perform stability sample shipments to external contract laboratories and/or sample storage vendors
-Support stability data analysis along with stability document reviews
-Managing and/or Assisting
-General cleaning and upkeep of the laboratory
-
-The Ideal Candidate will Have:
-Ability to work independently in a high-paced team environment, meet deadlines, and prioritize work from multiple projects.
-Escalate to management any potential concern
-Technical writing skills
-Problem-solving ability
-Minimum Qualificaitons:
-Bachelor’s degree, preferably in a life science discipline, with 1-2 years of experience
-Hands-on experience with various analytical techniques including bioassays, flow cytometry, sequencing, PCR etc.
-Experience working in a fast-paced GMP Environment
-Scientific knowledge and direct experience with analytical method transfer requirements and processes
-Authorization to work in the United States indefinitely without restriction or sponsorship
-
-The position is full-time, Monday-Friday from 8am-5pm. Candidates living within a commutable distance of Cambridge, MA and the surrounding areas are encouraged to apply.
-Excellent full-time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins Lancaster Laboratories Professional Scientific Services® (PSS) is a global, award-winning insourcing solution that places our people at our clients’ site dedicated to running and managing laboratory services while eliminating headcount, co-employment and project-management worries.
-We infuse our 55-year track record of scientific and laboratory operations expertise, as well as HR and great place to work best practices, to recruit, hire, train and manage highly qualified scientists to perform laboratory services using our client’s quality systems and equipment.
-To learn more about Eurofins Lancaster Laboratories, please explore our website
-www.eurofinsus.com
-.
-Eurofins USA PSS Insourcing Solutions is a M/F, Disabled, and Veteran Equal Employment Opportunity and Affirmative Action employer.
-Eurofins USA PSS Insourcing Solutions is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168619189-quality-control-scientist?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins works with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-Eurofins believes it is a global leader in food, environmental, pharmaceutical and cosmetics products testing and in agroscience CRO services. It is also one of the global independent market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, CDMO, advanced material sciences and in the support of clinical studies.
-In over just 30 years, Eurofins has grown from one laboratory in Nantes, France to over 47,000 staff across a network of more than 900 independent companies in over 50 countries and operating more than 800 laboratories. Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products, as well as providing innovative clinical diagnostic testing services, as one of the leading global emerging players in specialised clinical diagnostics testing.
-In 2021, Eurofins generated total revenues of EUR 6.72 billion, and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000168619189-quality-control-scientist,,
-Scientific Group Leader II - HPLC Method Establishment,Full-time,"Basic Minimum Qualifications:
-Bachelor's degree in Chemistry, Biology, Biochemistry or related degree concentration
-Minimum of 4 years combined of laboratory and/or leadership experience
-Authorization to work in the United States indefinitely without restriction or sponsorship",Mid-Senior Level,"Lancaster, PA, United States",Science,2026-12-22,,"Essential Duties and Responsibilities:
-Support and promote company policies and procedures
-Proactive and effective escalation to appropriate management
-Ensure that the quality policy program is understood, implemented, and maintained; identify,
-prevent, or correct any departures from the quality system
-Enforces safety policies across all areas of responsibility
-Perform laboratory tasks as required to deliver on department objectives
-Monitor and control cost
-Perform all functions in support of and in compliance with all state and federal employment
-regulations
-Communicates effectively with client staff members
-Conducts all activities in a safe and efficient manner
-Performs other duties as assigned
-Leader of Direct Reports:
-Foster a positive and professional work environment
-Communicate a clear vision and motivate staff to excel
-Monitor and approve employees’ time worked through time-entry system
-Follow communication plan policy for regular meetings as directed by your business unit
-Coach, train, and develop others within the group with respect to their personal development
-to maximize performance
-Manage workflow and perform daily monitoring to meet customer service needs and KPI
-Conduct semi-annual performance reviews and interview applicants
-Perform training record review for direct reports
-Ensure data integrity record keeping to maintain compliance
-Confront and address problems, concerns and performance issues in real time
-Expand self-awareness and develop leadership skills as defined; attend applicable
-leadership training based on identified needs
-Effectively delegate and exercise accountability of self and others
-Additional Responsibilities of Scientific Group Leader II:
-Empower:
-Mentor direct reports toward successful higher level development/promotion
-Perform succession planning in preparation for growth of team and self
-Customer Focus:
-Independently act as technical lead in calls/audits for non-escalated issues
-Numeracy:
-Review and approve quotes as role requires. Identify and take action when pricing is inaccurate
-Technical Knowledge/Decision Making:
-Comprehensive understanding of instrumental and/or analytical theory for all technical disciplines they oversee (primarily HPLC, and other separation techniques) and provides support beyond own team
-Independent accurate impact assessment of data, with recognition of which issues require escalation to upper management for awareness
-Lead investigations independently through technical writing, root cause analysis, robust CAPA, and complete impact assessment for on time closure
-Initiate Change/Execution:
-Continually evaluate systems and processes, making adjustments to help improve overall productivity, efficiency and quality in the department
-Propose and lead new LEAN initiatives in the department and support LEAN initiatives in the division
-
-Basic Minimum Qualifications:
-Bachelor's degree in Chemistry, Biology, Biochemistry or related degree concentration
-Minimum of 4 years combined of laboratory and/or leadership experience
-Authorization to work in the United States indefinitely without restriction or sponsorship
-
-Working schedule will be
-Full-Time, Monday-Friday, 8:00 a.m.-5:00 p.m., plus additional hours as needed.
-Candidates currently living within a commutable distance of
-Lancaster, PA
-are encouraged to apply.
-Excellent full-time benefits including:
-Comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA BioPharma Services is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168617539-scientific-group-leader-ii-hplc-method-establishment?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organization services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organizations. It also has a rapidly developing presence in highly specialized and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 30 years, Eurofins has grown from one laboratory in Nantes, France to 58,000 staff across a decentralized and entrepreneurial network of 900 laboratories in over 54 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.",https://jobs.smartrecruiters.com/Eurofins/744000168617539-scientific-group-leader-ii-hplc-method-establishment,,
-Lab Logistics Technician,Full-time,"The Ideal Candidate will Have:
-Experience with veeva and/or LIMS
-Experience working in a fast-paced GMP environment
-Minimum Qualificaitons:
-Associate degree/High school diploma required.
-Must be attentive to detail and organized
-Scientific knowledge and direct experience with analytical method transfer requirements and processes
-Open to training and learning new techniques of inventory management like Smartsheet etc.
-Authorization to work in the United States indefinitely without restriction or sponsorship",Entry Level,"Cambridge, MA, United States",Science,2026-12-22,,"We are seeking a highly organized and proactive individual to support sample and reagent management in a dynamic laboratory environment.
-Primary Responsibilities:
-Sample Management which includes from receiving samples from operations and GMP receipt and scanning all files to LIMS.
-Reagent management, which includes reagent receiving, labeling, checking expiration dates; making necessary entry to LIMS
-Lab organization of samples and reagents, consumable and non-consumables inventory check, and stacking pipet tips.
-Scanning assay data sheets to veeva, creating LRs and checking LRs for DI
-Maintain the lab- run regular chores on cleaning including vac tarps and emptying bins
-
-The Ideal Candidate will Have:
-Experience with veeva and/or LIMS
-Experience working in a fast-paced GMP environment
-Minimum Qualificaitons:
-Associate degree/High school diploma required.
-Must be attentive to detail and organized
-Scientific knowledge and direct experience with analytical method transfer requirements and processes
-Open to training and learning new techniques of inventory management like Smartsheet etc.
-Authorization to work in the United States indefinitely without restriction or sponsorship
-
-The position is full-time, Monday-Friday from 8am-5pm. Candidates living within a commutable distance of Cambridge, MA and the surrounding areas are encouraged to apply.
-Excellent full-time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins Lancaster Laboratories Professional Scientific Services® (PSS) is a global, award-winning insourcing solution that places our people at our clients’ site dedicated to running and managing laboratory services while eliminating headcount, co-employment and project-management worries.
-We infuse our 55-year track record of scientific and laboratory operations expertise, as well as HR and great place to work best practices, to recruit, hire, train and manage highly qualified scientists to perform laboratory services using our client’s quality systems and equipment.
-To learn more about Eurofins Lancaster Laboratories, please explore our website
-www.eurofinsus.com
-.
-Eurofins USA PSS Insourcing Solutions is a M/F, Disabled, and Veteran Equal Employment Opportunity and Affirmative Action employer.
-LI-EB1
-Eurofins USA PSS Insourcing Solutions is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000168615569-lab-logistics-technician?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins works with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-Eurofins believes it is a global leader in food, environmental, pharmaceutical and cosmetics products testing and in agroscience CRO services. It is also one of the global independent market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, CDMO, advanced material sciences and in the support of clinical studies.
-In over just 30 years, Eurofins has grown from one laboratory in Nantes, France to over 47,000 staff across a network of more than 900 independent companies in over 50 countries and operating more than 800 laboratories. Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products, as well as providing innovative clinical diagnostic testing services, as one of the leading global emerging players in specialised clinical diagnostics testing.
-In 2021, Eurofins generated total revenues of EUR 6.72 billion, and has been among the best performing stocks in Europe over the past 20 years.",https://jobs.smartrecruiters.com/Eurofins/744000168615569-lab-logistics-technician,,
-Accounts Receivables Clerk,Full-time,"Computer literate in Microsoft Window applications and relevant computer applications required
-Service focused personality and passion for hospitality
-Proven ability to build and maintain good relationships with all stakeholders
-Excellent communication and organizational skills
-Job Perks & Benefits:
-Comprehensive benefits package, including flexible and competitive healthcare plans
-Access to 401(k) retirement savings plan with a 100% match on the first 4% of contributions
-Complimentary meal in our staff cafeteria per shift
-Access to our Employee Travel Program, with discounts on room rates and food & beverage at Fairmont & Accor properties worldwide",Entry Level,"Sonoma, CA, United States",Accounting/Auditing,2026-12-22,,"Accounting Generalist
-The Finance Department of the Fairmont Sonoma Mission Inn & Spa is looking for a dynamic, organized and collaborative team player. This role requires proficiency in Client Accounts Receivable billing as a primary role, with general ledger accounting exposure to process receivable accounts, while ensuring adherence to standards required by corporate policies.
-This is a
-full-time, permanent position.
-Pay Range:
-$30.00 - $33.00 per hour, dependent on experience and education
-Job Duties Include:
-Prepare group invoices and handle any client enquiries pertaining to invoice discrepancies in a prompt and professional manner
-Maintain close communication with Conference Service Managers, Sales Department, Front Desk and all outlet(s) personnel
-Attend all pre-conference group meetings for accounting representation.
-Process group commission payments as dictated by the associated contract
-Follow up on the collection of accounts receivable and report unfavorable credit standing info
-Review and analyze the A/R aging report weekly and supporting documents to verify accuracy of balance
-Bill group and transient accounts in a timely fashion as directed by NCA SOP’s, ensuring supporting detail
-Assist with the monthly credit meetings and hotel's credit and collection function
-Post guest credit card and miscellaneous payments accurately
-Assist with guest billing issues and disputes, including credit card initial inquiries and charge backs
-Perform credit references, place collections calls, and initial billing follow-up calls
-Arrange for stop payments and monitor bank deposits
-Prepare and post month end journal entries and complete monthly balance sheet reconciliations
-Reconcile event billing posting masters verifying payment and F&B postings accurately and independently
-Compile discount reports daily, utilizing F&B receipts and Silverware reports
-Responsible for daily operating package, ensuring all reports are included and reviewed by necessary parties
-
-Computer literate in Microsoft Window applications and relevant computer applications required
-Service focused personality and passion for hospitality
-Proven ability to build and maintain good relationships with all stakeholders
-Excellent communication and organizational skills
-Job Perks & Benefits:
-Comprehensive benefits package, including flexible and competitive healthcare plans
-Access to 401(k) retirement savings plan with a 100% match on the first 4% of contributions
-Complimentary meal in our staff cafeteria per shift
-Access to our Employee Travel Program, with discounts on room rates and food & beverage at Fairmont & Accor properties worldwide
-
+Your team and working environment:
+What was true in 1966 remains true to this day: The Century Plaza Hotel is part of a visionary development intent on doing what others could only imagine. Previously deemed the “Western White House,” (as the only venue outside the White House to host state dinners), Century Plaza’s place in history remains unshakeable. A modernized take on luxury and elevated guest experience from product to people enlivens the real wow factor.
+This experience begins with a new kind of workplace, one where the energy is contagious, the stories are invigorating, and the challenges present inspiring opportunities to make your mark. We provide an environment of trust, respect, and integrity. A home away from home. Where diversity and inclusion are celebrated. Privacy and personal information are protected. Through Accor’s Employee Value Proposition, we ensure fair treatment and a workplace free from discrimination & harassment.
 Visa Requirements:
-Applicants must be able to provide proof that they are legally able to work in the United States. The hotel is unable to assist candidates in obtaining US work authorization.
-APPLY TODAY:
-We are an inclusive company with an ambition is to attract, recruit and promote diverse talent. Fairmont is committed to creating an inclusive environment where diverse talent thrives. We welcome candidates from all backgrounds to join our team.
-Fairmont Sonoma Mission Inn & Spa is an Equal Opportunity Employer. We do not discriminate on the basis of race, color, religion, sex, gender identity or expression, sexual orientation, national origin, ancestry, age, disability, veteran status, or any other protected status under applicable law.
-We encourage you to let us know if you require any accommodations through the application or recruitment process, and we will work with you to meet your needs. Persons who anticipate needing accommodations for any part of the application or interview process may contact, in confidence: SMI.PeopleCulture@fairmont.com",https://jobs.smartrecruiters.com/AccorHotel/744000168635029-accounts-receivables-clerk?oga=true,,AccorHotel,,Hospitality,,,,,"Nestled at the base of Blackcomb Mountain, just two hours north of Downtown Vancouver, Fairmont Chateau Whistler defines mountain luxury. Offering ski-in, ski-out convenience in the winter, and an on-site championship golf course in the summer, we are Canada’s year-round outdoor adventure destination. Additionally, we are Whistler's largest conference resort hotel, offering 5 unique dining outlets, a slope-side Health Club, and 519 guestrooms and suites.",https://jobs.smartrecruiters.com/AccorHotel/744000168635029-accounts-receivables-clerk,,
-Royal Service Agent,Full-time,"Qualifications:
-Excellent written and verbal communication skills
-Must have excellent written and verbal communication skills, second language is an asset.
-Excellent telephone manners, telephone voice, organized and detail oriented
-Strong typing and clerical skills, and ability to multitask
-Past experience as a telephone operator a plus.
-Strong interpersonal skills and English communication skills.
-Knowledge of computerized Front Office systems required with emphasis in Micros-Fidelio based programs (Opera)
-Must be proficient in Microsoft Office.
-Prior experience in customer service an asset.
-A passion for guest service.
-Excellent team spirit.
-Ability to handle many conflicting priorities at any given time.
-Ability to work well under pressure.
-Must be willing to work all shifts (incl. overnight shifts).
-Must be legally authorized to work in the United States without sponsorship.
-Physical Requirements:
-Standing/sitting for long periods of time
-Ability to lift, carry, push, and pull up to 30 pounds",Associate,"Washington, DC, United States",Customer Service,2026-12-22,,"The Royal Service Agent’s primary responsibility is to serve as a communication liaison for guests, (both internal and external) requiring information relating to all aspects of the hotel including: meeting guest requests, taking and placing in-room dinning orders, making hotel, meal and tour reservations, placing wake up calls, placing requests in the Royal Service Program. The Royal Service Agent will take ownership of the caller’s request and ensure follow up according to the hotel’s standards.
-Responsibilities:
-Be an ambassador of Fairmont Washington, D.C., Georgetown by providing an excellent first impression.
-Greet all guests courteously, using the guest’s name whenever possible.
-Communicate internal and external guest requests via Alice system.
-Ensure all requests logged in Alice are followed up according to the hotel’s standards.
-Deliver all wake up calls within 2 minutes of the requested time in a polite manor
-Ensure knowledge of the Washington D.C. area.
-Provide guests and residents with accurate information about the city and things to do.
-Be familiar with major highways and roads around city so as to direct guests without any challenges – Provide map with clear indications for requested directions when necessary.
-Use vendors specified by Fairmont Washington, D.C, Georgetown (Limousine, florist, water taxi, city tour, etc.).
-Promote enthusiasm for local activities and sites, providing accurate descriptions of places of interest.
-Be knowledgeable about all room types and rates.
-Provide information about hotel services.
-Promote internal outlets (Restaurants, etc.).
-Enroll new Loyalty members
-Be familiar with regular guests and residents and their requirements.
-Be familiar with and follow the VIP procedures.
-Update registration cards, ensuring that all guest histories are linked and updated correctly in the different systems.
-Maintain accurate records of all internal and external guest requests.
-Handle all guest inquiries with efficiency and follow-up within 20 minutes
-Escalate issues to the Front Office Manager as needed
-Handle and distribute faxes, voice messages, written messages and packages for internal and external guests.
-Maintain excellent communication within the Royal Service department as well as with all other departments.
-Maintain a good relationship with all colleagues from all departments.
-Participate in meetings.
-Be flexible about working extra hours as needed.
-Take action independently to assist other colleagues or other departments when they are in need. Let manager on duty know if they are stepping away from main duties to assist an outlet or any other department.
-Be familiar with the hotels rooming procedure and assist as needed, ensuring all guests are escorted to their room/suite/Gold lounge and full hotel tour is conducted.
-Adhere to and promote the Company’s Health & Safety policies to ensure a safe work environment and be knowledgeable about all safety & emergency procedures.
-Ensure all necessary working tools and stationary is sufficient.
-Alert the senior member, Director of Front Office, or the relevant Department of any problems that may occur during a shift.
-Ensure that any compliments or complaints that are received are dealt with promptly in a polite and efficient manner and are entered into the Duty Manager’s Report.
-Ensure that the handover shift is smooth and complete, especially for the night shift.
-Comply will all new/changing property or department specific procedures
-Complete the duties on the reception/cashier checklists.
-Be able to handle efficiently and effectively any queries arising from guest’s accounts.
-Carry out any miscellaneous duties and responsibilities as requested by management pertaining to total quality service delivered
-WHAT IS IN IT FOR YOU
-Competitive Salary
-Paid Time Off
-Medical, Dental and Vision Insurance, 401K
-Employee benefit card offering discounted rates in Accor worldwide
-Learning programs through our Academies
-Opportunity to develop your talent and grow within your property and across the world!
-Ability to make a difference through our Corporate Social Responsibility activities
-Rate of Pay: $23.00-25.00 per hour
-
-Qualifications:
-Excellent written and verbal communication skills
-Must have excellent written and verbal communication skills, second language is an asset.
-Excellent telephone manners, telephone voice, organized and detail oriented
-Strong typing and clerical skills, and ability to multitask
-Past experience as a telephone operator a plus.
-Strong interpersonal skills and English communication skills.
-Knowledge of computerized Front Office systems required with emphasis in Micros-Fidelio based programs (Opera)
-Must be proficient in Microsoft Office.
-Prior experience in customer service an asset.
-A passion for guest service.
-Excellent team spirit.
-Ability to handle many conflicting priorities at any given time.
-Ability to work well under pressure.
-Must be willing to work all shifts (incl. overnight shifts).
-Must be legally authorized to work in the United States without sponsorship.
-Physical Requirements:
-Standing/sitting for long periods of time
-Ability to lift, carry, push, and pull up to 30 pounds
-
-All your information will be kept confidential according to EEO guidelines.",https://jobs.smartrecruiters.com/AccorHotel/744000168632247-royal-service-agent?oga=true,,AccorHotel,,Hospitality,,,,,"Join
-us at Accor,
-where
-life pulses
-with
-passion!
-
-As a pioneer in the art of responsible hospitality, the Accor Group gathers more than 45 brands, 5,600 hotels, 10,000 restaurants, and lifestyle destinations in 110 countries. While each brand has its own personality, where you will be able to truly find yourself, they all share a common ambition: to keep innovating and challenging the status-quo.
-By joining us, you will become a Heartist®, because hospitality is, first and foremost, a work of heart.
-You will join a caring environment and a team where you can be all you are. You will be in a supportive place to grow, to fulfil yourself, to discover other professions and to pursue career opportunities, in your hotel or in other hospitality environments, in your country or anywhere in the world!
-You will enjoy exclusive benefits, specific to the sector and beyond, as well as strong recognition for your daily commitment.
-Everything you will do with us, regardless of your profession, will offer a deep sense of meaning, to create lasting, memorable and impactful experiences for your customers, for your colleagues and for the planet.
-Hospitality
-is
-a
-work
-of
-heart
-,
-
-Join
-us and
-become
-a
-Heartist
-®.",https://jobs.smartrecruiters.com/AccorHotel/744000168632247-royal-service-agent,,
-Housekeeping Supervisor,Full-time,"General Requirements:
-· Communicate effectively - Must be able to effectively communicate both verbally and written, with all levels of employees and guests in an attentive, friendly, courteous, and service oriented manner.
-· Must be attentively listening to, understanding, and clarifying concerns raised by employees and guests.
-· Approach all encounters with guests and employees in an attentive, friendly, courteous, and service-oriented manner. Maintain a warm, positive, and friendly demeanor always.
-· Maintain a great work ethic through hard work and dedication.
-· Must be effective in handling problems, including anticipating, preventing, identifying, and solving problems as necessary.
-· Work with staff to enhance their job performance by giving them advice and working with them closely to achieve high performance standards.
-· Ability to work a flexible schedule.
-· Maintain regular attendance in compliance with Hotel Standards, as required by scheduling, which will vary according to the needs of the hotel.
-· Attend required meetings and training indicated per management.
-· Maintain high standards of personal appearance and grooming.
-· Comply with Hotel Standards and regulations to encourage safe and efficient hotel operations.
-Physical requirements:
-· Long hours are sometimes required.
-· Medium work - Exerting up to 50 pounds of force occasionally, and/or up to 20 pounds of force frequently or constantly to lift, carry, push, pull or otherwise move objects.
-· Regular activities - Standing, walking, stair climbing, stooping, kneeling, crouching, bending, crawling, reaching.
-Education & Experience:
-· At least 1 years of experience in a hotel or a related field; or a 4-year college degree; or a 2-year college degree and 1 or more years of related experience.
-· Supervisory experience an asset
-· Must be proficient in Windows, company approved spreadsheets and word processing.",Entry Level,"Boston, MA, United States",Other,2026-12-22,,"Fundamental Requirements:
-· Employees must, always, be attentive, friendly, helpful, and courteous to all guests, managers, and fellow employees.
-· Inform management of any guest issues as they arise to ensure a quick recovery.
-· Assist in maintaining and controlling all housekeeping equipment.
-· Assist in ensuring compliance with all corporate Risk Management standards (MSDS, HazComm, etc.).
-· Ensure that both supervisor and employees checklists are completed each shift.
-· Maintain and boost employee morale by being present, positive and supporting the team.
-· Inspect rooms daily and ensure that the rooms are spotless.
-· Report to engineering any issues with rooms and place a HOTSOS ticket to have it resolved.
-· Ensure that public areas, guest rooms and back-of-house areas are cleaned to Hotel standards.
-· Assist in maintaining required pars of all Housekeeping and Laundry supplies.
-· Ensure guest privacy and security by correctly following Hotel procedures.
-· Conduct pre-shift meetings for room attendants and housemen.
-· Respond to emergency situations using information contained in MSD sheets. Keep MSD sheets current and easily available.
-· Balance and clear room status daily; resolve any discrepancies.
-· Keep track of overtime and shift changes and communicate them to Assistant and Director of Housekeeping for Labor analysis.
-· Maintain a professional working relationship and promote open lines of communication with managers, employees, and other departments.
-· Operate communication devices and radios efficiently and professionally in communicating with hotel staff. Ensure the proper use of radio and telephone etiquette within the property.
-· Monitor out-of-order, out-of-service, discrepant and showrooms.
-· Monitor and act on special requests as needed; VIPs, special needs rooms, connecting, etc.
-· Ensure that employees are always attentive, friendly, helpful and courteous to all guests, managers and other employees.
-· Maintain and monitor ""Lost and Found"" procedures and policies according to Hotel standards.
-· Maintain key control system for house keys.
-· Focus the Housekeeping Department on their role in contributing to the Guest Service Scores.
-· Monitor all VIP's, special guests, and requests.
-· Review Housekeeping logbook and Guest Request log daily.
-· Use the telephone and computer system for reporting and verifying room status.
-· Record all valet laundry for valet cleaners. Check and review incoming laundry at the end of day to ensure all items have been returned. Ensure that the charges are added to the guest’s folio.
-· Properly store, secure and issue supplies as needed to meet business demands.
-· Ensure overall guest satisfaction.
-
-General Requirements:
-· Communicate effectively - Must be able to effectively communicate both verbally and written, with all levels of employees and guests in an attentive, friendly, courteous, and service oriented manner.
-· Must be attentively listening to, understanding, and clarifying concerns raised by employees and guests.
-· Approach all encounters with guests and employees in an attentive, friendly, courteous, and service-oriented manner. Maintain a warm, positive, and friendly demeanor always.
-· Maintain a great work ethic through hard work and dedication.
-· Must be effective in handling problems, including anticipating, preventing, identifying, and solving problems as necessary.
-· Work with staff to enhance their job performance by giving them advice and working with them closely to achieve high performance standards.
-· Ability to work a flexible schedule.
-· Maintain regular attendance in compliance with Hotel Standards, as required by scheduling, which will vary according to the needs of the hotel.
-· Attend required meetings and training indicated per management.
-· Maintain high standards of personal appearance and grooming.
-· Comply with Hotel Standards and regulations to encourage safe and efficient hotel operations.
-Physical requirements:
-· Long hours are sometimes required.
-· Medium work - Exerting up to 50 pounds of force occasionally, and/or up to 20 pounds of force frequently or constantly to lift, carry, push, pull or otherwise move objects.
-· Regular activities - Standing, walking, stair climbing, stooping, kneeling, crouching, bending, crawling, reaching.
-Education & Experience:
-· At least 1 years of experience in a hotel or a related field; or a 4-year college degree; or a 2-year college degree and 1 or more years of related experience.
-· Supervisory experience an asset
-· Must be proficient in Windows, company approved spreadsheets and word processing.
-
-Hourly Range
-: $30.60/Hour - $34.00/Hour
-Employee benefit card offering discounted rates in Accor worldwide for you and your family.
-Excellent Company benefits including medical, dental, vision and life insurance.
-Personalized development opportunities across Accor's extensive brand portfolio.
-Ability to make a difference through our Corporate Social Responsibility activities",https://jobs.smartrecruiters.com/AccorHotel/744000168615979-housekeeping-supervisor?oga=true,,AccorHotel,,Hospitality,,,,,"Raffles Boston is a state of mind—an iconic legacy in motion, reimagined for a new era. Since the Raffles Brand founding in Singapore in 1887, Raffles has set the standard for gracious hospitality, cultural curiosity, and legendary service. In Boston, that legacy comes to life as the brand’s North American flagship, blending timeless elegance with contemporary hotel craft in the heart of one of the world’s most storied cities.
-At Raffles Boston, our people are the soul of everything we do. We are custodians of culture, champions of community, and passionate stewards of meaningful guest experiences. Guided by respect, integrity, belonging, and excellence, we create an environment where every interaction is thoughtful and every moment leaves a lasting impression. Here, guests arrive as visitors, leave as friends, and return as family.",https://jobs.smartrecruiters.com/AccorHotel/744000168615979-housekeeping-supervisor,,
+Must provide proof of eligibility to be employed in the United States of America.
+Our commitment to Diversity & Inclusion:
+We are an inclusive company and our ambition is to attract, recruit and promote diverse talent. We commit to a future where diverse identities are celebrated, and equitable and inclusive practices are woven into the fabric of everything we do as an organization.
+Fairmont Century Plaza is an Equal Opportunity Employer EEO M/F/V/D
+Why work for Accor?
+We are far more than a worldwide leader. We welcome you as you are and you can find a job and brand that matches your personality. We support you to grow and learn every day, making sure that work brings purpose to your life, so that during your journey with us, you can continue to explore Accor’s limitless possibilities.
+By joining Accor, every chapter of your story is yours to write and together we can imagine tomorrow's hospitality. Discover the life that awaits you at Accor, visit
+https://careers.accor.com/
+Do what you love, care for the world, dare to challenge the status quo!
+BELIMITLESS",https://jobs.smartrecruiters.com/AccorHotel/744000168673319-fairmont-gold-executive-lounge-manager?oga=true,,AccorHotel,,Hospitality,,,,,"At Fairmont, our passion is to connect our guests to the very best of our destinations. From the beaches of Hawaii to the deserts of the United Arab Emirates to the heart of London, our hotels offer guests extraordinary places, created by combining unique architecture, expressive decor and artistry, and magnificent features. Add engaging service, and the result is an unforgettable guest experience.",https://jobs.smartrecruiters.com/AccorHotel/744000168673319-fairmont-gold-executive-lounge-manager,,
+Crew Member,Full-time,,No Experience Required,"White Plains, NY",Restaurants,2026-12-10,2027-03-23,"CULTIVATE A BETTER WORLDFood served fast does not have to be a typical fast-food experience. Chipotle has always done things differently, both in and out of our restaurants. We are changing the face of fast food, starting conversations, and directly supporting efforts to shift the future of farming and food. We hope you will join us as we continue to learn, evolve, and shape what comes next on our mission to make better food accessible to everyone. THE OPPORTUNITYAt Chipotle, we’ve created a better place to eat and work. Many employees start just expecting a paycheck but end up with a rewarding career. We provide exceptional training and a clear career path – over 80% of our managers were promoted from Crew. We prepare real food by hand every day in our restaurants. No freezers, microwaves or can openers to be found. We’ll provide the training you need to feel confident working at any station – grill, cashier, prep, salsa and expo. We take pride in our exceptional customer service and it’s up to each of our team members to create the friendly atmosphere that our customers expect and enjoy. So, whether you have experience as a dishwasher, cashier, server, host, bartender, cook, prep cook or no experience at all, we’re always looking for passionate and enthusiastic people to join our team. If this sounds like something you’d like to be a part of, we’d love to meet you! See more details below and apply today. What’s In It For You Tuition assistance (100% coverage for select degrees or up to $5, 250/year)Free food (yes, really FREE)Medical, dental, and vision insurance Digital Tips Paid time off Holiday closures Competitive compensation Full and part-time opportunities Opportunities for advancement (80% of managers started as Crew)What You’ll Bring To The Table A friendly, enthusiastic attitude Passion for helping and serving others (both customers and team members)Desire to learn how to cook (a lot)Be at least 16 years old Ability to communicate in the primary language(s) of the work location PAY TRANSPARENCYBelow is the base pay range for this position, which is also eligible for digital tips. Actual base pay may vary depending on skill level, experience and/or education. In addition to base pay, Chipotle offers a competitive benefits package. Visit https://jobs. chipotle. com/benefits for more details.$17. 00–18. 00 Who We Are Chipotle Mexican Grill, Inc. (NYSE: CMG) is cultivating a better world by serving responsibly sourced, classically cooked, real food with wholesome ingredients without artificial colors, flavors or preservatives. Chipotle has restaurants in the United States, Canada, the United Kingdom, France and Germany and is the only restaurant company of its size that owns and operates all its restaurants in North America and Europe. With employees passionate about providing a great guest experience, Chipotle is a longtime leader and innovator in the food industry. Chipotle is committed to making its food more accessible to everyone while continuing to be a brand with a demonstrated purpose as it leads the way in digital, technology and sustainable business practices. For more information or to place an order online, visit www. chipotle. com. Chipotle Mexican Grill is an equal opportunity employer committed to fair employment practices at all levels of the organization without regard to race, ethnicity, religion, sex, gender identity or expression, sexual orientation, age, disability, veteran status, or any other characteristic protected by applicable law. As a values-driven, people-first company, we are committed to fostering a workplace where all individuals are treated with respect and have the opportunity to realize their full potential. All qualified applicants, regardless of personal characteristics, are encouraged to apply. Qualified applicants with disabilities may be entitled to reasonable accommodation under the terms of the Americans with Disabilities Act and/or certain state or local laws. Please contact ADAaccommodations@chipotle. com if you need an accommodation due to a disability to complete an application, job interview, and/or to otherwise participate in the hiring process. This email does not respond to non-accommodations related requests.",privacy@chipotle.com,https://www.linkedin.com/company/chipotle-mexican-grill,Chipotle Mexican Grill,http://www.chipotle.com/content/experience-fragments/chipotle/us/en/xf-footer-rewards/master/_jcr_content/root/container/image.coreimg.svg/1716934855742/freepotle-rewardslogo-red.svg,Restaurants,1993,Public Company,http://www.chipotle.com,"Newport Beach, California","Chipotle Mexican Grill, Inc. (NYSE: CMG) is cultivating a better world by serving responsibly sourced, classically-cooked, real food with wholesome ingredients without artificial colors, flavors or preservatives. Chipotle has over 3,800 restaurants in the United States, Canada, the United Kingdom, France, Germany, Kuwait, and United Arab Emirates and it is the only restaurant company of its size that owns and operates all its restaurants in North America and Europe. With over 130,000 employees passionate about providing a great guest experience, Chipotle is a longtime leader and innovator in the food industry. Chipotle is committed to making its food more accessible to everyone while continuing to be a brand with a demonstrated purpose as it leads the way in digital, technology and sustainable business practices. For more information or to place an order online, visit CHIPOTLE.COM.",https://www.linkedin.com/jobs/view/crew-member-at-chipotle-mexican-grill-4496332628,2027-03-23,
