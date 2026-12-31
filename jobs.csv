@@ -117,3 +117,65 @@ The U.S. base salary range for this full-time position varies considerably depen
 In addition to your base salary, Bosch offers a comprehensive benefits package that includes health, dental, and vision plans; health savings accounts (HSA); flexible spending accounts; 401(K) retirement plan with an attractive employer match; wellness programs; life insurance; long term disability insurance; paid time off; parental leave. Pay ranges included in the postings, when included, generally reflect base salary; most positions include a bonus or additional benefits.",https://jobs.smartrecruiters.com/BoschGroup/744000169453239-associate-equipment-engineer?oga=true,,Bosch Group,,Semiconductors,,,,,"The Bosch Group operates in most countries in the world. With over 400,000 associates, a career at Bosch offers a chance to grow an exceptional career in an environment that values diversity, initiative, and a drive for results.
 If you are interested in working on the cutting-edge of technology, working at Bosch is the place for you! Bosch is expanding its semiconductor business with silicon carbide chips in the U.S. and plans to invest some $1.9 billion in the Roseville site in California in the coming years. The first SiC semiconductors will be produced here on 200-millimeter wafers as of 2026.
 We are committed to quality at Bosch. Our environment celebrates diversity and promotes career progression. We seek highly-skilled, creative, results-oriented people who can look at technology from a new perspective and provide surprising insight. We are looking for candidates who want to shape and drive innovation at Bosch.",https://jobs.smartrecruiters.com/BoschGroup/744000169453239-associate-equipment-engineer,,
+"Director, Autonomous Driving Technology & AI Development",Full-time,"Basic Qualifications
+Master's degree or PhD in Computer Science, Electrical Engineering, Robotics, Artificial Intelligence, or a closely related technical discipline, or equivalent demonstrated technical expertise.
+8+ years of progressive experience in software engineering, AI, robotics, or autonomous driving systems, including senior technical leadership roles.
+Deep technical expertise in autonomous driving system architecture (L2++ and L3) with an understanding of L4 technologies, system-level integration, and architectural trade-offs, taking complex programs from concept through production.
+Expertise in AI-based autonomous driving (end-to-end learning, deep learning, perception, prediction, planning, and vehicle control) and data-driven development methodologies (large-scale data acquisition, processing, training, validation, deployment, and continuous improvement).
+Experience architecting or directing scalable AI/ML infrastructure, including cloud-based computing, distributed data platforms, and vehicle-to-cloud integration.
+Strong software engineering foundation, including proficiency in C++ and Python, with the ability to guide complex architectural decisions and technical implementation.
+Experience leading globally distributed, multidisciplinary engineering organizations (AI/ML, software, systems, and product delivery), establishing technical roadmaps, allocating resources, and driving execution across international teams.
+Experience collaborating with executive leadership, customers, and strategic partners to translate emerging technologies and business objectives into actionable engineering strategies.
+Working knowledge of automotive functional safety, system validation, and industry standards, including ISO 26262 and ISO 21448 (SOTIF).
+Preferred Qualifications
+10+ years of experience in autonomous driving, ADAS, robotics, or AI-based software development, including leading large-scale engineering organizations.
+Hands-on experience deploying advanced AD AI architectures, such as transformer-based models, multimodal learning, vision-language-action models, occupancy networks, imitation learning, and reinforcement learning.
+Proven success establishing scalable AI data flywheels (fleet data collection, automated labeling, active learning, simulation, and MLOps) and transitioning AI technologies from research/prototyping into production-grade automotive systems.
+Track record defining and executing global engineering strategies across North America, Europe, and Asia, balancing common technology platforms with regional regulatory and customer requirements.
+Experience owning engineering budgets, organizational design, and technical talent development while scaling high-performing teams.
+Direct experience influencing product strategy and business development with automotive OEMs and executive stakeholders.
+Deep understanding of autonomous driving validation methodologies, including scenario-based testing, simulation, safety-case development, and safety-critical AI deployment.
+Familiarity with modern AI frameworks and cloud platforms, including PyTorch, TensorFlow, distributed training environments, and AWS, Azure, or GCP.",Director,"Sunnyvale, CA, United States",Engineering,2026-12-30,,"As The Head of Technology and Development for ADAS in North America, you will lead the technical vision, strategy, and execution for our global advanced driver assistance systems development and deployment. This includes driving innovation, overseeing a high-performing engineering team, and collaborating closely with global counterparts to deliver cutting-edge L2+ and L3 ADAS solutions. While your primary focus is on the overall functional ADAS technology roadmap, you will also play a crucial role in defining the ADAS development and delivery ecosystem that enables our success. This involves defining, delivering and managing a global, multi-project capable data-driven platform for training, testing, and deploying AI models focused ADAS systems to our customers.
+Responsibilities
+Lead ADAS Technology Strategy:
+Define and execute the North American ADAS technology roadmap, aligned with global Bosch strategy and customer needs. This includes ownership of the architectural vision, technology selection, and development processes.
+Drive Innovation:
+Foster a culture of innovation and explore emerging technologies to maintain Bosch's leadership in the ADAS space. Identify and evaluate new concepts, algorithms, and hardware to enhance our ADAS offerings.
+Build and Manage High-Performing Teams:
+Lead, mentor, and inspire a team of highly skilled engineers, fostering collaboration and individual growth. This includes resource allocation, performance management, and talent acquisition.
+Global Collaboration:
+Work closely with global ADAS teams, including engineering, product management, and research, to ensure alignment and leverage synergies across regions.
+AI Development Ecosystem Ownership:
+Build and lead a global team of key stakeholders & contributors to define the data lifecycle and business processes for continuously developing and deploying ML-based ADAS systems globally
+Oversee the design and evolution of the ADAS system delivery ecosystem, encompassing data acquisition, processing, model training, testing, validation, and deployment.
+Ensure seamless integration of AI models into the broader ADAS software architecture and contribute to the overall platform strategy.
+Champion and implement modern software development and DevOps practices (CI/CD, Agile, Domain and Data Driven Design) within the continuous multi-customer development lifecycle.
+Stay abreast of emerging trends in AI/ML and adapt the ecosystem accordingly.
+Customer Engagement & Partnerships
+: Build and maintain relationships with key customers and partners in the automotive industry to understand their needs and shape future product development.
+
+Basic Qualifications
+Master's degree or PhD in Computer Science, Electrical Engineering, Robotics, Artificial Intelligence, or a closely related technical discipline, or equivalent demonstrated technical expertise.
+8+ years of progressive experience in software engineering, AI, robotics, or autonomous driving systems, including senior technical leadership roles.
+Deep technical expertise in autonomous driving system architecture (L2++ and L3) with an understanding of L4 technologies, system-level integration, and architectural trade-offs, taking complex programs from concept through production.
+Expertise in AI-based autonomous driving (end-to-end learning, deep learning, perception, prediction, planning, and vehicle control) and data-driven development methodologies (large-scale data acquisition, processing, training, validation, deployment, and continuous improvement).
+Experience architecting or directing scalable AI/ML infrastructure, including cloud-based computing, distributed data platforms, and vehicle-to-cloud integration.
+Strong software engineering foundation, including proficiency in C++ and Python, with the ability to guide complex architectural decisions and technical implementation.
+Experience leading globally distributed, multidisciplinary engineering organizations (AI/ML, software, systems, and product delivery), establishing technical roadmaps, allocating resources, and driving execution across international teams.
+Experience collaborating with executive leadership, customers, and strategic partners to translate emerging technologies and business objectives into actionable engineering strategies.
+Working knowledge of automotive functional safety, system validation, and industry standards, including ISO 26262 and ISO 21448 (SOTIF).
+Preferred Qualifications
+10+ years of experience in autonomous driving, ADAS, robotics, or AI-based software development, including leading large-scale engineering organizations.
+Hands-on experience deploying advanced AD AI architectures, such as transformer-based models, multimodal learning, vision-language-action models, occupancy networks, imitation learning, and reinforcement learning.
+Proven success establishing scalable AI data flywheels (fleet data collection, automated labeling, active learning, simulation, and MLOps) and transitioning AI technologies from research/prototyping into production-grade automotive systems.
+Track record defining and executing global engineering strategies across North America, Europe, and Asia, balancing common technology platforms with regional regulatory and customer requirements.
+Experience owning engineering budgets, organizational design, and technical talent development while scaling high-performing teams.
+Direct experience influencing product strategy and business development with automotive OEMs and executive stakeholders.
+Deep understanding of autonomous driving validation methodologies, including scenario-based testing, simulation, safety-case development, and safety-critical AI deployment.
+Familiarity with modern AI frameworks and cloud platforms, including PyTorch, TensorFlow, distributed training environments, and AWS, Azure, or GCP.
+
+The U.S. base salary range for this full-time position is $290,000 - $400,000. Within the range, individual pay is determined based on several factors, including, but not limited to, work experience and job knowledge, complexity of the role, job location, etc. This range does not include annual bonus percentage nor any other monetary considerations for the total compensation package. Your Recruiter can share more details about the specific salary range for this position during the interview process.
+In addition to your base salary, Bosch offers a comprehensive benefits package that includes health, dental, and vision plans; health savings accounts (HSA); flexible spending accounts; 401(K) retirement plan with an attractive employer match; wellness programs; life insurance; long term disability insurance; paid time off; parental leave. Pay ranges included in the postings, when included, generally reflect base salary; certain positions may include bonus, or additional benefits.
+Equal Opportunity Employer, including disability / veterans
+*Bosch adheres to Federal, State, and Local laws regarding drug-testing. Employment is contingent upon the successful completion of a drug screen and background check. Candidates who have been offered the position must pass both screenings before their start date.
+LI-JM1",https://jobs.smartrecruiters.com/BoschGroup/744000169451979-director-autonomous-driving-technology-ai-development?oga=true,,Bosch Group,,Automotive,,,,,"“Invented for Life” drives us at Bosch and our vision of future mobility. Autonomous vehicles will change the way we move and at Bosch we are working on making this future a reality. We are now growing our team to solve some of the hardest automated driving problems, and are looking for experts for product engineering of AI-based Autonomous Driving systems.",https://jobs.smartrecruiters.com/BoschGroup/744000169451979-director-autonomous-driving-technology-ai-development,,
