@@ -1,298 +1,37 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-IT Systems Administrator,Full-time,"Work Authorization and Export Control Requirements
-This position does not offer visa sponsorship, now or in the future. Candidates must be authorized to work in the United States without sponsorship.
-This role requires access to information and technology subject to the International Traffic in Arms Regulations (ITAR). To meet these requirements, the selected candidate must be a U.S. person: a U.S. citizen, a U.S. lawful permanent resident (green card holder), or an individual granted asylum or refugee status in the United States. Proof of eligibility will be required as a condition of employment.
-The ideal candidate would possess 5+ years of hands-on experience with the following:
-IT Security:
-Knowledge of computer and network security best practices, with the ability to identify vulnerabilities and implement security improvements.
-Hardware and Infrastructure:
-Experience installing, configuring, maintaining, and troubleshooting desktops, laptops, servers, and related hardware.
-Network Infrastructure:
-Experience supporting local area networks (LANs), including switches, wireless access points, network cabling, and related equipment.
-Networking Fundamentals:
-Strong understanding of core networking technologies, including TCP/IP, IP addressing, DHCP, DNS, and IP routing.
-Virtualization:
-Experience administering virtual environments using Proxmox, VMware ESXi, and/or Microsoft Hyper-V.
-Microsoft Active Directory:
-Experience administering Active Directory, including user and group management, permissions, and Group Policy.
-Communication:
-Ability to communicate technical information clearly and effectively to users at all levels of technical proficiency.
-Interpersonal Skills:
-Ability to establish and maintain positive, productive working relationships across teams and departments.
-Problem-Solving:
-Ability to evaluate existing technologies, identify opportunities for improvement, and recommend practical solutions.
-Teamwork and Independence:
-Ability to work independently, manage priorities, and collaborate effectively as part of a team.
-Travel:
-Willingness and ability to travel occasionally throughout the year to support remote locations.
-Experience with any of the following would be a plus:
-Endpoint Management:
-Experience with ManageEngine Endpoint Central.
-Cloud Infrastructure:
-Experience managing virtual environments in Microsoft Azure or Amazon Web Services (AWS).
-Microsoft Technologies:
-Experience administering Microsoft Entra ID (formerly Azure Active Directory) and Microsoft 365.
-Networking:
-Experience configuring, managing, and troubleshooting Cisco switches.
-Network Security:
-Experience administering and maintaining Check Point firewalls.
-Database Administration:
-Experience installing, configuring, and maintaining Microsoft SQL Server.
-Scripting and Automation:
-Proficiency with PowerShell or other scripting languages to automate administrative tasks and generate reports.
-Certifications:
-CompTIA Security+ certification is preferred.",Associate,"St. Louis, MO, United States",Information Technology,2027-01-01,,"EAG has a growth opportunity for an individual seeking a career in IT. This position will be part of the IT team to support and expand our IT Infrastructure throughout Eurofins EAG, while working remotely in the St. Louis, MO area. As a member of the team, this position will share the responsibility to ensure the daily operation and security of our global IT infrastructure.
-In this role, you would share in the responsibility of (but not limited to):
-Ensure compliance with computer security policies.
-Evaluate and install security patches through WSUS.
-Installation and maintenance of physical and virtual servers.
-Installation and maintenance of network switches, firewalls, and WiFi hardware.
-Installation and maintenance of Windows/Linux operating systems.
-Manage network domains and Windows based network services.
-Create and ensure operation of Active Directory and DNS.
-Create and maintain Active Directory group policies and user accounts/groups.
-Maintain inventory of systems.
-Creating documentation of computer hardware issues.
-Assist with configuring, deploying, and troubleshooting of personal computers for users.
-Assist users with system problems.
-
-Work Authorization and Export Control Requirements
-This position does not offer visa sponsorship, now or in the future. Candidates must be authorized to work in the United States without sponsorship.
-This role requires access to information and technology subject to the International Traffic in Arms Regulations (ITAR). To meet these requirements, the selected candidate must be a U.S. person: a U.S. citizen, a U.S. lawful permanent resident (green card holder), or an individual granted asylum or refugee status in the United States. Proof of eligibility will be required as a condition of employment.
-The ideal candidate would possess 5+ years of hands-on experience with the following:
-IT Security:
-Knowledge of computer and network security best practices, with the ability to identify vulnerabilities and implement security improvements.
-Hardware and Infrastructure:
-Experience installing, configuring, maintaining, and troubleshooting desktops, laptops, servers, and related hardware.
-Network Infrastructure:
-Experience supporting local area networks (LANs), including switches, wireless access points, network cabling, and related equipment.
-Networking Fundamentals:
-Strong understanding of core networking technologies, including TCP/IP, IP addressing, DHCP, DNS, and IP routing.
-Virtualization:
-Experience administering virtual environments using Proxmox, VMware ESXi, and/or Microsoft Hyper-V.
-Microsoft Active Directory:
-Experience administering Active Directory, including user and group management, permissions, and Group Policy.
-Communication:
-Ability to communicate technical information clearly and effectively to users at all levels of technical proficiency.
-Interpersonal Skills:
-Ability to establish and maintain positive, productive working relationships across teams and departments.
-Problem-Solving:
-Ability to evaluate existing technologies, identify opportunities for improvement, and recommend practical solutions.
-Teamwork and Independence:
-Ability to work independently, manage priorities, and collaborate effectively as part of a team.
-Travel:
-Willingness and ability to travel occasionally throughout the year to support remote locations.
-Experience with any of the following would be a plus:
-Endpoint Management:
-Experience with ManageEngine Endpoint Central.
-Cloud Infrastructure:
-Experience managing virtual environments in Microsoft Azure or Amazon Web Services (AWS).
-Microsoft Technologies:
-Experience administering Microsoft Entra ID (formerly Azure Active Directory) and Microsoft 365.
-Networking:
-Experience configuring, managing, and troubleshooting Cisco switches.
-Network Security:
-Experience administering and maintaining Check Point firewalls.
-Database Administration:
-Experience installing, configuring, and maintaining Microsoft SQL Server.
-Scripting and Automation:
-Proficiency with PowerShell or other scripting languages to automate administrative tasks and generate reports.
-Certifications:
-CompTIA Security+ certification is preferred.
-
-What It’s Like to Work Here:
-Teamwork:
-Be inspired by your leaders, be encouraged by your teammates and be supported in all parts of your journey while you work with us.
-Learning & Development:
-Take on career development programs and goal setting to create big possibilities for your career and life. Develop within the company; be mentored and grown as a leader.
-Diversity & Authenticity:
-We work hard to embrace diversity and inclusion and encourage everyone to bring their authentic selves to work every day.
-Benefits & Perks to Foster Work/Life Balance:
-✓ Medical, Dental and Vision Coverage
-✓ 401k Company Matching
-✓ Paid Time Off
-✓ Wellness Program
-✓ Education Assistance
-✓ Volunteer Time Off
-✓ …and more!
-Eurofins EAG Laboratories is an equal opportunity employer and prohibits discrimination, harassment, and retaliation in all of our employment practices. Eurofins EAG Laboratories recruits, hires, trains, promotes and administers all employment-related matters based on an individual's qualifications, abilities, and efforts.  Applicants will receive consideration for employment without regard to race, color, religion, sex, age, national origin, citizenship status, sexual orientation, gender identity and/or expression, pregnancy, genetic information, disability, military and/or protected veteran status, and/or any other category protected by applicable federal, state, or local law.
-Check out our other opportunities:
-www.eag.com/about/careers/
-Eurofins USA Material Sciences is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator?oga=true,,Eurofins,,Semiconductors,,,,,"Eurofins EAG Laboratories has almost 50 years of experience in engineering and materials testing services. Our parent company, Eurofins Scientific, is a multi-billion-dollar global leader in engineering and scientific services operating over 950 labs in 60 countries with 65,000 employees with a portfolio of over 200,000 validated analytical methods.
-At EAG, curiosity fuels everything we do. Every analysis, every test, and every question asked in our labs helps unlock what materials and products are capable of—and what the world can build next. If you’re energized by materials science, analytical chemistry, engineering rigor, and solving problems that matter, you’ll feel right at home here.
-Our scientists and engineers support industries ranging from semiconductors and advanced electronics to pharmaceuticals, medical devices, energy systems, and consumer products. Using advanced techniques in analytical chemistry, microscopy, surface analysis, and engineering sciences, we help clients solve complex challenges across the product lifecycle.
-What sets EAG apart isn’t just our world‑class instrumentation—it’s our people. We’re problem solvers, collaborators, and lifelong learners who value precision, curiosity, and impact. Here, your work directly influences the safety, reliability, and performance of products used around the globe.
-Imagine the possibilities. Let’s explore them together.",https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator,,
-Parking Valet Attendant (Full-Time),Full-time,"Minimum Qualifications
-No prior experience required
-High school diploma or equivalent
-Clean Drivers Abstract and Hawaii Driver’s License
-Ability to grasp, lift and/or carry otherwise move packages, boxes, and luggage up to 50+ pounds.
-Sufficient manual dexterity in one hand to be able to load and unload luggage.
-Ability to effectively deal with internal and external customers, some of whom require high levels of patience, tact, and diplomacy to defuse anger and collect accurate information.
-Ability to read and write the English language to ascertain information from luggage tags and claim checks, to write numbers and names on claim checks and room lists.
-Ability to stand, walk and or/sit and continuously perform essential job functions.
-Hearing and visual ability to observe and detect signs of emergency situations.
-Perform task requiring bending, stooping, kneeling, and walking.
-Considerable knowledge and ability to communicate clear directions to nearby local attractions and hotel facilities and service.
-Considerable knowledge of city and surrounding areas.
-Preferred Experience
-Prior guest service or other hospitality experience preferred
-Prior valet experience preferred",Associate,"Honolulu, HI, United States",Other,2027-01-01,,"About The Role
-:
-The Parking Valet Attendant represents the hotel at the main entrance by greeting arriving and departing guests enthusiastically. They attend to parking request in timely manner to ensure the driveway is accessible at all times. In addition, the Parking Valet Attendant assists the Bellhelp with luggage assistance when needed.
-What You'll Do:
-Assist hotel customers with parking requests, issuing claim tickets and explaining parking rates and options. Immediately taking/retrieving the vehicle to/from the parking garage. Carefully operating customers’ vehicles ensuring no damage is caused to the vehicle. Operating vehicles without changing any existing settings within the vehicle such as the radio station. Maintain driveway traffic flow to allow main hotel entrance accessibility and ensuring ample space for passenger and luggage loading and unloading.
-Greet guests immediately with a friendly and sincere welcome. Assist Doorman in opening car doors for arriving and departing customers.
-Respond immediately to customer inquiries regarding hotel features, services, and assistance. Provide clear and understandable information regarding parking rates and options and directions to hotel facilities and nearby attractions.
-Assist Bellman with guest’s luggage. Lifting guest’s items from their vehicle and placing on baggage carts.
-Answer the entrance telephone and provide clear, accurate information to guests and employees
-Maintain an alert and attentive demeanor at all times in addition to remaining calm during periods of heavy business volumes
-Clearly communicate guest parking procedures and applicable costs to arriving guests
-Other duties as assigned by the supervisor such as assisting as Bellhelp
-
-Minimum Qualifications
-No prior experience required
-High school diploma or equivalent
-Clean Drivers Abstract and Hawaii Driver’s License
-Ability to grasp, lift and/or carry otherwise move packages, boxes, and luggage up to 50+ pounds.
-Sufficient manual dexterity in one hand to be able to load and unload luggage.
-Ability to effectively deal with internal and external customers, some of whom require high levels of patience, tact, and diplomacy to defuse anger and collect accurate information.
-Ability to read and write the English language to ascertain information from luggage tags and claim checks, to write numbers and names on claim checks and room lists.
-Ability to stand, walk and or/sit and continuously perform essential job functions.
-Hearing and visual ability to observe and detect signs of emergency situations.
-Perform task requiring bending, stooping, kneeling, and walking.
-Considerable knowledge and ability to communicate clear directions to nearby local attractions and hotel facilities and service.
-Considerable knowledge of city and surrounding areas.
-Preferred Experience
-Prior guest service or other hospitality experience preferred
-Prior valet experience preferred
-
-Why Join Our Team?
-At the Ala Moana Hotel by Mantra, we believe that taking care of our guests starts with taking care of our team members. Here is a look at what we offer:
-Health & Wellness:
-Comprehensive Medical, Dental, Vision, and Drug coverage to keep you and your family healthy, plus access to our Employee Assistance Program (EAP) for mental health and wellness support
-Time to Recharge:
-Paid vacation, sick leave, and holidays because we know that rest and balance matter
-Getting Here:
-Parking options available and a bus subsidy to help offset your commute costs
-Dining:
-Enjoy a complimentary meal during your shift in our Team Member Cafeteria
-Looking Sharp:
-Uniforms provided or dry-cleaning allowance so you always feel your best
-Travel Perks:
-Exclusive hotel discounts through Accor's global network of properties worldwide
-Growth & Development:
-Access to training, development programs, and career growth opportunities because we are invested in your future
-Community & Culture:
-Our Heart Committee organizes engagement events, community service initiatives, and wellness activities to keep our team connected, inspired, and thriving
-Salary:
-$16.87 - $21.09 per hour
-Ala Moana Hotel by Mantra is an equal opportunity employer committed to hiring a diverse workforce and sustaining an inclusive culture. Ala Moana by Mantra does not discriminate on the basis of disability, veteran status or any other basis protected under federal, state or local laws.",https://jobs.smartrecruiters.com/AccorHotel/744000169554081-parking-valet-attendant-full-time-?oga=true,,AccorHotel,,Hospitality,,,,,"About Us:
-Welcome to the Ala Moana Hotel by Mantra, where island living meets world-class hospitality. As one of Honolulu's most iconic landmarks and Oahu's premier condo-hotel, we sit at the heart of the city, surrounded by the energy and beauty that make Hawaii truly one of a kind.
-Spanning two towers and home to 1,176 beautifully appointed rooms, our guests wake up to breathtaking views of the Pacific Ocean, Diamond Head, and the glittering Honolulu skyline. And in 2025, we took it a step further. Following an extensive renovation, every room now features a fresh, island-inspired design paired with modern furnishings that capture the very essence of Hawaii's vibrant culture and contemporary elegance.
-But what truly sets us apart is our people. To our community, we have always been more than just a hotel. We are the Kama`aina hotel of choice, a place deeply rooted in the spirit of aloha, where both guests and team members feel genuinely at home.
-If you are passionate about hospitality, proud of where you come from, and ready to be part of something exciting, we would love to have you on our team. This is more than a job. This is a place to grow, to belong, and to thrive.
-Accor is one of the world's leading hospitality groups, spanning 45+ brands, 5,800 hotels, and 10,000+ restaurants and lifestyle destinations across the globe. When you join Accor, you are not just joining a company, you are joining a movement.
-Your personality is valued, your growth knows no boundaries, and every action you take creates a meaningful impact on our guests, your colleagues, and our planet. Accor is pioneering the art of responsible hospitality and we want you to be part of that journey.
-As a Heartist, you are encouraged to let your heart guide you. Our mission is human and essential, to bring cultures together, open windows on the world, and deliver unforgettable experiences every single day.",https://jobs.smartrecruiters.com/AccorHotel/744000169554081-parking-valet-attendant-full-time-,,
-"Cafe 410 - Waithelp, On Call, (AM Shifts Only)",Part-time,"What You’ll Bring:
-Minimum one (1) year of restaurant server experience.
-Must possess or be able to obtain TB clearance prior to employment.
-Must possess or be able to obtain a valid Liquor Commission Card prior to employment.
-The ability to communicate in English, both verbal and written.
-Basic knowledge of food and beverage preparation.
-Ability to remember, recite and promote a variety of menu items.
-Previous customer experience and ability to work effectively under pressure.
-Ability to transport large trays weighing up to 15 lbs. through a crowded room on a continuous basis throughout the shift.
-The ability to work by themselves or part of a team.
-Must be available to work on weekends and holidays",Associate,"Honolulu, HI, United States",Customer Service,2027-01-01,,"About the Role:
-The Ala Moana Hotel’s Café 410 staff is responsible for providing an exceptional dining experience for our guests. If you thrive in a fast paced, lively environment, this will be the ideal position for you.
-What You’ll Do:
-Checking and maintaining proper set up and cleanliness of the service station before, during and after the shift.
-Greeting guests and explaining all specials and promotions.
-Taking orders, being attentive to the guests’ needs and presenting the guest with their check promptly.
-Remove dishes, wipe and reset tables in a timely manner.
-
-What You’ll Bring:
-Minimum one (1) year of restaurant server experience.
-Must possess or be able to obtain TB clearance prior to employment.
-Must possess or be able to obtain a valid Liquor Commission Card prior to employment.
-The ability to communicate in English, both verbal and written.
-Basic knowledge of food and beverage preparation.
-Ability to remember, recite and promote a variety of menu items.
-Previous customer experience and ability to work effectively under pressure.
-Ability to transport large trays weighing up to 15 lbs. through a crowded room on a continuous basis throughout the shift.
-The ability to work by themselves or part of a team.
-Must be available to work on weekends and holidays
-
-Why Join Our Team?
-At the Ala Moana Hotel by Mantra, we believe that taking care of our guests starts with taking care of our team members. Here is a look at what we offer:
-Health & Wellness:
-Comprehensive Medical, Dental, Vision, and Drug coverage to keep you and your family healthy, plus access to our Employee Assistance Program (EAP) for mental health and wellness support.
-Time to Recharge:
-Paid vacation, sick leave, and holidays because we know that rest and balance matter.
-Getting Here:
-Parking options available and a bus subsidy to help offset your commute costs.
-Dining:
-Enjoy a complimentary meal during your shift in our Team Member Cafeteria.
-Looking Sharp:
-Uniforms provided or dry-cleaning allowance so you always feel your best.
-Travel Perks:
-Exclusive hotel discounts through Accor's global network of properties worldwide.
-Growth & Development:
-Access to training, development programs, and career growth opportunities because we are invested in your future.
-Community & Culture:
-Our Heart Committee organizes engagement events, community service initiatives, and wellness activities to keep our team connected, inspired, and thriving.
-Salary:
-$16.00 - $18.75 per hour
-Ala Moana Hotel by Mantra is an equal opportunity employer committed to hiring a diverse workforce and sustaining an inclusive culture. Ala Moana by Mantra does not discriminate on the basis of disability, veteran status or any other basis protected under federal, state or local laws.",https://jobs.smartrecruiters.com/AccorHotel/744000169554469-cafe-410-waithelp-on-call-am-shifts-only-?oga=true,,AccorHotel,,Hospitality,,,,,"About Us:
-Welcome to the Ala Moana Hotel by Mantra, where island living meets world-class hospitality. As one of Honolulu's most iconic landmarks and Oahu's premier condo-hotel, we sit at the heart of the city, surrounded by the energy and beauty that make Hawaii truly one of a kind.
-Spanning two towers and home to 1,176 beautifully appointed rooms, our guests wake up to breathtaking views of the Pacific Ocean, Diamond Head, and the glittering Honolulu skyline. And in 2025, we took it a step further. Following an extensive renovation, every room now features a fresh, island-inspired design paired with modern furnishings that capture the very essence of Hawaii's vibrant culture and contemporary elegance.
-But what truly sets us apart is our people. To our community, we have always been more than just a hotel. We are the Kama`aina hotel of choice, a place deeply rooted in the spirit of aloha, where both guests and team members feel genuinely at home.
-If you are passionate about hospitality, proud of where you come from, and ready to be part of something exciting, we would love to have you on our team. This is more than a job. This is a place to grow, to belong, and to thrive.
-Accor is one of the world's leading hospitality groups, spanning 45+ brands, 5,800 hotels, and 10,000+ restaurants and lifestyle destinations across the globe. When you join Accor, you are not just joining a company, you are joining a movement.
-Your personality is valued, your growth knows no boundaries, and every action you take creates a meaningful impact on our guests, your colleagues, and our planet. Accor is pioneering the art of responsible hospitality and we want you to be part of that journey.
-As a Heartist, you are encouraged to let your heart guide you. Our mission is human and essential, to bring cultures together, open windows on the world, and deliver unforgettable experiences every single day.",https://jobs.smartrecruiters.com/AccorHotel/744000169554469-cafe-410-waithelp-on-call-am-shifts-only-,,
-Gold Floor Attendant (Full Time),Full-time,"Your experience and skills include:
-Ability to focus attention on guest needs, remaining calm and courteous at all times
-Good reading, writing and oral proficiency in English language
-Ability to speak other languages and basic understanding of local languages will be an advantage
-Ability to work cohesively and collaboratively as part of a team
-Detailed & service oriented with an eye for detail to be self-motivated and energetic.
-Provide the necessary State and Federal Requirements to work in Food and Beverage (Tuberculosis Clearance)
-Additional certification(s) in Food & Beverage will be an advantage (Blue Liquor Card)",Entry Level,"Kohala Coast, Hawaii, United States",Other,2026-12-31,,"As a Gold Floor Attendant with Fairmont Hotels & Resorts, you will be an ambassador for the exceptional VIP service and specialty cuisine that are hallmarks of our luxury lifestyle brand. Your warm, personal attention and knowledge of our outstanding Gold Floor Attendant offering allows our guests to experience unique consistent luxury while enjoying the services provided by our Fairmont Gold Lounge.
-Fairmont Gold is our exclusive hotel-within-a-hotel consisting of 45 luxury rooms and suites. Our dedicated Fairmont Gold team strives to deliver the highest level of personalized service while providing exclusive Food & Beverage service in our private Fairmont Gold Lounge.
-
+"Public Area, Housekeeping (Full Time)",Full-time,"Your experience and skills include:
+Warm and caring personality; previous housekeeping experience is an asset
+Basic understanding of the English language
+Ability to anticipate and focus attention on guest needs by being professional and welcoming
+Lifting requirements up to 25 lbs.
+Carrying of objects weighting up to 50lbs.
+Excellent organizational skills and time management
+Stooping, kneeling, reaching, standing, walking, bending, twisting, pushing, seeing, hearing, speaking to guests",Entry Level,"Kohala Coast, Hawaii, United States",Other,2027-01-01,,"The Public Area Attendant is responsible for performing a combination of tasks which maintains the hotel’s cleanliness in a clean and orderly manner. The Public Area Attendant is thereby contributing to a pleasant and positive guest experience that will meet established standards of the Fairmont Orchid Hawaii.
 What you will be doing:
-Provide unique dining experiences to all of our guests through warm, personal & detailed service in a luxury, upscale and fast paced environment.
-Ensure a positive first impression of Fairmont Gold for our guests through detailed cleanliness, set-up and ambiance control.
-Distribution and delivery of guest’s food orders out onto the service floor and serving them at their tables to the correct guest
-Maintain complete knowledge of all F&B services, contents & preparation methods, outlets and hotel services/features
-Maintain cleanliness of all chinaware. Monitor quality and consistency of all menu items being served
-Maintain clean and orderly condition of the service line station.
-Daily requisition of all food condiments and to ensure adequate stock levels of all necessary dishware, linen and condiments for daily service operations
-Clear and tidy up bar counter after the departure of the patrons as quickly as possible
-Try to remember individual patron’s names and their preferences to extend a personalized service
-Ensure that all food & beverage are served according to service standard
-Perform opening/closing side duties as assigned and set all tables according to standards and procedures
-Assist other Food & Beverage outlets with their operations during peak times or when required
-Apply necessary precautions with regards to the hotel food safety and hygiene standards (HACCP)
-Be well versed in hotel fire & life safety/emergency procedures
-Maintain a high standard of personal appearance and hygiene at all times
-Perform other reasonable duties assigned by the Management of the Hotel
+“Own” lobby and/or public area assigned, on a regular schedule, cleaning, spot sweeping, carpet dusting when necessary, keeping glass doors, mirrors free of fingerprints, and elevators regularly
+Take initiative to add a personalized experience for the guest
+Work effectively and contribute positively to a team
+Maintain all public restrooms, insuring proper cleanliness and supplies.
+Clean all mirrors and glasses; inside of windows; all vents in assigned areas stock all paper supplies in restrooms and storage closets; wipe, clean all marble and tables and dust all surfaces
+Vacuum carpets including rugs on service landing when needed or applicable
+Report damage or malfunction in hotel rooms/areas
+Respond professionally, politely, and efficiently to requests from guests
+Maintain equipment in a proper state of cleanliness
+Use hands to lift, carry, or pull objects that may be heavy
+Maintain excellent grooming and uniform standards
+Read, understand and follow all department policies
 
 Your experience and skills include:
-Ability to focus attention on guest needs, remaining calm and courteous at all times
-Good reading, writing and oral proficiency in English language
-Ability to speak other languages and basic understanding of local languages will be an advantage
-Ability to work cohesively and collaboratively as part of a team
-Detailed & service oriented with an eye for detail to be self-motivated and energetic.
-Provide the necessary State and Federal Requirements to work in Food and Beverage (Tuberculosis Clearance)
-Additional certification(s) in Food & Beverage will be an advantage (Blue Liquor Card)
+Warm and caring personality; previous housekeeping experience is an asset
+Basic understanding of the English language
+Ability to anticipate and focus attention on guest needs by being professional and welcoming
+Lifting requirements up to 25 lbs.
+Carrying of objects weighting up to 50lbs.
+Excellent organizational skills and time management
+Stooping, kneeling, reaching, standing, walking, bending, twisting, pushing, seeing, hearing, speaking to guests
 
 Hourly Rate:
-$26.12 USD
+$27.26 USD
 Visa Requirements:
 Must be legally eligible to work in the United States. The hotel is unable to assist candidates in obtaining U.S. work authorization.
 Your team and working environment:
@@ -309,7 +48,7 @@ At Fairmont Hotels & Resorts we offer our guests the finest hospitality experien
 Do what you love, care for the world, dare to challenge the status quo!
 BELIMITLESS
 LI-KK2
-AlohaOrchid",https://jobs.smartrecruiters.com/AccorHotel/744000169547869-gold-floor-attendant-full-time-?oga=true,,AccorHotel,,Hospitality,,,,,"Where Passion Meets Paradise
+AlohaOrchid",https://jobs.smartrecruiters.com/AccorHotel/744000169601169-public-area-housekeeping-full-time-?oga=true,,AccorHotel,,Hospitality,,,,,"Where Passion Meets Paradise
 At
 Fairmont Orchid, Hawaiʻi
 , we believe hospitality is more than a career. It is an opportunity to create meaningful moments, build lasting relationships, and share the spirit of aloha with guests from around the world.
@@ -341,4 +80,4 @@ Grow without limits.
 Whether you're looking to deepen your expertise, expand your leadership skills, or pursue new opportunities, you'll have access to development resources and career pathways across one of the world's leading luxury hospitality companies.
 More Than a Workplace
 At Fairmont Orchid, you're not simply building a career, you're becoming part of a legacy of exceptional hospitality, meaningful connections, and unforgettable experiences. Here, you'll work alongside passionate professionals, inspire guests from around the world, and contribute to a culture rooted in aloha, excellence, and purpose.
-Come be part of something exceptional. Come share the spirit of aloha. Come grow your career where luxury, purpose, and paradise come together.",https://jobs.smartrecruiters.com/AccorHotel/744000169547869-gold-floor-attendant-full-time-,,
+Come be part of something exceptional. Come share the spirit of aloha. Come grow your career where luxury, purpose, and paradise come together.",https://jobs.smartrecruiters.com/AccorHotel/744000169601169-public-area-housekeeping-full-time-,,
