@@ -1,826 +1,125 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
-"Study Manager I, Extractable and Leachable",Full-time,"Bachelor’s degree in Chemistry or related science.
-2 years of Extractable and Leachables (E&L) project experience with protocol and report writing experience
-Knowledge of HPLC/MS and/or GC/MS and/or ICP/MS analytical instrumentation
-Excellent oral and written communication skills including grammar and composition; Familiar with the common MS Office applications.
-Ability to work well with people of diverse backgrounds.
-Proven project management skills and a strong attention to detail
-Have excellent interpersonal skills.
-Previous GMP experience",Mid-Senior Level,"Fairfield, NJ, United States",Science,2026-12-31,,"The Study Manager I, E&L will manage and coordinate projects for extractable and leachable (E&L) testing, including writing and reviewing study protocols and reports.
-Review testing results and compliance with quality criteria in accordance with cGMP. Write/review study reports; Solve questions and comments of the reports from the clients.
-Design the E&L studies and write/review study protocols.
-Work as a technical contact to coordinate extractable and leachable (E&L) projects with clients. Arrange and follow the projects; communicate promptly to solve technical problems as needed.
-Review testing results and compliance with quality criteria in accordance with cGMP. Write/review study reports; Solve questions and comments of the reports from the clients.
-Design the E&L studies and write/review study protocols.
-Work as a technical contact to coordinate extractable and leachable (E&L) projects with clients. Arrange and follow the projects; communicate promptly to solve technical problems as needed.
+IT Systems Administrator,Full-time,"Work Authorization and Export Control Requirements
+This position does not offer visa sponsorship, now or in the future. Candidates must be authorized to work in the United States without sponsorship.
+This role requires access to information and technology subject to the International Traffic in Arms Regulations (ITAR). To meet these requirements, the selected candidate must be a U.S. person: a U.S. citizen, a U.S. lawful permanent resident (green card holder), or an individual granted asylum or refugee status in the United States. Proof of eligibility will be required as a condition of employment.
+The ideal candidate would possess 5+ years of hands-on experience with the following:
+IT Security:
+Knowledge of computer and network security best practices, with the ability to identify vulnerabilities and implement security improvements.
+Hardware and Infrastructure:
+Experience installing, configuring, maintaining, and troubleshooting desktops, laptops, servers, and related hardware.
+Network Infrastructure:
+Experience supporting local area networks (LANs), including switches, wireless access points, network cabling, and related equipment.
+Networking Fundamentals:
+Strong understanding of core networking technologies, including TCP/IP, IP addressing, DHCP, DNS, and IP routing.
+Virtualization:
+Experience administering virtual environments using Proxmox, VMware ESXi, and/or Microsoft Hyper-V.
+Microsoft Active Directory:
+Experience administering Active Directory, including user and group management, permissions, and Group Policy.
+Communication:
+Ability to communicate technical information clearly and effectively to users at all levels of technical proficiency.
+Interpersonal Skills:
+Ability to establish and maintain positive, productive working relationships across teams and departments.
+Problem-Solving:
+Ability to evaluate existing technologies, identify opportunities for improvement, and recommend practical solutions.
+Teamwork and Independence:
+Ability to work independently, manage priorities, and collaborate effectively as part of a team.
+Travel:
+Willingness and ability to travel occasionally throughout the year to support remote locations.
+Experience with any of the following would be a plus:
+Endpoint Management:
+Experience with ManageEngine Endpoint Central.
+Cloud Infrastructure:
+Experience managing virtual environments in Microsoft Azure or Amazon Web Services (AWS).
+Microsoft Technologies:
+Experience administering Microsoft Entra ID (formerly Azure Active Directory) and Microsoft 365.
+Networking:
+Experience configuring, managing, and troubleshooting Cisco switches.
+Network Security:
+Experience administering and maintaining Check Point firewalls.
+Database Administration:
+Experience installing, configuring, and maintaining Microsoft SQL Server.
+Scripting and Automation:
+Proficiency with PowerShell or other scripting languages to automate administrative tasks and generate reports.
+Certifications:
+CompTIA Security+ certification is preferred.",Associate,"St. Louis, MO, United States",Information Technology,2027-01-01,,"EAG has a growth opportunity for an individual seeking a career in IT. This position will be part of the IT team to support and expand our IT Infrastructure throughout Eurofins EAG, while working remotely in the St. Louis, MO area. As a member of the team, this position will share the responsibility to ensure the daily operation and security of our global IT infrastructure.
+In this role, you would share in the responsibility of (but not limited to):
+Ensure compliance with computer security policies.
+Evaluate and install security patches through WSUS.
+Installation and maintenance of physical and virtual servers.
+Installation and maintenance of network switches, firewalls, and WiFi hardware.
+Installation and maintenance of Windows/Linux operating systems.
+Manage network domains and Windows based network services.
+Create and ensure operation of Active Directory and DNS.
+Create and maintain Active Directory group policies and user accounts/groups.
+Maintain inventory of systems.
+Creating documentation of computer hardware issues.
+Assist with configuring, deploying, and troubleshooting of personal computers for users.
+Assist users with system problems.
 
-Bachelor’s degree in Chemistry or related science.
-2 years of Extractable and Leachables (E&L) project experience with protocol and report writing experience
-Knowledge of HPLC/MS and/or GC/MS and/or ICP/MS analytical instrumentation
-Excellent oral and written communication skills including grammar and composition; Familiar with the common MS Office applications.
-Ability to work well with people of diverse backgrounds.
-Proven project management skills and a strong attention to detail
-Have excellent interpersonal skills.
-Previous GMP experience
+Work Authorization and Export Control Requirements
+This position does not offer visa sponsorship, now or in the future. Candidates must be authorized to work in the United States without sponsorship.
+This role requires access to information and technology subject to the International Traffic in Arms Regulations (ITAR). To meet these requirements, the selected candidate must be a U.S. person: a U.S. citizen, a U.S. lawful permanent resident (green card holder), or an individual granted asylum or refugee status in the United States. Proof of eligibility will be required as a condition of employment.
+The ideal candidate would possess 5+ years of hands-on experience with the following:
+IT Security:
+Knowledge of computer and network security best practices, with the ability to identify vulnerabilities and implement security improvements.
+Hardware and Infrastructure:
+Experience installing, configuring, maintaining, and troubleshooting desktops, laptops, servers, and related hardware.
+Network Infrastructure:
+Experience supporting local area networks (LANs), including switches, wireless access points, network cabling, and related equipment.
+Networking Fundamentals:
+Strong understanding of core networking technologies, including TCP/IP, IP addressing, DHCP, DNS, and IP routing.
+Virtualization:
+Experience administering virtual environments using Proxmox, VMware ESXi, and/or Microsoft Hyper-V.
+Microsoft Active Directory:
+Experience administering Active Directory, including user and group management, permissions, and Group Policy.
+Communication:
+Ability to communicate technical information clearly and effectively to users at all levels of technical proficiency.
+Interpersonal Skills:
+Ability to establish and maintain positive, productive working relationships across teams and departments.
+Problem-Solving:
+Ability to evaluate existing technologies, identify opportunities for improvement, and recommend practical solutions.
+Teamwork and Independence:
+Ability to work independently, manage priorities, and collaborate effectively as part of a team.
+Travel:
+Willingness and ability to travel occasionally throughout the year to support remote locations.
+Experience with any of the following would be a plus:
+Endpoint Management:
+Experience with ManageEngine Endpoint Central.
+Cloud Infrastructure:
+Experience managing virtual environments in Microsoft Azure or Amazon Web Services (AWS).
+Microsoft Technologies:
+Experience administering Microsoft Entra ID (formerly Azure Active Directory) and Microsoft 365.
+Networking:
+Experience configuring, managing, and troubleshooting Cisco switches.
+Network Security:
+Experience administering and maintaining Check Point firewalls.
+Database Administration:
+Experience installing, configuring, and maintaining Microsoft SQL Server.
+Scripting and Automation:
+Proficiency with PowerShell or other scripting languages to automate administrative tasks and generate reports.
+Certifications:
+CompTIA Security+ certification is preferred.
 
-Our Benefits
-We care about your total well-being and will support you with the following, subject to your location and role.
-Health:
-Medical, dental and vision insurance, life insurance, employee wellness programs
-Wealth:
-Competitive pay, 401(k) with company match (immediate vesting upon enrollment), employee referral program, annual bonus target
-Happiness:
-Professional Growth:
-Online training courses, virtual and classroom development experiences, tuition reimbursement program
-Work-Life Balance:
-Paid-time off (vacation, sick, company holidays, floating holidays, volunteer time)
-SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
-To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
-This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
-If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a call back. Please note, this phone number is not for general employment information, but is only for individuals who are experiencing difficulty applying for a position due to a disability.",https://jobs.smartrecruiters.com/SGS/744000169524426-study-manager-i-extractable-and-leachable?oga=true,,SGS,,Pharmaceuticals,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.",https://jobs.smartrecruiters.com/SGS/744000169524426-study-manager-i-extractable-and-leachable,,
-Sr. Microbiology Manager,Full-time,"Bachelor's degree in Biochemistry, Analytical Chemistry, Microbiology, Chemical Engineering, Biology, or related sciences
-10+ years of experience in a regulated, commercial Microbiology lab environment
-5+ years of supervisory experience OR equivalent combination of education and experience",Mid-Senior Level,"Lincolnshire, IL, United States",Science,2026-12-31,,"The Senior Manager, Microbiology is responsible for managing the operations and departmental activities of the Microbiology team under the pharmaceutical division. You will be highly knowledgeable and experienced in the development and execution of all methods used for Microbiology. The Senior Manager will also have experience in designing and managing analytical plans to advance Microbiology throughout the development process. The Senior Manager will be responsible for the seamless and flawless execution of projects in collaboration with technical, operational, and project managers. This role is expected to be both client and internal-facing. The ability to multi-task, perform under deadlines, and deliver the highest quality work is absolutely key to success in this position.
-Manage and oversee the departmental activities in Microbiology including overseeing team supervisors to ensure all areas related to testing such as scheduling, preparedness for testing, the conduct of testing activities, and reporting are done efficiently and effectively
-Serve as a technical expert in the areas of Microbiology, providing advice and leadership as needed to each department
-Develop, implement, and maintain systems to ensure that SGS clients receive top-notch customer service from the Microbiology department
-Ensure that all client requests for Microbiology information or quotes (or information regarding any of SGS's other services) are met in a timely and effective manner
-Devise, conduct and/or manage all studies related to Microbiology
-Responsible for performance and/or management of routine large molecule and microbiological testing requested by clients, as well as specific advanced or specialized studies requested by clients
-Maintain thorough knowledge and understanding of all SOPs pertaining to the laboratory
-Maintain thorough knowledge and understanding of GMP/GLP and ISO requirements as these pertain to work performed in the laboratory
-Participate in departmental and/or company-wide projects designed to improve the nature of SGS client services
-pertaining to the conduct of a given test or group of tests are met in a timely and effective manner
-Ensure that all Analysts working in the Microbiology Services laboratory have the resources required to complete their studies successfully
-
-Bachelor's degree in Biochemistry, Analytical Chemistry, Microbiology, Chemical Engineering, Biology, or related sciences
-10+ years of experience in a regulated, commercial Microbiology lab environment
-5+ years of supervisory experience OR equivalent combination of education and experience
-
-Our Benefits
-We care about your total well-being and will support you with the following, subject to your location and role.
-Health:
-Medical, dental and vision insurance, life insurance, employee wellness programs
-Wealth:
-Competitive pay, 401(k) with company match (immediate vesting upon enrollment), employee referral program, annual bonus target
-Happiness:
-Professional Growth:
-Online training courses, virtual and classroom development experiences, tuition reimbursement program
-Work-Life Balance:
-Paid-time off (vacation, sick, company holidays, floating holidays, volunteer time)
-SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
-To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
-This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
-If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a call back. Please note, this phone number is not for general employment information, but is only for individuals who are experiencing difficulty applying for a position due to a disability",https://jobs.smartrecruiters.com/SGS/744000169524744-sr-microbiology-manager?oga=true,,SGS,,Pharmaceuticals,,,,,"SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.
-Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We encourage new ideas. We welcome people who challenge the way we do things. And we will be 100% committed to helping you reach your full potential.",https://jobs.smartrecruiters.com/SGS/744000169524744-sr-microbiology-manager,,
-"Senior Director, Quality Assurance NAM - Pharmaceutical",Full-time,"Four-year degree from an accredited college or university
-In-depth knowledge and experience managing GMP
-15+ years of experience working in Quality Assurance in a pharmaceutical industry
-7+ years of managing Quality Assurance teams at the Director level
-Demonstrated communication, leadership, and management skills
-Track record in successfully hosting FDA and Health Authority inspections
-Track record of strong personal performance combined with demonstrated ability to build and lead high performing teams in a fast growing, dynamic environment
-Demonstrated problem solving and critical thinking skills
-Experience in technology transfer and management of contract research operations
-Able to work outside of regular working hours and occasional weekends for travel to lab operations sites",Director,"Fairfield, NJ, United States",Science,2026-12-31,,"The Sr. Director, Quality Assurance will provide quality leadership to the Health & Nutrition, Life Sciences North America business to ensure compliance with regulatory authority requirements and to ensure sites are meeting or exceeding customer quality expectations.
-Provide strategic leadership to the Quality group for sustained quality system programs with a continuous focus on improvement
-Lead and inspire the Quality Function by establishing Quality policies that are uniformly deployed across the business
-Educate, motivate, and empower employees across all functions and operations in the development of a Customer-Focused Quality Culture
-Ensure that processes needed for the QMS are effectively established, implemented, and effectively maintained; reporting to executive management on the performance and effectiveness of the QMS for review and any need for improvement
-Ensure the promotion of awareness of applicable regulatory requirements and QMS requirements throughout the organization
-Ensure that all sites are inspection or audit-ready and support global regulatory inspections and third-party audit program
-Trend, analyze and report on QMS compliance and performance to the Global Head of Quality
-Identify critical compliance and/or business issues related to quality. Create and execute remediation strategies and tactical plans as needed using a risk management-based approach
-Develop strategically and operationally effective response plans to Third Party/Customer audit findings
-Conduct investigations and internal audits on behalf of the Global Quality Excellence team
-Identify and immediately report potential risks that may impact service and the business
-
-Four-year degree from an accredited college or university
-In-depth knowledge and experience managing GMP
-15+ years of experience working in Quality Assurance in a pharmaceutical industry
-7+ years of managing Quality Assurance teams at the Director level
-Demonstrated communication, leadership, and management skills
-Track record in successfully hosting FDA and Health Authority inspections
-Track record of strong personal performance combined with demonstrated ability to build and lead high performing teams in a fast growing, dynamic environment
-Demonstrated problem solving and critical thinking skills
-Experience in technology transfer and management of contract research operations
-Able to work outside of regular working hours and occasional weekends for travel to lab operations sites
-
-Salary:
-$121,000 - $170,000 USD
-Our Benefits
-We care about your total well-being and will support you with the following, subject to your location and role.
-Health:
-Medical, dental and vision insurance, life insurance, employee wellness programs
-Wealth:
-Competitive pay, 401(k) with company match (immediate vesting upon enrollment), employee referral program, annual bonus target
-Happiness:
-Professional Growth:
-Online training courses, virtual and classroom development experiences, tuition reimbursement program
-Work-Life Balance:
-Paid-time off (vacation, sick, company holidays, floating holidays, volunteer time)
-SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
-To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
-This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
-If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a call back. Please note, this phone number is not for general employment information, but is only for individuals who are experiencing difficulty applying for a position due to a disability",https://jobs.smartrecruiters.com/SGS/744000169524739-senior-director-quality-assurance-nam-pharmaceutical?oga=true,,SGS,,Pharmaceuticals,,,,,"SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.
-Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We encourage new ideas. We welcome people who challenge the way we do things. And we will be 100% committed to helping you reach your full potential.",https://jobs.smartrecruiters.com/SGS/744000169524739-senior-director-quality-assurance-nam-pharmaceutical,,
-"Senior Director, Quality Assurance NAM - Pharmaceutical",Full-time,"Four-year degree from an accredited college or university
-In-depth knowledge and experience managing GMP
-15+ years of experience working in Quality Assurance in a pharmaceutical industry
-7+ years of managing Quality Assurance teams at the Director level
-Demonstrated communication, leadership, and management skills
-Track record in successfully hosting FDA and Health Authority inspections
-Track record of strong personal performance combined with demonstrated ability to build and lead high performing teams in a fast growing, dynamic environment
-Demonstrated problem solving and critical thinking skills
-Experience in technology transfer and management of contract research operations
-Able to work outside of regular working hours and occasional weekends for travel to lab operations sites",Director,"Lincolnshire, IL, United States",Science,2026-12-31,,"The Sr. Director, Quality Assurance will provide quality leadership to the Health & Nutrition, Life Sciences North America business to ensure compliance with regulatory authority requirements and to ensure sites are meeting or exceeding customer quality expectations.
-Provide strategic leadership to the Quality group for sustained quality system programs with a continuous focus on improvement
-Lead and inspire the Quality Function by establishing Quality policies that are uniformly deployed across the business
-Educate, motivate, and empower employees across all functions and operations in the development of a Customer-Focused Quality Culture
-Ensure that processes needed for the QMS are effectively established, implemented, and effectively maintained; reporting to executive management on the performance and effectiveness of the QMS for review and any need for improvement
-Ensure the promotion of awareness of applicable regulatory requirements and QMS requirements throughout the organization
-Ensure that all sites are inspection or audit-ready and support global regulatory inspections and third-party audit program
-Trend, analyze and report on QMS compliance and performance to the Global Head of Quality
-Identify critical compliance and/or business issues related to quality. Create and execute remediation strategies and tactical plans as needed using a risk management-based approach
-Develop strategically and operationally effective response plans to Third Party/Customer audit findings
-Conduct investigations and internal audits on behalf of the Global Quality Excellence team
-Identify and immediately report potential risks that may impact service and the business
-
-Four-year degree from an accredited college or university
-In-depth knowledge and experience managing GMP
-15+ years of experience working in Quality Assurance in a pharmaceutical industry
-7+ years of managing Quality Assurance teams at the Director level
-Demonstrated communication, leadership, and management skills
-Track record in successfully hosting FDA and Health Authority inspections
-Track record of strong personal performance combined with demonstrated ability to build and lead high performing teams in a fast growing, dynamic environment
-Demonstrated problem solving and critical thinking skills
-Experience in technology transfer and management of contract research operations
-Able to work outside of regular working hours and occasional weekends for travel to lab operations sites
-
-Salary:
-$121,000 - $170,000 USD
-Our Benefits
-We care about your total well-being and will support you with the following, subject to your location and role.
-Health:
-Medical, dental and vision insurance, life insurance, employee wellness programs
-Wealth:
-Competitive pay, 401(k) with company match (immediate vesting upon enrollment), employee referral program, annual bonus target
-Happiness:
-Professional Growth:
-Online training courses, virtual and classroom development experiences, tuition reimbursement program
-Work-Life Balance:
-Paid-time off (vacation, sick, company holidays, floating holidays, volunteer time)
-SGS is an Equal Opportunity Employer, and as such we recruit, hire, train, and promote persons in all job classifications without regard to race, color, religion, sex, national origin, disability, age, marital status, sexual orientation, gender identity or expression, genetics, status as a protected veteran, or any other characteristics protected by law.
-To perform this job successfully, an individual must be able to perform each essential duty satisfactorily with or without reasonable accommodations. The requirements listed above are representative of the knowledge, skills, and/or abilities required.
-This job description should not be construed as an exhaustive statement of duties, responsibilities or requirements, but a general description of the job. Nothing contained herein restricts the company’s rights to assign or reassign duties and responsibilities to this job at any time.
-If you are applying for a position within the United States and you have difficulty completing the on-line employment application because of a disability, please call 201-508-3149 for assistance and leave a message. You will receive a call back. Please note, this phone number is not for general employment information, but is only for individuals who are experiencing difficulty applying for a position due to a disability.",https://jobs.smartrecruiters.com/SGS/744000169524590-senior-director-quality-assurance-nam-pharmaceutical?oga=true,,SGS,,Pharmaceuticals,,,,,"SGS is the global leader and innovator in inspection, verification, testing and certification services. Founded in 1878, SGS is recognized as the global benchmark in quality and integrity. With over 97,000 employees in 130 countries and operating a network of more than 2,400 offices and laboratories, we provide services to almost every industry by assuring quality and safety of products and services.
-Trusted all over the world, SGS is a market leader because we put 100% passion, pride and innovation into everything we do. We encourage new ideas. We welcome people who challenge the way we do things. And we will be 100% committed to helping you reach your full potential.",https://jobs.smartrecruiters.com/SGS/744000169524590-senior-director-quality-assurance-nam-pharmaceutical,,
-Senior Chemist,Full-time,"Required Skills/Abilities:
-Good verbal and written communication skills.
-Excellent knowledge of chemical compounds and analytical techniques
-Excellent interpersonal and customer service skills.
-Excellent organizational skills and attention to detail.
-Ability to function well in a fast-paced environment.
-Proficient with Microsoft Office Suite or related software.
-Good fundamentals and ability to learn quickly
-Education and Experience:
-BS in Chemistry or similar field and 6+ years of industry experience in chemical testing
-PhD in Chemistry or similar field and 2+ year of experience in chemical testing
-Multitasker and self-starter
-Physical Requirements:
-Lifting up to 30 pounds on occasion
-Sitting and/or standing for long periods of time
-Walking throughout the day
-Ability to read and write",Mid-Senior Level,"Midland, MI, United States",Science,2026-12-31,,"Perform various tasks and analyses of pharmaceutical ingredients and products; reviewing or preparing standards and samples for analysis and running a variety of equipment or instrumentation independently; troubleshoot and solve both instrumental and/or method problems; working efficiently; provide consultation to clients including interpretation of results; leading project/test areas including junior staff members; evaluate current systems and suggest process improvements when appropriate; write complete and detailed investigations independently; support multiple projects simultaneously; demonstrate leadership qualities and provide coverage for management when needed; suggest and implement lab improvements; on-board new instrumentation and equipment; write procedures for new instrument platforms
-Essential Duties/Responsibilities:
-Reasonable accommodations may be made to enable individuals with disabilities to perform these essential functions.
-Perform/review routine, non-routine, and complex analyses: instrumental analyses; including calibration and troubleshooting/repair of instruments independently
-Diagnose and solve simple and complex problems in professional area
-Perform/review preparations of reagents, samples, and standards according to procedures
-Performs laboratory operations with good dexterity, good laboratory technique, and high degree of accuracy and precision
-Document testing, observations, deviations, and results clearly and completely, and in compliance with regulatory requirements – striving to minimize errors
-Understand and perform calculations as required by test methods
-Understand and utilize computers for information access, calculations, and report preparation
-Process/review data, generate/review reports, and evaluate data
-Applies GMP/GLP in all areas of responsibility, as appropriate
-Document quality issues and resolutions in the quality management system.
-Proactively plans and multitasks to maximize productivity
-Expand technical expertise into multiple areas
-Evaluate client test request and provide feedback to sales and management on feasibility and scope of work
-Meets all quality and productivity metrics and demonstrates strong teamwork and collaboration
-Regular attendance and punctuality
-Perform work independently
-Guide and mentor junior staff to successfully complete projects and grow technical knowledge
-Provide consultation for clients
-Provide coverage for management when needed
-Read and understand analytical procedures (compendial and client supplied) and internal SOP’s
-Support onboarding of new instrumentation including performing/reviewing IQ/OQ/PQ data or qualifications
-Suggest and implement lab improvements or modify existing processes to maximize quality and productivity
-Commitment to occasional overtime as workload requires
-Conducts all activities in a safe and efficient manner
-Ensures good housekeeping with a neat, clean, and orderly workspace
-Performs other duties as assigned
-
-Required Skills/Abilities:
-Good verbal and written communication skills.
-Excellent knowledge of chemical compounds and analytical techniques
-Excellent interpersonal and customer service skills.
-Excellent organizational skills and attention to detail.
-Ability to function well in a fast-paced environment.
-Proficient with Microsoft Office Suite or related software.
-Good fundamentals and ability to learn quickly
-Education and Experience:
-BS in Chemistry or similar field and 6+ years of industry experience in chemical testing
-PhD in Chemistry or similar field and 2+ year of experience in chemical testing
-Multitasker and self-starter
-Physical Requirements:
-Lifting up to 30 pounds on occasion
-Sitting and/or standing for long periods of time
-Walking throughout the day
-Ability to read and write
-
-The position is full-time, Monday-Friday, 8:30am-5:00pm, with overtime as needed. Candidates within a commutable distance to Midland, MI are encouraged to apply.
-Excellent full time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA BioPharma Services is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169540979-senior-chemist-?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-The Eurofins network of companies is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. It is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over 30 years, Eurofins has grown from one laboratory in Nantes, France to 58,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 54 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.",https://jobs.smartrecruiters.com/Eurofins/744000169540979-senior-chemist-,,
-Biochemist (Biophysical Characterization),Full-time,"Bachelor’s degree in life science concentration (chemistry, biology, or related fields) and 2-4 years of directly related industry experience or a MS/PhD degree in a life science concentration (chemistry, biology, or related fields) and up to 2 years of directly related industry experience.
-Ability to work independently and as part of a team with internal and external clients, self‑motivation, adaptability, and a positive attitude
-Ability to learn new techniques, keep accurate records, follow instructions, and comply with company policies
-Authorization to work in the United States indefinitely without restriction or sponsorship
-Strong computer, scientific, and organizational skills
-Excellent written and verbal communication skills and experience interacting with people from a wide range of skill levels and experience
-Strong focus on quality, teamwork, and productivity",Associate,"Indianapolis, IN, United States",Science,2026-12-31,,"The following are the responsibilities and skillsets needed for this role:
-AUC (Analytical UltraCentrifugation)
-Circular Dichroism (CD) Spectroscopy
-Differential Scanning Calorimetry (DSC)
-Dynamic Light Scattering (DLS)
-Static Light Scattering (SLS)
-Tangential Flow Filtration (TFF)
-Ultraviolet-Visible (UV-Vis) Spectroscopy
-Infrared (IR) spectroscopy
-Nuclear Magnetic Resonance (NMR) Spectroscopy
-Automated Liquid Handling/Measurement
-Mass Photometry
-SEC-MALS
-Buffer Preparation
-Adhering to Good Documentation Practices
-Maintenance of a clean and safe working environment
-Exceptional communication and organizational skills will be necessary to interface with multiple clients at the same time.
-Familiarity with Microsoft Office software and Power BI programming skills (preferred).
-
-Bachelor’s degree in life science concentration (chemistry, biology, or related fields) and 2-4 years of directly related industry experience or a MS/PhD degree in a life science concentration (chemistry, biology, or related fields) and up to 2 years of directly related industry experience.
-Ability to work independently and as part of a team with internal and external clients, self‑motivation, adaptability, and a positive attitude
-Ability to learn new techniques, keep accurate records, follow instructions, and comply with company policies
-Authorization to work in the United States indefinitely without restriction or sponsorship
-Strong computer, scientific, and organizational skills
-Excellent written and verbal communication skills and experience interacting with people from a wide range of skill levels and experience
-Strong focus on quality, teamwork, and productivity
-
-Position is full-time, 8:00 am- 5:00 pm Overtime as needed. Candidates currently living within a commutable distance of Indianapolis, IN, are encouraged to apply
-What we offer:
-Excellent full time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA PSS Insourcing Solutions is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169540129-biochemist-biophysical-characterization-?oga=true,,Eurofins,,Biotechnology,,,,,"Eurofins Scientific is an international life sciences company, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins works with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.
-Eurofins is the global leader in food, environment, pharmaceutical and cosmetic product testing and in agroscience Contract Research Organisation services. Eurofins is one of the market leaders in certain testing and laboratory services for genomics, discovery pharmacology, forensics, advanced material sciences and in the support of clinical studies, as well as having an emerging global presence in Contract Development and Manufacturing Organisations. The Group also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.
-In over just 30 years, Eurofins has grown from one laboratory in Nantes, France to 55,000 staff across a decentralised and entrepreneurial network of 900 laboratories in over 50 countries. Eurofins offers a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.",https://jobs.smartrecruiters.com/Eurofins/744000169540129-biochemist-biophysical-characterization-,,
-AR Transition Team Leader,Full-time,"Minimum of 5 years of relevant AR/cash-application experience, including reconciliations and month-end support; demonstrated coaching or process leadership;
-Strong Excel, ERP and ticket-management skills; clear written and verbal communication; and sound judgment with exceptions.
-Multi-entity and offshore collaboration experience preferred.
-Relevant education or equivalent practical experience; GP/D365 experience preferred.",Associate,"Leola, PA, United States",Accounting/Auditing,2026-12-31,,"Lead daily coordination and continuous improvement of cash application services across U.S. and India teams. Ensure priorities, reconciliations, exceptions and escalations are visible and addressed by accountable owners. Build reliable execution and reduce recurring U.S. intervention while preserving financial controls.
-Key responsibilities
-Coordinate daily cash-application priorities with the India manager and team lead; identify backlog, coverage gaps and close risks.
-Monitor reconciliation completion, unresolved differences, unapplied cash and ticket aging; require documented owners and follow-up dates.
-Serve as the operational contact for escalated business-unit questions; route work, communicate status and verify closure.
-Review process quality through sampling and exception analysis; identify root causes and confirm corrective actions remain effective.
-Maintain procedures and training materials; coach staff and assess readiness through observed work and reverse demonstrations.
-Prepare weekly service reporting that separates volume, quality, timeliness, blockers and U.S. support hours.
-Coordinate close readiness and time-limited specialist assistance without permanently absorbing assigned offshore work.
-Support ERP/process changes, including D365 testing and procedure updates, within capacity agreed by the Director.
-
-Minimum of 5 years of relevant AR/cash-application experience, including reconciliations and month-end support; demonstrated coaching or process leadership;
-Strong Excel, ERP and ticket-management skills; clear written and verbal communication; and sound judgment with exceptions.
-Multi-entity and offshore collaboration experience preferred.
-Relevant education or equivalent practical experience; GP/D365 experience preferred.
-
-Position is full-time, Monday-Friday, 8 a.m.-5 p.m., with overtime as needed. Position based in Leola PA.
-Excellent full time benefits including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-Eurofins USA is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169534249-ar-transition-team-leader?oga=true,,Eurofins,,Accounting,,,,,"Eurofins is the world leader in the bio/pharmaceutical testing market. With over €6.95 billion in annual revenues and 65,000 employees across 950 laboratories in 60 countries, Eurofins is a leading international group of laboratories providing an unparalleled range of testing and support services to the biopharmaceutical, food, and environmental industries.
-The Eurofins BioPharma Product Testing (BPT) Group is the largest network of harmonized bio/pharmaceutical GMP product testing laboratories worldwide. Eurofins BPT provides comprehensive CMC laboratory services for the world’s largest pharmaceutical and biopharmaceutical companies. The service portfolio supports all stages of the drug development process and all functional areas of bio/pharmaceutical manufacturing, including method development, microbiology, process validation and quality control. Eurofins BPT is searching for a Regional Sales Manager to drive growth in the Midwest territory.",https://jobs.smartrecruiters.com/Eurofins/744000169534249-ar-transition-team-leader,,
-Biological Assay Group Leader,Full-time,"Bachelor's or Master's degree in biology, chemistry, or related field
-Minimum 4 years of industry biology experience, including mammalian cell culture techniques and cell-based assay development
-Experience with ELISAs, luciferase reporter assays, and flow cytometry desired
-Authorization to work in the United States indefinitely without restriction or sponsorship
-Strong computer and organizational skills, with proficiency in Excel, GraphPad, electronic note booking and inventory software.
-Demonstrated ability to work independently and collaboratively in a fast-paced environment, with excellent multitasking and problem-solving skills
-Strong leadership skills with a focus on quality, teamwork, and employee engagement",Associate,"Indianapolis, IN, United States",Other,2026-12-31,,"Technical Leadership & Assay Execution
-Provide scientific leadership in effector function testing for biologics.
-Design and perform cell-based assays to support preclinical development.
-Execute ELISAs, luciferase reporter assays, and flow cytometry.
-Identify and troubleshoot technical issues to ensure data integrity.
-Ensure timely delivery, documentation, and support for study reports.
-Operational & Quality Oversight
-Maintain laboratory cleanliness and compliance with safety standards.
-Demonstrate strong client service, teamwork, and collaboration.
-Proactively plan and multitask to optimize productivity.
-Ensure adherence to the company’s quality policy and identify/correct deviations.
-Develop and implement operational improvements to enhance efficiency.
-Approve employee time entries and support company policies and procedures
-Capable of balancing multiple tasks at once while delivering the highest standard of quality data.
-Team Supervision & Development
-Coach, train, and mentor team members to support their professional growth.
-Foster a positive team environment that promotes motivation and morale.
-Coordinate daily workflow and monitor progress to meet turnaround times (TAT).
-Conduct performance reviews, manage job plans, and participate in succession planning.
-Monitor and approve employees’ time worked through time-entry system
-Maintain accurate training records for assigned staff.
-
-Bachelor's or Master's degree in biology, chemistry, or related field
-Minimum 4 years of industry biology experience, including mammalian cell culture techniques and cell-based assay development
-Experience with ELISAs, luciferase reporter assays, and flow cytometry desired
-Authorization to work in the United States indefinitely without restriction or sponsorship
-Strong computer and organizational skills, with proficiency in Excel, GraphPad, electronic note booking and inventory software.
-Demonstrated ability to work independently and collaboratively in a fast-paced environment, with excellent multitasking and problem-solving skills
-Strong leadership skills with a focus on quality, teamwork, and employee engagement
-
-The position is full-time, Monday through Friday, first-shift 8AM-5PM.
-May be requested to work on weekends, overtime, and holidays based on business needs.
-Excellent full-time benefits, including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-LinkedIn: LI-EB1
-Eurofins USA PSS Insourcing Solutions is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169533489-biological-assay-group-leader?oga=true,,Eurofins,,Biotechnology,,,,,"At Eurofins PSS, we work with leading international companies across the pharma, medical device, food, cosmetic & consumer products industries - who all trust us with their mission-critical testing. For 20 years, our international network of teams have served clients at their sites, across 20 countries.
-PSS® is part of Eurofins Scientific, an international life sciences company, providing a unique range of analytical testing services across multiple industries, through a network of over 950 laboratories in 60 countries, and c.a. 63,000 employees.",https://jobs.smartrecruiters.com/Eurofins/744000169533489-biological-assay-group-leader,,
-"Environmental Monitoring Microbiology Lab Group Leader - Lebanon, IN",Full-time,"Bachelor's degree
-in a science major
-with up to 2 years of related experience in Environmental Monitoring.
-Leadership experience
-Candidates currently living within a commutable distance of
-Lebanon
-, IN
-are encouraged to apply.
-Authorization to work in the United States indefinitely without restriction or sponsorship
-Excellent written and verbal communication skills and experience interacting with people from a wide range of skill levels and experience
-Ability to learn new techniques, perform multiple tasks simultaneously, keep accurate records, follow instructions, and comply with company policies
-Ability to work independently and as part of a team, and possess self-motivation, adaptability, and a positive attitude
-Demonstrated ability to work as an independent, self-motivated, detail-oriented, result-driven, and highly flexible team player in a fast-paced working environment
-Strong focus on quality, teamwork, and productivity
-Proactive, positive, solution-oriented leadership style with ability to prioritize and coordinate simultaneous projects with varying deadlines
-Strength in employee engagement, morale, and retention",Associate,"Lebanon, IN, United States",Other,2026-12-31,,"Coach, train, and develop others within the group with respect to their personal development and effective implementation of operational improvements
-Coordinate workflow and perform daily monitoring to meet TAT
-Prepare and review job plans, conduct semiannual performance reviews, interview applicants, keep training records up to date for assigned employees, perform succession planning in preparation for growth
-Perform environmental monitoring sampling, including non-viable, viable, surface sampling, and personnel monitoring in the various site manufacturing and support facilities.
-Perform utility sampling, including non-viable, viable, oil content, dew point, and purity on compressed gas systems.
-Perform sampling on water systems.
-Participate in performance qualification of environmental, utility, and water systems.
-Perform data entry and review work for accuracy in accordance with laboratory procedures, standards, and GMP requirements.
-Train others within the lab, as required.
-Perform routine equipment qualifications/calibrations or maintenance through execution of well-defined protocols, as required.
-Troubleshoot equipment and methods, as required.
-Ensure complete and effective monitoring of data using electronic systems.
-Ensure that data integrity is maintained.
-Second Person Verify (SPV) data of others, as required.
-Ensure compliance with current Good Manufacturing Practices (cGMPs) and assist in the identification and investigations of non-conformance issues.
-Recognize deviations from procedures and initiate investigations.
-Execute notifications to management when required by procedures or standards.
-Responsible for maintaining a safe work environment, working safely, and being accountable for supporting all HSE Corporate and Site Goals.
-Support a constant state of inspection-readiness.
-Identify and communicate opportunities for improvement initiatives in daily work activities.
-Follow standards for CCI/Lean and support departmental or site continuous improvement initiatives.
-
-Bachelor's degree
-in a science major
-with up to 2 years of related experience in Environmental Monitoring.
-Leadership experience
-Candidates currently living within a commutable distance of
-Lebanon
-, IN
-are encouraged to apply.
-Authorization to work in the United States indefinitely without restriction or sponsorship
-Excellent written and verbal communication skills and experience interacting with people from a wide range of skill levels and experience
-Ability to learn new techniques, perform multiple tasks simultaneously, keep accurate records, follow instructions, and comply with company policies
-Ability to work independently and as part of a team, and possess self-motivation, adaptability, and a positive attitude
-Demonstrated ability to work as an independent, self-motivated, detail-oriented, result-driven, and highly flexible team player in a fast-paced working environment
-Strong focus on quality, teamwork, and productivity
-Proactive, positive, solution-oriented leadership style with ability to prioritize and coordinate simultaneous projects with varying deadlines
-Strength in employee engagement, morale, and retention
-
-The position is full-time, Monday through Friday, first-shift.
-May be requested to work on weekends, overtime, and holidays based on business needs.
-Ability to work overtime as required.
-Excellent full-time benefits, including comprehensive medical coverage, dental, and vision options
-Life and disability insurance
-401(k) with company match
-Paid vacation and holidays
-LinkedIn: LI-EB1
-Eurofins USA PSS Insourcing Solutions is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169525409-environmental-monitoring-microbiology-lab-group-leader-lebanon-in?oga=true,,Eurofins,,Biotechnology,,,,,"At Eurofins PSS, we work with leading international companies across the pharma, medical device, food, cosmetic & consumer products industries - who all trust us with their mission-critical testing. For 20 years, our international network of teams have served clients at their sites, across 20 countries.
-PSS® is part of Eurofins Scientific, an international life sciences company, providing a unique range of analytical testing services across multiple industries, through a network of over 950 laboratories in 60 countries, and c.a. 63,000 employees.",https://jobs.smartrecruiters.com/Eurofins/744000169525409-environmental-monitoring-microbiology-lab-group-leader-lebanon-in,,
-Hotel Maintenance Engineer,Full-time,"Your experience and skills include:
-Relevant experience in building maintenance required
-Flexibility to work evenings, weekends, and holidays as needed
-Strong interpersonal and problem-solving skills, with the ability to work effectively as part of a team
-Highly responsible, reliable, and accountable
-Hands-on experience with painting, plumbing, electrical work, and pool/spa maintenance preferred
-Ability to perform physical tasks including standing, walking, bending, lifting, and carrying items up to 100 lbs
-Comfortable working both indoors and outdoors in varying weather conditions
-Ability to safely use tools, equipment, and ladders as required",Entry Level,"Telluride, CO, United States",Customer Service,2026-12-31,,"You will perform a wide range of duties to install, troubleshoot, repair, and maintain the property’s facilities and equipment, ensuring a safe, comfortable, and fully functional environment for our guests. You bring strong technical maintenance skills along with a willingness to learn the unique aspects of our property, contributing to exceptional experiences for our owners, guests, and colleagues.
-What’s in it for you
-The opportunity to live and work in a world-class destination—our lodge is located in Mountain Village at the base of the ski slopes
-Ski/Spa Pass benefit
-Full-time, year-round employment
-Options for Health, Dental, Vision, Disability, Life Insurance, and 401(k)
-A supportive and appreciative team culture with meaningful engagement opportunities
-Employee benefit card offering discounted rates at Accor properties worldwide
-Access to learning and development programs through our Academies
-Opportunities to grow your talent within the property and across the global network
-The chance to make a positive impact through Corporate Social Responsibility initiatives, including Planet 21
-What you will be doing
-Inspect and perform preventive maintenance on facilities and equipment to ensure consistent operation of heating, electrical, gas, air, and other systems
-Complete minor and routine maintenance tasks, including painting, plumbing, electrical work, and general building upkeep
-Conduct regular inspections of all property areas to identify and address safety concerns promptly
-Coordinate and schedule repairs, maintenance, and equipment installations
-Perform pool and spa maintenance
-Assist guests with questions about property facilities in a friendly, knowledgeable, and helpful manner
-
-Your experience and skills include:
-Relevant experience in building maintenance required
-Flexibility to work evenings, weekends, and holidays as needed
-Strong interpersonal and problem-solving skills, with the ability to work effectively as part of a team
-Highly responsible, reliable, and accountable
-Hands-on experience with painting, plumbing, electrical work, and pool/spa maintenance preferred
-Ability to perform physical tasks including standing, walking, bending, lifting, and carrying items up to 100 lbs
-Comfortable working both indoors and outdoors in varying weather conditions
-Ability to safely use tools, equipment, and ladders as required
-
-Visa Requirements:
-Applicants must be legally eligible to work in the USA. We are unable to sponsor work visas.
-Starting hourly wage:
-$22.62/hr
-Employee Benefits:
-Join our team and enjoy a range of exclusive colleague perks, including complimentary upgrades, extended stays, discounted stays across Fairmont & Raffles properties, special dining and wellness discounts, and added luxuries to enhance your experience. We believe in taking care of our team, ensuring that your hard work is rewarded with exceptional benefits. Other benefits found in ""What's In It For You?""
-Our Values
-Respect:
-We value the needs, ideas and individuality of others. We treat everyone with fairness and dignity.
-Excellence:
-We make genuine connections, and we cherish every opportunity to make the people around us feel special.
-Belonging:
-We celebrate our differences. We support each other and we always stand together.
-Empowerment:
-We have authority to take initiative and anticipate moments that create unforgettable experiences. 
-Integrity:
-We build trust through mutual respect and being authentic.
-Diversity & Inclusion
-Fairmont is committed to creating an inclusive environment where diverse talent thrives. We welcome candidates from all backgrounds to join our team.",https://jobs.smartrecruiters.com/AccorHotel/744000169545209-hotel-maintenance-engineer?oga=true,,AccorHotel,,Hospitality,,,,,"Fairmont Hotels & Resorts
-Join a dynamic team and be part of a network of 90 spectacular properties, and 34 more in the pipeline, in 30 countries around the globe. Our properties are located from the beaches of Hawaii, to the unspoiled national parks of Canada, to the heart of London, to the deserts of the United Arab Emirates.
-Our Location
-Discover a career that fuels your passion for outdoor adventure, natural beauty, and community in the heart of Telluride, Colorado. At Fairmont Heritage Place, Franz Klammer Lodge, you can grow professionally while embracing a lifestyle defined by mountain living, world‑class recreation, and year‑round festivals.
-Living and working in a remote box canyon is a once‑in‑a‑lifetime experience, one that inspires our team to work hard, play hard, and bring their whole selves to work every day. Join a group of driven, empowered individuals who value balance, purpose, and connection.
-Enjoy an exceptional work‑life balance, unparalleled benefits, and the opportunity to thrive in an environment unlike anywhere else. Take the leap and join the Fairmont family today.
-Please note: Employee housing is not available.
-Hotel Overview
-Fairmont Heritage Place, Franz Klammer Lodge, ideally situated in Mountain Village, offers more than a traditional resort experience. It provides luxury residential living in one of the world’s most iconic mountain destinations. While long known for its exceptional skiing, Telluride also boasts a vibrant summer season filled with festivals and endless outdoor activities. Our lodge is steps from the gondola, ski slopes, golf course, and a variety of adventure opportunities, making it the perfect home base for both work and play.
-About the Application Process:
-At Fairmont, we want to bring out your highest potential. Shortly after applying, you will receive an email from our partner AssessFirst prompting you to create a profile and complete a questionnaire. This is a mandatory step for your candidacy to be considered as it enables us to explore your compatibility with this role and our culture of luxury excellence.",https://jobs.smartrecruiters.com/AccorHotel/744000169545209-hotel-maintenance-engineer,,
-Housekeeping Administrative Assistant,Full-time,"Qualifications:
-Previous administrative or housekeeping experience preferred; leadership experience in a similar role is an asset.
-Proficiency in Microsoft Windows applications required.
-University or college degree in a related field is an asset.
-Professional presentation and demeanor.
-Strong interpersonal, communication, and problem‑solving skills.
-Highly responsible, reliable, and able to work independently with minimal supervision.
-Ability to work a flexible schedule, including weekends and holidays.
-Ability to speak, read, and write in English.
-Ability to perform effectively under pressure in a fast‑paced environment while remaining calm, courteous, and guest‑focused.
-Strong team‑player with the ability to work cohesively with others.
-Physical Aspects of the Position:
-(include but are not limited to)
-Constant standing and walking throughout the shift.
-Occasional lifting and carrying up to 30 lbs.
-Occasional kneeling, pushing, pulling, and lifting.
-Occasional ascending/descending ladders, stairs, and ramps.",Associate,"Telluride, CO, United States",Customer Service,2026-12-31,,"Luxury and tranquility in an authentic alpine setting await our Owners and Guests at the Himmel Spa. As a Spa Concierge, you will curate a seamless, personalized wellness experience, delivering exceptional service with professionalism and care. Your attention to detail, both during booking and behind the scenes, ensures each visit is effortless and memorable.
-What is in it for you:
-Exceptional work-life balance with immediate access to outdoor recreation steps from the lodge
-A collaborative, engaging team culture where you are valued and appreciated
-Seasonal employment with job-attached off-seasons
-Full Benefits Package offered - Medical, Dental, Vision, Short and Long Term Disability, Life Insurance, AD&D, Supplemental Health Coverages, 401k
-Employee benefit card offering discounted rates at Accor properties worldwide
-Opportunities for learning and career growth within your property and across Accor’s global network
-The chance to make an impact through Corporate Social Responsibility initiatives
-What You Will Be Doing:
-As Administrative Assistant, Housekeeping, you play a key role in supporting our Colleagues through exceptional organization and clear communication. Your contributions help create thoughtfully prepared residences that welcome our guests/owners and make them feel valued from the moment they arrive.
-Reporting to the Director of Housekeeping, your essential responsibilities include:
-Supporting daily operations by organizing work assignments, assisting Colleagues, and providing professional, friendly service.
-Training and guiding Housekeeping Colleagues to ensure smooth and efficient workflow.
-Managing housekeeping supplies, equipment, inventories, and enforcing company key‑control policies.
-Communicating maintenance needs and coordinating repairs, furnishings, and equipment relocation.
-Conducting residence inspections and ensuring physical facilities meet company standards, addressing and reporting any inconsistencies.
-Completing reports, documenting Owner/Member preferences, assisting with housekeeping service requests, and performing special projects as assigned.
-
-Qualifications:
-Previous administrative or housekeeping experience preferred; leadership experience in a similar role is an asset.
-Proficiency in Microsoft Windows applications required.
-University or college degree in a related field is an asset.
-Professional presentation and demeanor.
-Strong interpersonal, communication, and problem‑solving skills.
-Highly responsible, reliable, and able to work independently with minimal supervision.
-Ability to work a flexible schedule, including weekends and holidays.
-Ability to speak, read, and write in English.
-Ability to perform effectively under pressure in a fast‑paced environment while remaining calm, courteous, and guest‑focused.
-Strong team‑player with the ability to work cohesively with others.
-Physical Aspects of the Position:
-(include but are not limited to)
-Constant standing and walking throughout the shift.
-Occasional lifting and carrying up to 30 lbs.
-Occasional kneeling, pushing, pulling, and lifting.
-Occasional ascending/descending ladders, stairs, and ramps.
-
-Visa Requirements:
-Applicants must be legally eligible to work in the USA. We are unable to sponsor work visas.
-Starting hourly wage:
-$25.00/hr
-Employee Benefits:
-Join our team and enjoy a range of exclusive colleague perks, including complimentary upgrades, extended stays, discounted stays across Fairmont & Raffles properties, special dining and wellness discounts, and added luxuries to enhance your experience. We believe in taking care of our team, ensuring that your hard work is rewarded with exceptional benefits. Other benefits found in ""What's In It For You?""
-Our Values
-Respect:
-We value the needs, ideas and individuality of others. We treat everyone with fairness and dignity.
-Excellence:
-We make genuine connections, and we cherish every opportunity to make the people around us feel special.
-Belonging:
-We celebrate our differences. We support each other and we always stand together.
-Empowerment:
-We have authority to take initiative and anticipate moments that create unforgettable experiences. 
-Integrity:
-We build trust through mutual respect and being authentic.
-Diversity & Inclusion
-Fairmont is committed to creating an inclusive environment where diverse talent thrives. We welcome candidates from all backgrounds to join our team.",https://jobs.smartrecruiters.com/AccorHotel/744000169544809-housekeeping-administrative-assistant?oga=true,,AccorHotel,,Hospitality,,,,,"Fairmont Hotels & Resorts
-Join a dynamic team and be part of a network of 90 spectacular properties, and 34 more in the pipeline, in 30 countries around the globe. Our properties are located from the beaches of Hawaii, to the unspoiled national parks of Canada, to the heart of London, to the deserts of the United Arab Emirates.
-Our Location
-Discover a career that fuels your passion for outdoor adventure, natural beauty, and community in the heart of Telluride, Colorado. At Fairmont Heritage Place, Franz Klammer Lodge, you can grow professionally while embracing a lifestyle defined by mountain living, world‑class recreation, and year‑round festivals.
-Living and working in a remote box canyon is a once‑in‑a‑lifetime experience, one that inspires our team to work hard, play hard, and bring their whole selves to work every day. Join a group of driven, empowered individuals who value balance, purpose, and connection.
-Enjoy an exceptional work‑life balance, unparalleled benefits, and the opportunity to thrive in an environment unlike anywhere else. Take the leap and join the Fairmont family today.
-Please note: Employee housing is not available.
-Hotel Overview
-Fairmont Heritage Place, Franz Klammer Lodge, ideally situated in Mountain Village, offers more than a traditional resort experience. It provides luxury residential living in one of the world’s most iconic mountain destinations. While long known for its exceptional skiing, Telluride also boasts a vibrant summer season filled with festivals and endless outdoor activities. Our lodge is steps from the gondola, ski slopes, golf course, and a variety of adventure opportunities, making it the perfect home base for both work and play.
-About the Application Process:
-At Fairmont, we want to bring out your highest potential. Shortly after applying, you will receive an email from our partner AssessFirst prompting you to create a profile and complete a questionnaire. This is a mandatory step for your candidacy to be considered as it enables us to explore your compatibility with this role and our culture of luxury excellence.",https://jobs.smartrecruiters.com/AccorHotel/744000169544809-housekeeping-administrative-assistant,,
-PM Restaurant Host at Idol Wolf,Part-time,"Able to work flexible hours (nights, weekends).
-Responsible, dependable, punctual, adaptable.
-Detail oriented, behaves calmly and recognizes order within chaos.
-Superior communication skills; must be able to speak, read, and understand English.
-Clean and professional appearance.
-Basic math skills.
-Demonstrates enthusiasm for all things 21c.
-Must pass a background check.
-Education/Formal Training:
-High school or equivalent education required.
-Experience with Open Table preferred.",Associate,"St. Louis, MO, United States",Other,2026-12-31,,"Reports To:
-Dining Room Manager & General Manager
-General Purpose:
-The restaurant Host is the first employee to interact with arriving guests as they enter the restaurant. It is the job of the Host to greet arriving guests, welcome them into the establishment and seat them. The guests receive their first impression of the restaurant in their exchange with the Host.
-Specific Responsibilities:
-Understands he/she is the first impression of guests whether at the door or on the phone and behaves in accordance with high standards set by restaurant reputation.
-Maintains a positive, friendly attitude with co-workers and guests at all time.
-Knows at least 3 appetizers, 3 entrees, and 3 desserts and can explain them to a guest/caller.
-Reports to work on time and ready to work scheduled shift.
-Maintains a clean, orderly appearance of the restaurant service area.
-Fills in for multiple positions as needed.
-Delivers a prompt, accurate report of all income received during shifts worked.
-
-Able to work flexible hours (nights, weekends).
-Responsible, dependable, punctual, adaptable.
-Detail oriented, behaves calmly and recognizes order within chaos.
-Superior communication skills; must be able to speak, read, and understand English.
-Clean and professional appearance.
-Basic math skills.
-Demonstrates enthusiasm for all things 21c.
-Must pass a background check.
-Education/Formal Training:
-High school or equivalent education required.
-Experience with Open Table preferred.
-
-21c Museum Hotels is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, national origin, disability, veteran status, and other legally protected characteristic. The EEO is the Law poster is available here:
-http://www1.eeoc.gov/employers/poster.cfm",https://jobs.smartrecruiters.com/AccorHotel/744000169541669-pm-restaurant-host-at-idol-wolf?oga=true,,AccorHotel,,Hospitality,,,,,"If you love saying YES and enjoy engaging with the community by leading with ART, 21c Museum Hotels is one of the pioneering examples of bridging the worlds of art and hospitality. We combine a multi-venue contemporary art museum, boutique hotel and a chef driven restaurant to create a unique and welcoming opportunity.
-Come join our Flock!",https://jobs.smartrecruiters.com/AccorHotel/744000169541669-pm-restaurant-host-at-idol-wolf,,
-Maintenance Engineer,Full-time,"• Maintenance and/or technical background
-• Minimum 3 – 5 years’ experience",Associate,"Santa Monica, CA, United States",Customer Service,2026-12-31,,"Reporting to the Director of Engineering, responsibilities and essential job functions include but are not limited to the following:
-• Repairs, maintains and inspects plumbing, physical structure, electrical wiring and fixtures, machinery, heating, air conditioning, refrigeration, spa, kitchen and laundry equipment, in accordance with blue prints, manuals, and building codes, using hand and power tools, carpenter, electrician, and plumbing tools
-• Installs electrical equipment and repairs or replaces wiring and fixtures
-• Replaces light bulbs throughout the building
-
-• Maintenance and/or technical background
-• Minimum 3 – 5 years’ experience
-
-All your information will be kept confidential according to EEO guidelines.
-Our commitment to Diversity & Inclusion:
-We are an inclusive company and our ambition is to attract, recruit and promote diverse talent.
-Why work for Accor?
-We are far more than a worldwide leader. We welcome you as you are, and you can find a job and brand that matches your personality. We support you to grow and learn every day, making sure that work brings purpose to your life, so that during your journey with us, you can continue to explore Accor’s limitless possibilities.
-By joining Accor, every chapter of your story is yours to write and together we can imagine tomorrow's hospitality. Discover the life that awaits you at Accor, visit https://careers.accor.com/
-Do what you love, care for the world, dare to challenge the status quo!
-BELIMITLESS
-LI-YC1",https://jobs.smartrecruiters.com/AccorHotel/744000169538010-maintenance-engineer?oga=true,,AccorHotel,,Hospitality,,,,,"Situated atop the scenic bluffs overlooking Santa Monica Beach, Fairmont Miramar Hotel & Bungalows is just a stone's throw away from some of Southern California’s best attractions including Santa Monica Pier and its historic carousel as well as Third Street Promenade -- famous for its fine restaurants, live entertainment, movie theatres, shopping, local artists' scene and a weekly farmer’s market.
-What is in it for you:
-Employee benefit card offering discounted rates in Accor worldwide for you and your family
-Learning programs through our Academies designed to sharpen your skills
-Ability to make a difference through our Corporate Social Responsibility activities
-Career development opportunities with national and international promotion opportunities. The sky is your limit
-Pay Rate Range: $29.96-$37.45 USD Gross per hour",https://jobs.smartrecruiters.com/AccorHotel/744000169538010-maintenance-engineer,,
-Cook I,Full-time,"To perform this job successfully, the individual must be able to carry out each essential duty satisfactorily. Reasonable accommodations may be made to enable qualified individuals with disabilities to perform the essential functions of the position.
-Ability to perform job duties with attention to detail, speed, and accuracy.
-Ability to organize, prioritize, and follow through on assigned tasks and responsibilities.
-Ability to operate, maintain, and clean all required kitchen equipment safely and properly.
-Ability to understand, execute, and appropriately adjust recipes, including scaling up or down as needed.
-Ability to work independently with minimal supervision.
-Ability to work effectively and collaboratively as part of a team.
-Ability to consistently use sensory awareness (sight, smell, taste, touch, and hearing) to ensure food quality and safety standards are met.
-Current and valid California Food Handler Card required.
-Skills
-Candidates must demonstrate the following skills and abilities to maintain kitchen standards and support an elevated guest experience:
-Basic knife skills, including vegetable preparation and limited butchery.
-Basic knowledge of garde manger, vegetable cookery, egg cookery, and charcuterie.
-Basic understanding of cleanliness, sanitation, and FIFO (First In, First Out) procedures.
-Ability to communicate effectively in a multilingual (English and Spanish-influenced) work environment.
-Ability to perform basic mathematical calculations related to kitchen operations.
-Ability to scale and condense recipes as needed.
-Ability to remain calm under pressure, think clearly, exercise sound judgment, and demonstrate effective problem-solving skills.
-Ability to work a full 8-hour shift.
-Ability to lift up to 50 pounds.
-Ability to stand continuously throughout the scheduled shift.
-Frequent bending, stooping, reaching, and twisting.
-Occasional lifting and carrying of products and job-related equipment.
-Ability to push, pull, and reach overhead to move or handle products.
-Ability to perform repetitive cutting motions for extended periods.",Entry Level,"Santa Monica, CA, United States",Customer Service,2026-12-31,,"Reporting to the Culinary Leadership, responsibilities and essential functions include, but are not limited to:
-Arrive at your scheduled shift time, prepared to work with the required kitchen tools, and in compliance with company grooming and appearance standards.
-Attend line-up meetings with culinary leadership to review par levels, business demands, operational updates, and other information relevant to job performance.
-Maintain and follow all state, hotel, and departmental safety, sanitation, and health code regulations and requirements.
-Maintain proper daily personal hygiene, professional appearance, and workplace standards in accordance with culinary leadership and hotel policies.
-Maintain knowledge and compliance with Food and Beverage quality standards established by Culinary Leadership, Forbes, and LQA guidelines.
-Maintain complete knowledge of proper equipment use, maintenance, and sanitation, ensuring all tools are used safely and as intended.
-Report any safety hazards, maintenance concerns, or equipment malfunctions promptly to appropriate leadership.
-Complete opening and closing duties according to checklists provided by station, kitchen, or outlet leadership.
-Prepare all food items according to recipes, yield guides, and department standards, or as directed by a chef.
-Work across both hot and cold stations as required.
-Assist with hot line service and prep tasks as needed or requested.
-Perform occasional butchering, fish cutting, and portioning duties.
-Execute proper plating and presentation of dishes in accordance with chef specifications, ensuring consistency and quality.
-Review prep lists daily and communicate additional prep needs to leadership.
-Maintain daily inventory of workstation supplies and ensure all areas remain organized, labeled, and compliant with FIFO procedures.
-Assist with minor prep tasks related to assigned stations and communicate par levels for designated work areas.
-Perform service duties in an efficient, accurate, and timely manner with a strong sense of urgency.
-Communicate any operational or staffing support needs to the Chef team to ensure optimal guest service.
-Follow proper food storage procedures in compliance with Health Department and hotel requirements.
-Minimize waste and maintain established par levels according to outlet standards.
-Assist stewards as needed to support efficient cleaning and sanitation processes.
-Maintain clean, organized, and inspection-ready work areas by regularly wiping, sanitizing, and scrubbing surfaces.
-Complete closing duties according to station, kitchen, or outlet checklists.
-Review prep lists, ordering needs, and station cleanliness (including refrigeration and dry storage areas) with a Chef or leader before leaving at the end of the shift.
-
-To perform this job successfully, the individual must be able to carry out each essential duty satisfactorily. Reasonable accommodations may be made to enable qualified individuals with disabilities to perform the essential functions of the position.
-Ability to perform job duties with attention to detail, speed, and accuracy.
-Ability to organize, prioritize, and follow through on assigned tasks and responsibilities.
-Ability to operate, maintain, and clean all required kitchen equipment safely and properly.
-Ability to understand, execute, and appropriately adjust recipes, including scaling up or down as needed.
-Ability to work independently with minimal supervision.
-Ability to work effectively and collaboratively as part of a team.
-Ability to consistently use sensory awareness (sight, smell, taste, touch, and hearing) to ensure food quality and safety standards are met.
-Current and valid California Food Handler Card required.
-Skills
-Candidates must demonstrate the following skills and abilities to maintain kitchen standards and support an elevated guest experience:
-Basic knife skills, including vegetable preparation and limited butchery.
-Basic knowledge of garde manger, vegetable cookery, egg cookery, and charcuterie.
-Basic understanding of cleanliness, sanitation, and FIFO (First In, First Out) procedures.
-Ability to communicate effectively in a multilingual (English and Spanish-influenced) work environment.
-Ability to perform basic mathematical calculations related to kitchen operations.
-Ability to scale and condense recipes as needed.
-Ability to remain calm under pressure, think clearly, exercise sound judgment, and demonstrate effective problem-solving skills.
-Ability to work a full 8-hour shift.
-Ability to lift up to 50 pounds.
-Ability to stand continuously throughout the scheduled shift.
-Frequent bending, stooping, reaching, and twisting.
-Occasional lifting and carrying of products and job-related equipment.
-Ability to push, pull, and reach overhead to move or handle products.
-Ability to perform repetitive cutting motions for extended periods.
-
-All your information will be kept confidential according to EEO guidelines.
-Our commitment to Diversity & Inclusion:
-We are an inclusive company and our ambition is to attract, recruit and promote diverse talent.
-Why work for Accor?
-We are far more than a worldwide leader. We welcome you as you are, and you can find a job and brand that matches your personality. We support you to grow and learn every day, making sure that work brings purpose to your life, so that during your journey with us, you can continue to explore Accor’s limitless possibilities.
-By joining Accor, every chapter of your story is yours to write and together we can imagine tomorrow's hospitality. Discover the life that awaits you at Accor, visit https://careers.accor.com/
-Do what you love, care for the world, dare to challenge the status quo!
-BELIMITLESS
-LI-YC1",https://jobs.smartrecruiters.com/AccorHotel/744000169538049-cook-i?oga=true,,AccorHotel,,Hospitality,,,,,"Situated atop the scenic bluffs overlooking Santa Monica Beach, Fairmont Miramar Hotel & Bungalows is just a stone's throw away from some of Southern California’s best attractions including Santa Monica Pier and its historic carousel as well as Third Street Promenade -- famous for its fine restaurants, live entertainment, movie theatres, shopping, local artists' scene and a weekly farmer’s market.
-What is in it for you:
-Employee benefit card offering discounted rates in Accor worldwide for you and your family
-Learning programs through our Academies designed to sharpen your skills
-Ability to make a difference through our Corporate Social Responsibility activities
-Career development opportunities with national and international promotion opportunities. The sky is your limit
-Pay Rate Range: $28.95-$36.19 USD Gross per hour.",https://jobs.smartrecruiters.com/AccorHotel/744000169538049-cook-i,,
-Fig Restaurant Server,Full-time,"• Previous experience in a restaurant or customer service role preferred
-• Strong communication and interpersonal skills
-• Ability to multitask and work under pressure
-• Basic math skills for handling payments
-• Positive attitude and team-oriented mindset
-• Availability to work flexible hours, including evenings, weekends, and holidays
-• Current RBS certification
-• Current Food Handler’s certification
-Physical Requirements:
-• Ability to stand and walk for extended periods (up to 8 hours)
-• Ability to lift and carry up to 30 pounds frequently, and up to 50 pounds occasionally
-• Ability to work in a fast-paced environment with frequent movement",Entry Level,"Santa Monica, CA, United States",Customer Service,2026-12-31,,"As a FIG Restaurant Server, you are responsible for delivering exceptional food and beverage service in a refined luxury lounge environment while creating memorable guest experiences. Through your strong product knowledge, attention to detail, and commitment to service excellence, you will contribute to guest satisfaction, outlet success, and the overall atmosphere of the Lobby Lounge. This position requires a positive attitude, strong communication skills, and the ability to anticipate and exceed guest expectations in a fast-paced hospitality setting.
-Reporting to the Food and Beverage Leadership, you will be the face of an elevated dining experience set against the breathtaking backdrop of Santa Monica Beach. Responsibilities and essential job functions include but are not limited to the following:
-• Greet guests warmly and acquaint them with the restaurant concept
-• Take food and beverage orders accurately and promptly, and make suggestions when appropriate
-• Relay orders to kitchen staff, including allergies and preferences, and ensure timely delivery
-• Serve food and beverages in a professional and timely manner
-• Check in with guests to ensure satisfaction and handle any concerns
-• Address customer questions, concerns, or complaints professionally
-• Refill beverages, condiments, and supplies as needed
-• Process payments using POS systems
-• Maintain cleanliness and organization of tables, dining areas, and service stations
-• Follow all food safety and sanitation guidelines
-• Collaborate with team members to ensure smooth service
-• Assist with opening and closing duties
-
-• Previous experience in a restaurant or customer service role preferred
-• Strong communication and interpersonal skills
-• Ability to multitask and work under pressure
-• Basic math skills for handling payments
-• Positive attitude and team-oriented mindset
-• Availability to work flexible hours, including evenings, weekends, and holidays
-• Current RBS certification
-• Current Food Handler’s certification
-Physical Requirements:
-• Ability to stand and walk for extended periods (up to 8 hours)
-• Ability to lift and carry up to 30 pounds frequently, and up to 50 pounds occasionally
-• Ability to work in a fast-paced environment with frequent movement
-
-All your information will be kept confidential according to EEO guidelines.
-Our commitment to Diversity & Inclusion:
-We are an inclusive company and our ambition is to attract, recruit and promote diverse talent.
-Why work for Accor?
-We are far more than a worldwide leader. We welcome you as you are, and you can find a job and brand that matches your personality. We support you to grow and learn every day, making sure that work brings purpose to your life, so that during your journey with us, you can continue to explore Accor’s limitless possibilities.
-By joining Accor, every chapter of your story is yours to write and together we can imagine tomorrow's hospitality. Discover the life that awaits you at Accor, visit https://careers.accor.com/
-Do what you love, care for the world, dare to challenge the status quo!
-BELIMITLESS
-LI-YC1",https://jobs.smartrecruiters.com/AccorHotel/744000169537769-fig-restaurant-server?oga=true,,AccorHotel,,Hospitality,,,,,"Situated atop the scenic bluffs overlooking Santa Monica Beach, Fairmont Miramar Hotel & Bungalows is just a stone's throw away from some of Southern California’s best attractions including Santa Monica Pier and its historic carousel as well as Third Street Promenade -- famous for its fine restaurants, live entertainment, movie theatres, shopping, local artists' scene and a weekly farmer’s market.
-What is in it for you:
-Employee benefit card offering discounted rates in Accor worldwide for you and your family
-Learning programs through our Academies designed to sharpen your skills
-Ability to make a difference through our Corporate Social Responsibility activities
-Eligibility to participate in the company 401k plan after 90 days of employment
-Career development opportunities with national and international promotion opportunities. The sky is your limit
-Pay Rate: $17.40 hourly",https://jobs.smartrecruiters.com/AccorHotel/744000169537769-fig-restaurant-server,,
-Sous Chef at Proof on Main,Full-time,"Minimum of two years experience in a fine dining restaurant environment.
-Understanding of professional cooking and knife handling skills.
-Knowledge of safety, sanitation, and food handling processes.
-Able to work flexible hours (nights, weekends).
-Responsible, dependable, punctual.
-Excellent communication skills; must be able to speak, read, and understand English.
-Clean and professional appearance.
-Demonstrates enthusiasm for all things 21c.
-Must pass a background check.
-Travel Requirements:
-As needed.",Associate,"Louisville, KY, United States",Other,2026-12-31,,"Reports To:
-Chef de Cuisine/Executive Chef
-Supervises:
-Line Cooks, Stewards
-General Purpose:
-A Sous Chef has worked very hard to get where he/she is, and a new Sous knows the real hard work is yet to come. It is time to become a leader, a sergeant, a direct line to the Chef de Cuisine (CDC), or an Executive Chef (EC) for the line cooks. Not only is the Sous Chef directly responsible for being proficient at every station and facet of the kitchen, but a Sous needs to know, in great detail, what it takes to make everything run smoothly and have an understanding of what the positions above them do to keep the wheels turning. The sous chef position is one of the key positions in the kitchen.
-Specific Responsibilities:
-Owns service period and crew.
-Able to be multifaceted with eyes on all kitchen activities.
-Knows the strengths and weaknesses of line staff under supervision, knows what and when to delegate and to whom, and has set clear expectations for the finished product.
-Available to assist line staff with recipe techniques and station prep and answer any questions.
-Abreast of all menu changes, regardless of service period.
-Relays important information about the day service for line staff as they arrive, such as menu changes, station assignments, and private events.
-Ensures that stewarding staff follow their opening, closing, and mid-service side work. Coordinates with CDC on supervising the Stewarding department.
-Maintains clean and organized walk-ins & dry storage area.
-Orders daily and weekly products in conjunction with CDC.
-Stays aware of food and labor costs and makes efforts to control these in their particular service periods.
-Collaborates with CDC and/or EC on menu development and engineering.
-
-Minimum of two years experience in a fine dining restaurant environment.
-Understanding of professional cooking and knife handling skills.
-Knowledge of safety, sanitation, and food handling processes.
-Able to work flexible hours (nights, weekends).
-Responsible, dependable, punctual.
-Excellent communication skills; must be able to speak, read, and understand English.
-Clean and professional appearance.
-Demonstrates enthusiasm for all things 21c.
-Must pass a background check.
-Travel Requirements:
-As needed.
-
-21c Museum Hotels is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, national origin, disability, veteran status, and other legally protected characteristic. The EEO is the Law poster is available here:
-http://www1.eeoc.gov/employers/poster.cfm",https://jobs.smartrecruiters.com/AccorHotel/744000169521915-sous-chef-at-proof-on-main?oga=true,,AccorHotel,,Hospitality,,,,,"If you love saying YES and enjoy engaging with the community by leading with ART, 21c Museum Hotels is one of the pioneering examples of bridging the worlds of art and hospitality. We combine a multi-venue contemporary art museum, a boutique hotel, and a chef-driven restaurant to create a unique and welcoming opportunity.
-Join our Flock!",https://jobs.smartrecruiters.com/AccorHotel/744000169521915-sous-chef-at-proof-on-main,,
+What It’s Like to Work Here:
+Teamwork:
+Be inspired by your leaders, be encouraged by your teammates and be supported in all parts of your journey while you work with us.
+Learning & Development:
+Take on career development programs and goal setting to create big possibilities for your career and life. Develop within the company; be mentored and grown as a leader.
+Diversity & Authenticity:
+We work hard to embrace diversity and inclusion and encourage everyone to bring their authentic selves to work every day.
+Benefits & Perks to Foster Work/Life Balance:
+✓ Medical, Dental and Vision Coverage
+✓ 401k Company Matching
+✓ Paid Time Off
+✓ Wellness Program
+✓ Education Assistance
+✓ Volunteer Time Off
+✓ …and more!
+Eurofins EAG Laboratories is an equal opportunity employer and prohibits discrimination, harassment, and retaliation in all of our employment practices. Eurofins EAG Laboratories recruits, hires, trains, promotes and administers all employment-related matters based on an individual's qualifications, abilities, and efforts.  Applicants will receive consideration for employment without regard to race, color, religion, sex, age, national origin, citizenship status, sexual orientation, gender identity and/or expression, pregnancy, genetic information, disability, military and/or protected veteran status, and/or any other category protected by applicable federal, state, or local law.
+Check out our other opportunities:
+www.eag.com/about/careers/
+Eurofins USA Material Sciences is a Disabled and Veteran Equal Employment Opportunity employer.",https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator?oga=true,,Eurofins,,Semiconductors,,,,,"Eurofins EAG Laboratories has almost 50 years of experience in engineering and materials testing services. Our parent company, Eurofins Scientific, is a multi-billion-dollar global leader in engineering and scientific services operating over 950 labs in 60 countries with 65,000 employees with a portfolio of over 200,000 validated analytical methods.
+At EAG, curiosity fuels everything we do. Every analysis, every test, and every question asked in our labs helps unlock what materials and products are capable of—and what the world can build next. If you’re energized by materials science, analytical chemistry, engineering rigor, and solving problems that matter, you’ll feel right at home here.
+Our scientists and engineers support industries ranging from semiconductors and advanced electronics to pharmaceuticals, medical devices, energy systems, and consumer products. Using advanced techniques in analytical chemistry, microscopy, surface analysis, and engineering sciences, we help clients solve complex challenges across the product lifecycle.
+What sets EAG apart isn’t just our world‑class instrumentation—it’s our people. We’re problem solvers, collaborators, and lifelong learners who value precision, curiosity, and impact. Here, your work directly influences the safety, reliability, and performance of products used around the globe.
+Imagine the possibilities. Let’s explore them together.",https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator,,
